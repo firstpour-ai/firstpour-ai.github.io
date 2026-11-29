@@ -265,6 +265,8 @@ def merge_data() -> dict[str, Any]:
 
     podcast_path = DATA_DIR / "podcast.json"
     podcast_meta = json.loads(podcast_path.read_text(encoding="utf-8")) if podcast_path.exists() else None
+    trailer_path = DATA_DIR / "podcast_trailer.json"
+    podcast_trailer = json.loads(trailer_path.read_text(encoding="utf-8")) if trailer_path.exists() else None
     hist_path = DATA_DIR / "podcast_history.json"
     podcast_history = json.loads(hist_path.read_text(encoding="utf-8")) if hist_path.exists() else ([podcast_meta] if podcast_meta else [])
     disc_path = DATA_DIR / "discoveries.json"
@@ -287,6 +289,7 @@ def merge_data() -> dict[str, Any]:
         "window_counts": window_counts,
         "goals_catalog": [{"slug": s, "label": l} for s, l, _ in GOAL_RULES],
         "podcast": podcast_meta,
+        "podcast_trailer": podcast_trailer,
         "podcast_history": podcast_history,
         "discoveries": discoveries,
         "channels": merged_channels,
@@ -417,6 +420,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   <meta name="twitter:description" content="__DESCRIPTION__" />
   <meta name="twitter:image" content="__OG_IMAGE__" />
   <link rel="alternate" type="application/rss+xml" title="__BRAND_NAME__ Saturday Podcast" href="podcast.xml" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23faf8f5'/%3E%3Cpath d='M7 12h13v7a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5v-7zm13 2h2.5a2.5 2.5 0 0 1 0 5H20' fill='none' stroke='%23c2410c' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M11 7c0 1.4 1.5 2 1.5 3.3M15.5 7c0 1.4 1.5 2 1.5 3.3' fill='none' stroke='%231c1917' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -843,6 +847,16 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     }
     .podcast-title { font-family: var(--serif); font-size: 1.25rem; font-weight: 500; margin: 0 0 4px; }
     .podcast-desc { font-size: 0.85rem; color: var(--muted); margin: 0; }
+    .host-intro-block { display: flex; gap: 14px; align-items: flex-start; }
+    @media (max-width: 520px) { .host-intro-block { flex-direction: column; gap: 10px; } }
+    .host-avatars { display: flex; align-items: center; flex-shrink: 0; }
+    .host-avatar {
+      width: 54px; height: 54px; border-radius: 999px; object-fit: cover;
+      border: 2px solid var(--paper); box-shadow: 0 0 0 1px var(--accent-line);
+      background: var(--bg);
+    }
+    .host-avatar + .host-avatar { margin-left: -12px; }
+    .host-bio { font-size: 0.79rem; color: var(--ink-soft); margin: 6px 0 0; line-height: 1.45; }
     .podcast-controls { display: flex; flex-direction: column; gap: 8px; }
     .podcast-controls audio { width: 100%; height: 40px; border-radius: 999px; }
     .podcast-script { font-size: 0.79rem; color: var(--muted); }
@@ -971,7 +985,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <div class="container">
   <header class="masthead">
     <div class="brand-group">
-      <a class="brand" href="#top">__BRAND_NAME__<span class="brand-dot">.</span></a>
+      <a class="brand" href="#top" style="display:inline-flex;align-items:center;gap:9px;">
+        <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true" style="flex-shrink:0;">
+          <path d="M6 12h14v7a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6v-7zm14 2h3a3 3 0 0 1 0 6h-3" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M11 6.5c0 1.4 1.5 2 1.5 3.3M15.5 6.5c0 1.4 1.5 2 1.5 3.3" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span>__BRAND_NAME__<span class="brand-dot">.</span></span>
+      </a>
       <span class="update-stamp" id="updateStamp">Last updated</span>
     </div>
     <div class="nav-actions">
@@ -982,10 +1002,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
   <section class="hero" id="top">
     <div>
-      <div class="eyebrow">Plain-English AI Guides &amp; Audio Recap</div>
-      <h1>Skip the hype. Watch the AI guides worth your time.</h1>
+      <div class="eyebrow">Your Saturday Morning AI Filter</div>
+      <h1>Too many AI videos, not enough time.</h1>
       <p class="hero-sub">
-        We review new tutorials from helpful AI builders and educators every day, pull out plain-English takeaways, and brew a short Saturday morning podcast so you only spend time on what works.
+        Here's what's actually worth watching this week—plain-English takeaways, clickable video chapters, and a short Saturday audio catch-up without the hype.
       </p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="#controlsSection">Browse the Picks</a>
@@ -1471,10 +1491,13 @@ let selectedEpisodeIdx = 0;
 
 function renderPodcastBar() {
   const bar = document.getElementById("podcastBar");
-  const hist = (DATA.podcast_history && DATA.podcast_history.length)
-    ? DATA.podcast_history
+  const episodes = (DATA.podcast_history && DATA.podcast_history.length)
+    ? [...DATA.podcast_history]
     : (DATA.podcast ? [DATA.podcast] : []);
-  const pod = hist[selectedEpisodeIdx] || hist[0];
+  if (DATA.podcast_trailer && DATA.podcast_trailer.audio_path) {
+    episodes.push(DATA.podcast_trailer);
+  }
+  const pod = episodes[selectedEpisodeIdx] || episodes[0];
   if (!pod || !pod.audio_path) {
     bar.hidden = true;
     return;
@@ -1482,21 +1505,33 @@ function renderPodcastBar() {
   bar.hidden = false;
   const dur = fmtTime(pod.duration_seconds || 0);
   const linesHtml = (pod.script_lines || []).map(line => `<div style="margin-bottom:5px;">${esc(line)}</div>`).join("");
-  const epSelectHtml = hist.length > 1 ? `
-    <select id="podcastEpSelect" aria-label="Choose podcast episode" style="padding:5px 10px;font-size:0.78rem;">
-      ${hist.map((ep, idx) => `<option value="${idx}" ${idx === selectedEpisodeIdx ? 'selected' : ''}>${esc(ep.date_label || '')} · ${esc(ep.episode_title)}</option>`).join("")}
+  const epSelectHtml = episodes.length > 1 ? `
+    <select id="podcastEpSelect" aria-label="Choose podcast episode" style="padding:5px 10px;font-size:0.78rem;max-width:260px;">
+      ${episodes.map((ep, idx) => `<option value="${idx}" ${idx === selectedEpisodeIdx ? 'selected' : ''}>${esc(ep.date_label || '')} · ${esc(ep.episode_title)}</option>`).join("")}
     </select>` : "";
+  const trailerIdx = episodes.findIndex(e => e.episode_type === "trailer");
+  const trailerBtnHtml = trailerIdx >= 0 && selectedEpisodeIdx !== trailerIdx
+    ? `<button class="demo-btn" id="playTrailerBtn" type="button">▶ Intro Trailer (1 min)</button>`
+    : "";
 
   bar.innerHTML = `
-    <div>
-      <div class="podcast-kicker">Saturday Audio Recap · ${esc((pod.hosts || ["Maya", "Sam"]).join(" & "))} · ${dur}</div>
-      <h2 class="podcast-title">${esc(pod.episode_title || "Saturday Recap")}</h2>
-      <p class="podcast-desc">${esc(pod.episode_summary || "")}</p>
+    <div class="host-intro-block">
+      <div class="host-avatars">
+        <img class="host-avatar" src="assets/maya-avatar.jpg" alt="Maya caricature portrait" />
+        <img class="host-avatar" src="assets/sam-avatar.jpg" alt="Sam caricature portrait" />
+      </div>
+      <div>
+        <div class="podcast-kicker">Saturday Audio Recap · Maya &amp; Sam · ${dur}</div>
+        <h2 class="podcast-title">${esc(pod.episode_title || "Saturday Recap")}</h2>
+        <p class="podcast-desc">${esc(pod.episode_summary || "")}</p>
+        <p class="host-bio"><strong>Meet Maya &amp; Sam:</strong> two candid AI voices—one curious curator, one practical skeptic—guided by a real person who picks every creator below.</p>
+      </div>
     </div>
     <div class="podcast-controls">
       <audio controls preload="none" src="${esc(pod.audio_path)}"></audio>
       <div class="podcast-meta-row">
         <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          ${trailerBtnHtml}
           <a class="mini-icon-btn" href="podcast.xml" target="_blank" rel="noopener" style="text-decoration:none;">RSS / Podcast Feed ↗</a>
           <button class="mini-icon-btn" id="copyRssBtn" type="button">Copy RSS URL</button>
           ${epSelectHtml}
@@ -1513,6 +1548,15 @@ function renderPodcastBar() {
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(rssUrl).then(done).catch(done);
     else done();
   });
+  const trBtn = document.getElementById("playTrailerBtn");
+  if (trBtn) {
+    trBtn.addEventListener("click", () => {
+      selectedEpisodeIdx = trailerIdx;
+      renderPodcastBar();
+      const aud = bar.querySelector("audio");
+      if (aud) aud.play().catch(() => {});
+    });
+  }
   const sel = document.getElementById("podcastEpSelect");
   if (sel) {
     sel.addEventListener("change", e => {

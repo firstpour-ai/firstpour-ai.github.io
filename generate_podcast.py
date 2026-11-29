@@ -245,6 +245,7 @@ def write_podcast_rss(history: list[dict[str, Any]], cfg: dict[str, Any]) -> Non
         ET.SubElement(item, "title").text = ep["episode_title"]
         ET.SubElement(item, "description").text = ep["episode_summary"]
         ET.SubElement(item, f"{ITUNES}summary").text = ep["episode_summary"]
+        ET.SubElement(item, f"{ITUNES}episodeType").text = ep.get("episode_type", "full")
         ET.SubElement(item, "link").text = site_url
         ET.SubElement(item, "guid", {"isPermaLink": "false"}).text = ep["guid"]
         try:
@@ -261,42 +262,41 @@ def write_podcast_rss(history: list[dict[str, Any]], cfg: dict[str, Any]) -> Non
         ET.SubElement(item, f"{ITUNES}duration").text = str(ep.get("duration_seconds", 0))
         ET.SubElement(item, f"{ITUNES}explicit").text = "false"
 
+    trailer_path = DATA_DIR / "podcast_trailer.json"
+    if trailer_path.exists():
+        tr = json.loads(trailer_path.read_text(encoding="utf-8"))
+        t_item = ET.SubElement(channel, "item")
+        t_url = site_url + tr["audio_path"].lstrip("/")
+        ET.SubElement(t_item, "title").text = tr["episode_title"]
+        ET.SubElement(t_item, "description").text = tr["episode_summary"]
+        ET.SubElement(t_item, f"{ITUNES}summary").text = tr["episode_summary"]
+        ET.SubElement(t_item, f"{ITUNES}episodeType").text = "trailer"
+        ET.SubElement(t_item, "link").text = site_url
+        ET.SubElement(t_item, "guid", {"isPermaLink": "false"}).text = tr["guid"]
+        try:
+            t_dt = dt.datetime.fromisoformat(tr["published_at"].replace("Z", "+00:00"))
+        except Exception:
+            t_dt = dt.datetime.now(dt.timezone.utc)
+        ET.SubElement(t_item, "pubDate").text = email.utils.format_datetime(t_dt)
+        mime = "audio/mpeg" if tr["audio_path"].endswith(".mp3") else "audio/wav"
+        ET.SubElement(
+            t_item,
+            "enclosure",
+            {"url": t_url, "length": str(tr.get("audio_bytes", 0)), "type": mime},
+        )
+        ET.SubElement(t_item, f"{ITUNES}duration").text = str(tr.get("duration_seconds", 0))
+        ET.SubElement(t_item, f"{ITUNES}explicit").text = "false"
+
     tree = ET.ElementTree(rss)
     ET.indent(tree, space="  ")
     tree.write(BASE_DIR / "podcast.xml", encoding="utf-8", xml_declaration=True)
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--days", type=int, default=7)
-    parser.add_argument("--opening", action="store_true", help="Include premiere intro welcome")
-    args = parser.parse_args()
-
-    fetch_videos.load_env(BASE_DIR / ".env")
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not api_key:
-        raise SystemExit("GEMINI_API_KEY is missing.")
-
-    cfg = load_site_config()
-    videos = pick_weekly_top_videos(days=args.days, limit=7)
-    if not videos:
-        print("No high-signal videos found in window; skipping podcast build.")
-        return
-
-    print(f"Drafting 2-host podcast script for {cfg['brand_name']} from {len(videos)} Top Picks...")
-    ep = generate_two_host_script(videos, api_key, brand_name=cfg["brand_name"], opening=args.opening)
-    print(f"Episode title: {ep['episode_title']} ({len(ep['script_lines'])} turns)")
-
-    pcm_bytes = synthesize_two_host_audio(ep["script_lines"], api_key)
+def encode_audio_bytes(pcm_bytes: bytes, base_name: str) -> tuple[str, int, int]:
     duration_sec = round(len(pcm_bytes) / (24000 * 2))
-
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
-    # Remove old un-dated weekly-recap.mp3 if present so audio/ stays tidy
-    (AUDIO_DIR / "weekly-recap.mp3").unlink(missing_ok=True)
-
-    date_slug = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
-    wav_path = AUDIO_DIR / f"{date_slug}.wav"
-    mp3_path = AUDIO_DIR / f"{date_slug}.mp3"
+    wav_path = AUDIO_DIR / f"{base_name}.wav"
+    mp3_path = AUDIO_DIR / f"{base_name}.mp3"
 
     with wave.open(str(wav_path), "wb") as wf:
         wf.setnchannels(1)
@@ -316,8 +316,76 @@ def main() -> None:
             wav_path.unlink(missing_ok=True)
             final_path = mp3_path
 
-    audio_rel = f"audio/{final_path.name}"
-    audio_bytes = final_path.stat().st_size
+    return f"audio/{final_path.name}", final_path.stat().st_size, duration_sec
+
+
+def build_trailer(api_key: str, cfg: dict[str, Any]) -> None:
+    brand = cfg["brand_name"]
+    script_lines = [
+        f"Maya: Good morning! I'm Maya—",
+        f"Sam: —and I'm Sam. Full honesty right up front: we're AI voices, not two reporters sitting in a radio booth with mismatched mugs.",
+        f"Maya: Guilty as charged. There's a real person behind {brand} picking trustworthy YouTube educators and tossing out the clickbait, and our job every Saturday morning is turning a week of AI tutorials into a quick four-minute coffee catch-up.",
+        f"Sam: And we keep each other honest. Maya hunts down the coolest demos and time-saving tricks—",
+        f"Maya: —while Sam plays the practical skeptic, making sure we never recommend something that takes an engineering degree or costs a fortune just to test.",
+        f"Sam: Think of it like catching up with friends who already sat through fifteen hours of YouTube so you don't have to. You listen for four minutes on Saturday morning, and if something clicks, open {brand} online to watch the exact demo or jump straight to the right chapter.",
+        f"Maya: Zero hype, plain English, and fresh every Saturday morning. Hit follow—and grab a cup for Episode One!",
+    ]
+    print(f"Synthesizing Show Trailer for {brand}...")
+    pcm_bytes = synthesize_two_host_audio(script_lines, api_key)
+    audio_rel, audio_bytes, duration_sec = encode_audio_bytes(pcm_bytes, "trailer")
+    trailer_meta = {
+        "guid": f"{brand.lower().replace(' ', '-')}-trailer",
+        "episode_type": "trailer",
+        "episode_title": f"Trailer: Welcome to {brand}",
+        "episode_summary": (
+            f"Meet Maya and Sam—two transparent AI hosts guided by a real human curator. "
+            f"Every Saturday morning, they distill the week's most practical AI video guides into a 4-minute coffee catch-up."
+        ),
+        "published_at": "2026-11-29T18:00:00+00:00",
+        "date_label": "Trailer",
+        "duration_seconds": duration_sec,
+        "audio_path": audio_rel,
+        "audio_bytes": audio_bytes,
+        "hosts": cfg.get("podcast_hosts", ["Maya", "Sam"]),
+        "script_lines": script_lines,
+    }
+    (DATA_DIR / "podcast_trailer.json").write_text(json.dumps(trailer_meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    hist_path = DATA_DIR / "podcast_history.json"
+    history = json.loads(hist_path.read_text(encoding="utf-8")) if hist_path.exists() else []
+    write_podcast_rss(history, cfg)
+    print(f"Saved Show Trailer -> {audio_rel} ({duration_sec}s, {audio_bytes} bytes) + updated podcast.xml")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--days", type=int, default=7)
+    parser.add_argument("--opening", action="store_true", help="Include premiere intro welcome")
+    parser.add_argument("--trailer", action="store_true", help="Generate pinned Show Trailer (Episode 0)")
+    args = parser.parse_args()
+
+    fetch_videos.load_env(BASE_DIR / ".env")
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        raise SystemExit("GEMINI_API_KEY is missing.")
+
+    cfg = load_site_config()
+    if args.trailer:
+        build_trailer(api_key, cfg)
+        return
+
+    videos = pick_weekly_top_videos(days=args.days, limit=7)
+    if not videos:
+        print("No high-signal videos found in window; skipping podcast build.")
+        return
+
+    print(f"Drafting 2-host podcast script for {cfg['brand_name']} from {len(videos)} Top Picks...")
+    ep = generate_two_host_script(videos, api_key, brand_name=cfg["brand_name"], opening=args.opening)
+    print(f"Episode title: {ep['episode_title']} ({len(ep['script_lines'])} turns)")
+
+    pcm_bytes = synthesize_two_host_audio(ep["script_lines"], api_key)
+    (AUDIO_DIR / "weekly-recap.mp3").unlink(missing_ok=True)
+    date_slug = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    audio_rel, audio_bytes, duration_sec = encode_audio_bytes(pcm_bytes, date_slug)
 
     meta = {
         "guid": f"{cfg['brand_name'].lower().replace(' ', '-')}-{date_slug}",

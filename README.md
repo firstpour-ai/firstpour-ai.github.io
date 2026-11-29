@@ -5,7 +5,7 @@ Warm, plain-English reviews of new AI YouTube tutorials—plus a weekly two-host
 - **Live Website:** https://firstpour-ai.github.io/
 - **Podcast RSS Feed:** https://firstpour-ai.github.io/podcast.xml
 
-## Cloud Automation (`.github/workflows/daily-radar.yml`)
+## Cloud Automation (`.github/workflows/first-pour-sync.yml`)
 
 - **Twice-daily video sync (`~7:30 AM PT` & `~2:00 PM PT`):** Fetches full-length uploads across `channels.json`, scores and summarizes new videos in plain English via Gemini Flash, and rebuilds outputs.
 - **Tuesday outside discovery (`~6:00 AM PT`):** Runs `discover_weekly.py` to surface top-scoring guides from outside the main creator roster.

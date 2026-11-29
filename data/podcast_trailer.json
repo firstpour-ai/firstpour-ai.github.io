@@ -1,0 +1,24 @@
+{
+  "guid": "first-pour-ai-trailer",
+  "episode_type": "trailer",
+  "episode_title": "Trailer: Welcome to First Pour AI",
+  "episode_summary": "Meet Maya and Sam—two transparent AI hosts guided by a real human curator. Every Saturday morning, they distill the week's most practical AI video guides into a 4-minute coffee catch-up.",
+  "published_at": "2026-11-29T18:00:00+00:00",
+  "date_label": "Trailer",
+  "duration_seconds": 57,
+  "audio_path": "audio/trailer.mp3",
+  "audio_bytes": 687500,
+  "hosts": [
+    "Maya",
+    "Sam"
+  ],
+  "script_lines": [
+    "Maya: Good morning! I'm Maya—",
+    "Sam: —and I'm Sam. Full honesty right up front: we're AI voices, not two reporters sitting in a radio booth with mismatched mugs.",
+    "Maya: Guilty as charged. There's a real person behind First Pour AI picking trustworthy YouTube educators and tossing out the clickbait, and our job every Saturday morning is turning a week of AI tutorials into a quick four-minute coffee catch-up.",
+    "Sam: And we keep each other honest. Maya hunts down the coolest demos and time-saving tricks—",
+    "Maya: —while Sam plays the practical skeptic, making sure we never recommend something that takes an engineering degree or costs a fortune just to test.",
+    "Sam: Think of it like catching up with friends who already sat through fifteen hours of YouTube so you don't have to. You listen for four minutes on Saturday morning, and if something clicks, open First Pour AI online to watch the exact demo or jump straight to the right chapter.",
+    "Maya: Zero hype, plain English, and fresh every Saturday morning. Hit follow—and grab a cup for Episode One!"
+  ]
+}

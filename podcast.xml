@@ -22,11 +22,24 @@
       <title>Welcome to First Pour AI: Cutting Through the Hype</title>
       <description>In the premiere episode of First Pour AI, Maya and Sam welcome listeners over morning coffee to break down this week's most practical AI video guides without the hype.</description>
       <itunes:summary>In the premiere episode of First Pour AI, Maya and Sam welcome listeners over morning coffee to break down this week's most practical AI video guides without the hype.</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
       <link>https://firstpour-ai.github.io/</link>
       <guid isPermaLink="false">first-pour-ai-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 19:31:24 +0000</pubDate>
       <enclosure url="https://firstpour-ai.github.io/audio/2026-11-29.mp3" length="1906892" type="audio/mpeg" />
       <itunes:duration>159</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Trailer: Welcome to First Pour AI</title>
+      <description>Meet Maya and Sam—two transparent AI hosts guided by a real human curator. Every Saturday morning, they distill the week's most practical AI video guides into a 4-minute coffee catch-up.</description>
+      <itunes:summary>Meet Maya and Sam—two transparent AI hosts guided by a real human curator. Every Saturday morning, they distill the week's most practical AI video guides into a 4-minute coffee catch-up.</itunes:summary>
+      <itunes:episodeType>trailer</itunes:episodeType>
+      <link>https://firstpour-ai.github.io/</link>
+      <guid isPermaLink="false">first-pour-ai-trailer</guid>
+      <pubDate>Sun, 29 Nov 2026 18:00:00 +0000</pubDate>
+      <enclosure url="https://firstpour-ai.github.io/audio/trailer.mp3" length="687500" type="audio/mpeg" />
+      <itunes:duration>57</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

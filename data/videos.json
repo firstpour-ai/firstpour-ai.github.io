@@ -2,8 +2,8 @@
   "site": {
     "brand_name": "First Pour AI",
     "brand_short": "First Pour AI",
-    "tagline": "Skip the hype. Watch the AI guides worth your time.",
-    "description": "Warm, plain-English reviews of new AI video tutorials plus a two-host Saturday morning podcast recap.",
+    "tagline": "Too many AI videos, not enough time.",
+    "description": "Here's what's actually worth watching this week—plain-English guides, chapter jumps, and a short Saturday coffee recap.",
     "site_url": "https://firstpour-ai.github.io/",
     "clarity_id": "zl47yyvamd",
     "podcast_title": "First Pour AI — Saturday Morning Recap",
@@ -16,7 +16,7 @@
       "Sam"
     ]
   },
-  "generated_at": "2026-11-29T22:35:46+00:00",
+  "generated_at": "2026-11-29T23:05:16+00:00",
   "cutoff_date": "2026-10-30",
   "days": 30,
   "total_videos": 163,
@@ -129,6 +129,30 @@
       "Sam: That side-panel editor makes building real working projects alongside your chat super smooth.",
       "Maya: Before we wrap up, here is your weekend takeaway: try installing the task budget mod or setting up a simple custom skill to handle your most annoying recurring task.",
       "Sam: Give it a shot this weekend, and thanks for joining us for our very first episode of First Pour AI. See you next week!"
+    ]
+  },
+  "podcast_trailer": {
+    "guid": "first-pour-ai-trailer",
+    "episode_type": "trailer",
+    "episode_title": "Trailer: Welcome to First Pour AI",
+    "episode_summary": "Meet Maya and Sam—two transparent AI hosts guided by a real human curator. Every Saturday morning, they distill the week's most practical AI video guides into a 4-minute coffee catch-up.",
+    "published_at": "2026-11-29T18:00:00+00:00",
+    "date_label": "Trailer",
+    "duration_seconds": 57,
+    "audio_path": "audio/trailer.mp3",
+    "audio_bytes": 687500,
+    "hosts": [
+      "Maya",
+      "Sam"
+    ],
+    "script_lines": [
+      "Maya: Good morning! I'm Maya—",
+      "Sam: —and I'm Sam. Full honesty right up front: we're AI voices, not two reporters sitting in a radio booth with mismatched mugs.",
+      "Maya: Guilty as charged. There's a real person behind First Pour AI picking trustworthy YouTube educators and tossing out the clickbait, and our job every Saturday morning is turning a week of AI tutorials into a quick four-minute coffee catch-up.",
+      "Sam: And we keep each other honest. Maya hunts down the coolest demos and time-saving tricks—",
+      "Maya: —while Sam plays the practical skeptic, making sure we never recommend something that takes an engineering degree or costs a fortune just to test.",
+      "Sam: Think of it like catching up with friends who already sat through fifteen hours of YouTube so you don't have to. You listen for four minutes on Saturday morning, and if something clicks, open First Pour AI online to watch the exact demo or jump straight to the right chapter.",
+      "Maya: Zero hype, plain English, and fresh every Saturday morning. Hit follow—and grab a cup for Episode One!"
     ]
   },
   "podcast_history": [
