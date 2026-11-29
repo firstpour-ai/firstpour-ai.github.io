@@ -2,6 +2,38 @@
   "channel_slug": "nicksaraev",
   "videos": [
     {
+      "video_id": "YGg5bBlA5bE",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "automation",
+        "mcp-and-tools",
+        "app-and-web-building",
+        "ai-agents"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": null,
+      "practical_summary": "The video walks through 17 practical open-source GitHub projects and AI tools that let you build things like mixed-reality games, custom AI assistants on hardware, local AI video generation, and 3D environment reconstruction from single images.",
+      "practical_takeaways": [
+        "Explore open-source repositories to run AI video models locally on consumer GPUs (2:11).",
+        "Transform single photos into explorable 3D worlds using models like NVIDIA Lyra 2.0 (3:37)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Meta Quest",
+        "MacBook",
+        "Blender",
+        "NVIDIA Lyra",
+        "Apple Watch",
+        "Alexa",
+        "iPhone"
+      ]
+    },
+    {
       "video_id": "F7QcpCl0Lg4",
       "source_basis": "Chapters + Description",
       "tags": [

@@ -2,6 +2,31 @@
   "channel_slug": "princeeliot",
   "videos": [
     {
+      "video_id": "811Ffh9Fxxk",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "skills-and-prompts",
+        "automation",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 0,
+        "shelf_life": 2
+      },
+      "demo_start_time": null,
+      "practical_summary": "A veteran PR professional explains how she automated her most tedious tasks to launch a new career in AI consulting. You'll learn a simple strategy for identifying which parts of your job to hand over to an AI assistant first.",
+      "practical_takeaways": [
+        "Focus on automating the \"drudgery\" first, such as repetitive weekly reports or scanning news for specific client mentions (8:31).",
+        "Follow the \"4-hour rule\" to get started: dedicate one hour to a tool, one hour to providing it with your business background, and two hours to solving one specific problem (18:42)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "ChatGPT"
+      ]
+    },
+    {
       "video_id": "pIxS1JSlJLE",
       "source_basis": "Chapters + Description",
       "tags": [

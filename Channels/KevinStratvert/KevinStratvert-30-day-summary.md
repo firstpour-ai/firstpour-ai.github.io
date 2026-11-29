@@ -1,15 +1,15 @@
 # @KevinStratvert (Kevin Stratvert) — 30-Day AI Practical Summary
 
 - **Window:** 2026-10-30 to 2026-11-29 (30 days)
-- **Videos Analyzed:** 9 *(skipped 1 Shorts <= 90s)*
-- **Average Usefulness Score:** 9.0 / 10 | **Must-Watch (8–10):** 9
-- **Top Tags:** `#skills-and-prompts`, `#automation`, `#ai-agents`, `#creative-media`, `#sponsored-tool`
+- **Videos Analyzed:** 8 *(skipped 1 Shorts <= 90s)*
+- **Average Usefulness Score:** 9.12 / 10 | **Must-Watch (8–10):** 8
+- **Top Tags:** `#skills-and-prompts`, `#automation`, `#ai-agents`, `#chatgpt`, `#creative-media`
 
 ---
 
 ## [How to Make a Roblox Game with AI (No Coding)](https://www.youtube.com/watch?v=tSnTC_gdaw0)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-23 · **Duration:** 11m 04s · **Views:** 47,843 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 11m 04s · **Views:** 49,665 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#chatgpt` `#ai-agents` `#skills-and-prompts` `#creative-media` `#sponsored-tool`
 
 **Practical Summary:** Learn how to build a complete Roblox obstacle course from scratch using AI prompts, including world design, animation, and automated playtesting.
@@ -24,7 +24,7 @@
 
 ## [How to Build an App with Microsoft Copilot (No Coding!)](https://www.youtube.com/watch?v=meVsuyn6XJg)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 6m 39s · **Views:** 85,715 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 6m 39s · **Views:** 86,316 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#app-and-web-building` `#skills-and-prompts` `#automation` `#sponsored-tool`
 
 **Practical Summary:** Learn how to transform a standard Excel spreadsheet into a functional, interactive business application with a dashboard and data-entry forms using simple English instructions.
@@ -39,7 +39,7 @@
 
 ## [How to Use Claude with Blender](https://www.youtube.com/watch?v=hnpNRoKdneo)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-18 · **Duration:** 5m 33s · **Views:** 120,191 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-18 · **Duration:** 5m 33s · **Views:** 121,175 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#mcp-and-tools` `#ai-agents` `#creative-media` `#automation`
 
 **Practical Summary:** Learn how to link Claude to the 3D design software Blender using a direct tool connection. This allows you to build, change, and animate 3D scenes just by describing what you want in plain English.
@@ -54,7 +54,7 @@
 
 ## [Why Laptops Are Getting So Expensive](https://www.youtube.com/watch?v=WAdkVxs-O4Y)
 **Score:** 9/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-12 · **Duration:** 7m 48s · **Views:** 30,772 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-12 · **Duration:** 7m 48s · **Views:** 30,805 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#chatgpt` `#ai-news` `#ai-business` `#education`
 
 **Practical Summary:** This video explains how the massive demand for AI data centers is driving up the cost of computer parts like memory and storage, making laptops more expensive or less powerful for the same price.
@@ -69,7 +69,7 @@
 
 ## [Create FREE Realistic AI Voices with Google AI Studio!](https://www.youtube.com/watch?v=shpOEg__ICo)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-11 · **Duration:** 5m 45s · **Views:** 61,452 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-11 · **Duration:** 5m 45s · **Views:** 61,652 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#creative-media` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Learn how to use Google AI Studio's free text-to-speech tool to generate realistic voices, customize tone with natural language prompts, and create multi-speaker dialogues.
@@ -84,7 +84,7 @@
 
 ## [How to Use Claude Code for FREE with Ollama](https://www.youtube.com/watch?v=NkkAwdm2k7s)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-10 · **Duration:** 7m 00s · **Views:** 257,424 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 7m 00s · **Views:** 258,593 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#ai-agents` `#automation` `#app-and-web-building`
 
 **Practical Summary:** Learn how to run Claude's coding tools entirely on your own computer for free. This method lets you build and edit software without paying for monthly subscriptions or cloud fees.
@@ -99,7 +99,7 @@
 
 ## [How to Use Ollama (Free Local AI)](https://www.youtube.com/watch?v=btMoPRHz8eM)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-05 · **Duration:** 6m 40s · **Views:** 309,938 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-05 · **Duration:** 6m 40s · **Views:** 311,073 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#automation` `#app-and-web-building` `#skills-and-prompts`
 
 **Practical Summary:** Learn how to set up and use Ollama to run powerful AI models directly on your computer for free, ensuring your data stays private and works without an internet connection. You will also see how to connect it to a coding assistant to build a functional website from scratch using only local resources.
@@ -114,7 +114,7 @@
 
 ## [vidIQ Tutorial for Beginners (Step-by-Step)](https://www.youtube.com/watch?v=I_192sI3UPM)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-03 · **Duration:** 13m 25s · **Views:** 25,472 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-03 · **Duration:** 13m 25s · **Views:** 25,521 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#ai-business` `#ai-agents` `#skills-and-prompts` `#sponsored-tool`
 
 **Practical Summary:** This tutorial demonstrates how to use vidIQ's AI-powered toolkit to find high-demand video topics, research keywords, and optimize your YouTube titles and thumbnails for better performance.
@@ -124,20 +124,5 @@
 - Connect vidIQ directly to ChatGPT or Claude to receive a plain-English analysis of your channel's health and a 30-day action plan for growth (11:43).
 
 **Key Chapters:** [0:00 Introduction](https://www.youtube.com/watch?v=I_192sI3UPM&t=0s) · [0:50 Get started with vidIQ](https://www.youtube.com/watch?v=I_192sI3UPM&t=50s) · [1:32 Connect your YouTube channel](https://www.youtube.com/watch?v=I_192sI3UPM&t=92s) · [2:17 Find video ideas with AI Coach](https://www.youtube.com/watch?v=I_192sI3UPM&t=137s) · [4:25 Research keywords and search demand](https://www.youtube.com/watch?v=I_192sI3UPM&t=265s) · [6:08 Explore matching search terms](https://www.youtube.com/watch?v=I_192sI3UPM&t=368s) · [6:40 Find outlier videos](https://www.youtube.com/watch?v=I_192sI3UPM&t=400s) · [8:23 Optimize existing videos and titles](https://www.youtube.com/watch?v=I_192sI3UPM&t=503s) · [9:31 Improve thumbnails](https://www.youtube.com/watch?v=I_192sI3UPM&t=571s) · [10:10 Optimize your video description](https://www.youtube.com/watch?v=I_192sI3UPM&t=610s)
-
----
-
-## [Video Editor with Customizable Templates: Build a Full Video Fast](https://www.youtube.com/watch?v=Df_FbS8PxTE)
-**Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-10-30 · **Duration:** 28m 28s · **Views:** 20,593 · **Basis:** Gemini Video + Chapters + Description  
-**Tags:** `#creative-media` `#sponsored-tool`
-
-**Practical Summary:** Learn how to use Movavi Video Editor 2027 to build complete product review videos using customizable templates, drag-and-drop blocks, and AI-powered editing tools like automatic silence removal and auto-subtitles.
-
-**Key Takeaways:**
-- Learn how to use modular template blocks to quickly layout your video edits without starting from an empty timeline (3:30).
-- Discover how to apply built-in AI tools to automatically remove silence, clear background noise, and generate subtitles (14:30).
-
-**Key Chapters:** [0:00 Introduction](https://www.youtube.com/watch?v=Df_FbS8PxTE&t=0s) · [0:46 What is Movavi Video Editor 2027](https://www.youtube.com/watch?v=Df_FbS8PxTE&t=46s) · [2:06 Download Movavi and import your footage](https://www.youtube.com/watch?v=Df_FbS8PxTE&t=126s) · [2:43 The Movavi Video Templates Library](https://www.youtube.com/watch?v=Df_FbS8PxTE&t=163s) · [3:12 What’s included and what requires a subscription](https://www.youtube.com/watch?v=Df_FbS8PxTE&t=192s) · [5:30 How templates break into Blocks](https://www.youtube.com/watch?v=Df_FbS8PxTE&t=330s) · [6:24 Customize Blocks with your clips and text](https://www.youtube.com/watch?v=Df_FbS8PxTE&t=384s) · [12:34 Use one long take under the template](https://www.youtube.com/watch?v=Df_FbS8PxTE&t=754s) · [14:14 Remove silence automatically](https://www.youtube.com/watch?v=Df_FbS8PxTE&t=854s) · [14:42 Manually edit video with the Blade tool](https://www.youtube.com/watch?v=Df_FbS8PxTE&t=882s)
 
 ---

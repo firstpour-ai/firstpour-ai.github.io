@@ -199,29 +199,6 @@
         "Claude Code",
         "1Password"
       ]
-    },
-    {
-      "video_id": "P_hvEpI0twQ",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "ai-agents",
-        "ai-news",
-        "ai-business"
-      ],
-      "rubric": {
-        "actionability": 1,
-        "signal": 2,
-        "demo_proof": 1,
-        "shelf_life": 1
-      },
-      "practical_summary": "11-minute breakdown of 10 major Grok Bot updates, pricing/getting-started details, and practical implications for automating business workflows.",
-      "practical_takeaways": [
-        "Review pricing and capability changes before adopting Grok Bot for business tasks.",
-        "Note: largely superseded in depth by the follow-up 38-feature tutorial (nIgKOAe3dxs)."
-      ],
-      "tools_mentioned": [
-        "Grok Bot"
-      ]
     }
   ]
 }

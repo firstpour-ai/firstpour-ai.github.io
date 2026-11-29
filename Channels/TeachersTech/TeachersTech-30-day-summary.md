@@ -1,15 +1,15 @@
 # @TeachersTech (Teacher's Tech) — 30-Day AI Practical Summary
 
 - **Window:** 2026-10-30 to 2026-11-29 (30 days)
-- **Videos Analyzed:** 7 *(skipped 0 Shorts <= 90s)*
-- **Average Usefulness Score:** 9.14 / 10 | **Must-Watch (8–10):** 6
+- **Videos Analyzed:** 6 *(skipped 0 Shorts <= 90s)*
+- **Average Usefulness Score:** 9.5 / 10 | **Must-Watch (8–10):** 6
 - **Top Tags:** `#automation`, `#app-and-web-building`, `#claude`, `#sponsored-tool`, `#claude-workspace`
 
 ---
 
 ## [How to Build a Web App with Claude Code (It Puts It Online for You)](https://www.youtube.com/watch?v=HsbJ5vjVdf4)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-24 · **Duration:** 17m 51s · **Views:** 5,488 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 17m 51s · **Views:** 5,549 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#app-and-web-building` `#automation` `#sponsored-tool`
 
 **Practical Summary:** Learn how to use a virtual private server and Claude Code to build, secure, and publish a web application online from simple text prompts.
@@ -25,7 +25,7 @@
 
 ## [How to Use Claude Artifacts Step by Step (It's Not Just Chat Now)](https://www.youtube.com/watch?v=uYwE5e8LiN8)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-23 · **Duration:** 18m 38s · **Views:** 8,188 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 18m 38s · **Views:** 8,264 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#automation` `#app-and-web-building`
 
 **Practical Summary:** Learn how to use all six Claude artifact types—documents, slide decks, designs, spreadsheets, dashboards, and whiteboards—to build, edit, and export real working projects alongside your chat.
@@ -41,7 +41,7 @@
 
 ## [How to Make a Website with Gemini Notebook (It’s Instant!)](https://www.youtube.com/watch?v=fMJPfCa8Uns)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-19 · **Duration:** 9m 16s · **Views:** 32,619 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 9m 16s · **Views:** 32,764 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#automation` `#app-and-web-building` `#education`
 
 **Practical Summary:** Learn how to use Gemini Notebook's new feature to turn your documents, web links, or spreadsheets into interactive websites and dashboards using a single prompt.
@@ -56,7 +56,7 @@
 
 ## [Best free-trial PDF to Word Converters for Business (Adobe Acrobat tested)](https://www.youtube.com/watch?v=rRD8ygiTXQQ)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 8m 34s · **Views:** 282,299 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 8m 34s · **Views:** 282,318 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#automation` `#sponsored-tool`
 
 **Practical Summary:** This video tests Adobe Scan and Adobe Acrobat Pro for turning physical paper documents, contracts, and receipts into searchable PDFs and editable Microsoft Word files.
@@ -71,7 +71,7 @@
 
 ## [How to Build Your First AI Agent in Claude Code (It Runs Your Week)](https://www.youtube.com/watch?v=p_8qG98AtgY)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-11 · **Duration:** 19m 23s · **Views:** 119,648 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-11 · **Duration:** 19m 23s · **Views:** 120,428 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#ai-agents` `#automation` `#mcp-and-tools`
 
 **Practical Summary:** Build your own AI assistant to handle boring business chores like drafting emails and tracking inventory without writing a single line of code. This step-by-step guide shows you how to automate your weekly routine.
@@ -86,7 +86,7 @@
 
 ## [How to Use Google Gemini Step by Step (It Can Do Your Work Now)](https://www.youtube.com/watch?v=ntVTAaHL5KM)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-09 · **Duration:** 24m 45s · **Views:** 125,168 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-09 · **Duration:** 24m 45s · **Views:** 125,660 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#ai-agents` `#automation` `#app-and-web-building`
 
 **Practical Summary:** This video provides a complete step-by-step walkthrough of the latest Google Gemini features including Notebooks, Skills, Tasks, and Scheduled Actions using a continuous small-business coffee roaster example.
@@ -97,20 +97,5 @@
 - Set up reusable custom instructions called 'Skills' and automate multi-step jobs across your Google apps using Task mode and Scheduled actions (12:26).
 
 **Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=0s) · [0:22 The new Gemini layout](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=22s) · [1:35 Choosing a Gemini model (Flash, Pro, Argon)](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=95s) · [4:10 Library and chat history](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=250s) · [4:48 Create and edit images](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=288s) · [6:29 Create videos with Gemini](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=389s) · [7:53 Create and edit files in the chat](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=473s) · [10:03 Gemini Notebook](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=603s) · [12:26 What are Gemini skills?](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=746s) · [13:09 Create your first skill](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=789s)
-
----
-
-## [Best eSignature Tools in 2026: Tested on 3 Common Contracts](https://www.youtube.com/watch?v=2_0rEfzXRSM)
-**Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-10-30 · **Duration:** 9m 18s · **Views:** 153,753 · **Basis:** Gemini Video + Chapters + Description  
-**Tags:** `#automation` `#sponsored-tool`
-
-**Practical Summary:** This video compares different eSignature plans in Adobe Acrobat by testing them against three common business contract scenarios. Viewers learn how to send, track, edit PDFs, and use AI to review contracts in a single app.
-
-**Key Takeaways:**
-- Adobe Acrobat Standard ($14.99/mo) handles basic e-signatures, PDF editing, and tracking for freelancers (0:42).
-- Adobe Acrobat Studio ($24.99/mo) includes AI Assistant to summarize contract terms and compare agreements before signing (4:48).
-
-**Key Chapters:** [0:00 What is the best eSignature tool in 2026?](https://www.youtube.com/watch?v=2_0rEfzXRSM&t=0s) · [0:36 Adobe Acrobat eSignature plans compared](https://www.youtube.com/watch?v=2_0rEfzXRSM&t=36s) · [1:16 What should you look for in an eSignature tool?](https://www.youtube.com/watch?v=2_0rEfzXRSM&t=76s) · [2:07 How to request an eSignature in Adobe Acrobat](https://www.youtube.com/watch?v=2_0rEfzXRSM&t=127s) · [2:51 Can you sign without an Adobe account?](https://www.youtube.com/watch?v=2_0rEfzXRSM&t=171s) · [3:09 How to edit a PDF before sending it for signature](https://www.youtube.com/watch?v=2_0rEfzXRSM&t=189s) · [3:43 How to set signing order and reminders](https://www.youtube.com/watch?v=2_0rEfzXRSM&t=223s) · [4:13 How to track signed agreements and the audit trail](https://www.youtube.com/watch?v=2_0rEfzXRSM&t=253s) · [4:42 Can AI check a contract before you sign?](https://www.youtube.com/watch?v=2_0rEfzXRSM&t=282s) · [5:38 How to send one document to many people for signature](https://www.youtube.com/watch?v=2_0rEfzXRSM&t=338s)
 
 ---

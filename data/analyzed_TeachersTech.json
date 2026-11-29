@@ -164,33 +164,6 @@
         "Google Calendar",
         "Google Drive"
       ]
-    },
-    {
-      "video_id": "2_0rEfzXRSM",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "automation",
-        "sponsored-tool"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "demo_start_time": 207,
-      "practical_summary": "This video compares different eSignature plans in Adobe Acrobat by testing them against three common business contract scenarios. Viewers learn how to send, track, edit PDFs, and use AI to review contracts in a single app.",
-      "practical_takeaways": [
-        "Adobe Acrobat Standard ($14.99/mo) handles basic e-signatures, PDF editing, and tracking for freelancers (0:42).",
-        "Adobe Acrobat Studio ($24.99/mo) includes AI Assistant to summarize contract terms and compare agreements before signing (4:48)."
-      ],
-      "tools_mentioned": [
-        "Adobe Acrobat",
-        "Adobe Acrobat Standard",
-        "Adobe Acrobat Pro",
-        "Adobe Acrobat Studio",
-        "Adobe Acrobat Reader"
-      ]
     }
   ]
 }

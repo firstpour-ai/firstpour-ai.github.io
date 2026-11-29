@@ -215,29 +215,6 @@
         "ChatGPT",
         "Claude"
       ]
-    },
-    {
-      "video_id": "Df_FbS8PxTE",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "creative-media",
-        "sponsored-tool"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "demo_start_time": 206,
-      "practical_summary": "Learn how to use Movavi Video Editor 2027 to build complete product review videos using customizable templates, drag-and-drop blocks, and AI-powered editing tools like automatic silence removal and auto-subtitles.",
-      "practical_takeaways": [
-        "Learn how to use modular template blocks to quickly layout your video edits without starting from an empty timeline (3:30).",
-        "Discover how to apply built-in AI tools to automatically remove silence, clear background noise, and generate subtitles (14:30)."
-      ],
-      "tools_mentioned": [
-        "Movavi Video Editor"
-      ]
     }
   ]
 }
