@@ -136,7 +136,7 @@ def load_site_config() -> dict[str, Any]:
         "brand_name": "First Pour AI",
         "brand_short": "First Pour AI",
         "tagline": "Skip the hype. Watch the AI guides worth your time.",
-        "description": "Warm, plain-English reviews of new AI video tutorials plus a two-host Saturday morning podcast recap.",
+        "description": "Warm, plain-English reviews of new AI walkthroughs and guides plus a two-host Saturday morning podcast recap.",
         "site_url": "https://firstpour-ai.github.io/",
         "clarity_id": "zl47yyvamd",
         "podcast_title": "First Pour AI — Saturday Morning Recap",
@@ -491,6 +491,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     * { box-sizing: border-box; }
     html, body { max-width: 100%; overflow-x: hidden; scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     body {
       margin: 0;
       background: var(--bg);
@@ -499,6 +503,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       line-height: 1.55;
       -webkit-font-smoothing: antialiased;
     }
+    h1, h2, h3, .podcast-title, .spotlight-title, .card-title { text-wrap: balance; }
+    .hero-sub, .summary, .host-bio, .podcast-desc, .spotlight-summary { text-wrap: pretty; }
     .mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
     .serif { font-family: var(--serif); }
 
@@ -629,7 +635,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     .ch-arrow:hover { border-color: var(--accent); color: var(--accent); }
     .channels-grid {
       display: flex; gap: 12px; overflow-x: auto; scroll-behavior: smooth;
-      scroll-snap-type: x mandatory; padding: 2px 2px 6px; scrollbar-width: none;
+      scroll-snap-type: x mandatory; padding: 4px 10px 8px; margin: 0 -10px;
+      scroll-padding-inline: 10px; scrollbar-width: none;
     }
     .channels-grid::-webkit-scrollbar { display: none; }
     .ch-card {
@@ -710,6 +717,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       border-radius: 999px; padding: 8px 14px; font-family: inherit; font-size: 0.86rem; outline: none;
     }
     .search-wrap input[type="search"] { width: 100%; padding-right: 38px; }
+    input[type="search"]::placeholder { color: var(--muted); opacity: 1; }
     input[type="search"]:focus, select:focus { border-color: var(--accent); }
     .kbd-hint {
       position: absolute; right: 12px; pointer-events: none;
@@ -760,13 +768,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     .thumb { width: 100%; height: 100%; object-fit: cover; display: block; }
     .thumb-play {
       position: absolute; left: 6px; top: 6px;
-      background: rgba(28, 25, 23, 0.8); color: #fff;
-      font-size: 0.68rem; font-weight: 700; padding: 2px 7px; border-radius: 999px;
+      background: rgba(28, 25, 23, 0.82); color: #fff;
+      font-size: 0.72rem; font-weight: 700; padding: 2px 7px; border-radius: 999px;
     }
     .thumb-dur {
       position: absolute; right: 6px; bottom: 6px;
-      background: rgba(28, 25, 23, 0.85); color: #fff;
-      padding: 2px 6px; border-radius: 5px; font-size: 0.68rem;
+      background: rgba(28, 25, 23, 0.86); color: #fff;
+      padding: 2px 6px; border-radius: 5px; font-size: 0.72rem;
     }
 
     .card-head-right { flex: 1; min-width: 0; }
@@ -847,16 +855,18 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     }
     .podcast-title { font-family: var(--serif); font-size: 1.25rem; font-weight: 500; margin: 0 0 4px; }
     .podcast-desc { font-size: 0.85rem; color: var(--muted); margin: 0; }
-    .host-intro-block { display: flex; gap: 14px; align-items: flex-start; }
-    @media (max-width: 520px) { .host-intro-block { flex-direction: column; gap: 10px; } }
-    .host-avatars { display: flex; align-items: center; flex-shrink: 0; }
+    .host-intro-block { display: flex; gap: 16px; align-items: flex-start; }
+    @media (max-width: 560px) { .host-intro-block { flex-direction: column; gap: 12px; } }
+    .host-avatars { display: flex; align-items: flex-start; gap: 10px; flex-shrink: 0; }
+    .host-avatar-item { display: flex; flex-direction: column; align-items: center; gap: 5px; }
     .host-avatar {
-      width: 54px; height: 54px; border-radius: 999px; object-fit: cover;
-      border: 2px solid var(--paper); box-shadow: 0 0 0 1px var(--accent-line);
+      width: 84px; height: 84px; border-radius: 999px; object-fit: cover; object-position: center 20%;
+      border: 2.5px solid var(--paper); box-shadow: 0 2px 10px rgba(28, 25, 23, 0.08), 0 0 0 1.5px var(--accent-line);
       background: var(--bg);
     }
-    .host-avatar + .host-avatar { margin-left: -12px; }
-    .host-bio { font-size: 0.79rem; color: var(--ink-soft); margin: 6px 0 0; line-height: 1.45; }
+    @media (max-width: 560px) { .host-avatar { width: 72px; height: 72px; } }
+    .host-name { font-size: 0.72rem; font-weight: 600; color: var(--muted); line-height: 1; }
+    .host-bio { font-size: 0.8rem; color: var(--ink-soft); margin: 7px 0 0; line-height: 1.48; }
     .podcast-controls { display: flex; flex-direction: column; gap: 8px; }
     .podcast-controls audio { width: 100%; height: 40px; border-radius: 999px; }
     .podcast-script { font-size: 0.79rem; color: var(--muted); }
@@ -1042,7 +1052,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         <button class="tier-btn" data-tier="saved" id="savedTabBtn" type="button">Saved (0)</button>
       </div>
       <div class="search-wrap">
-        <input type="search" id="searchInput" placeholder="Search topics, AI tools, or tutorials..." />
+        <input type="search" id="searchInput" placeholder="Search topics, AI tools, or guides..." />
         <kbd class="kbd-hint mono">/</kbd>
       </div>
       <select id="sortSelect" aria-label="Sort videos">
@@ -1086,7 +1096,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <div>
       <strong>How videos are grouped:</strong>
       <strong>Top Picks</strong> are clear, practical walkthroughs you can follow today ·
-      <strong>Worth a Look</strong> are solid demos and model breakdowns ·
+      <strong>Worth a Look</strong> are solid walkthroughs and tool breakdowns ·
       <strong>Light / Skip</strong> are brief news clips or teasers.
     </div>
     <div class="mono" id="coverageStamp"></div>
@@ -1200,7 +1210,7 @@ function prettyTag(t) {
     "model-benchmarks": "Model Tests",
     "ai-news": "AI News",
     "automation": "Automation",
-    "tutorials": "Tutorials"
+    "tutorials": "Guides & How-Tos"
   };
   if (map[t]) return map[t];
   return t.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
@@ -1401,7 +1411,7 @@ function renderSpotlight(excludeId = null) {
           <button class="mini-icon-btn" id="shuffleSpotlightBtn" type="button" title="Show a different Top Pick">↻ Another</button>
         </div>
       </div>
-      <h3 class="spotlight-title" id="spotlightTitleBtn">${esc(spotlightVideo.title)}</h3>
+      <h2 class="spotlight-title" id="spotlightTitleBtn">${esc(spotlightVideo.title)}</h2>
       <p class="spotlight-summary">${esc(spotlightVideo.practical_summary)}</p>
     </div>
   `;
@@ -1517,8 +1527,14 @@ function renderPodcastBar() {
   bar.innerHTML = `
     <div class="host-intro-block">
       <div class="host-avatars">
-        <img class="host-avatar" src="assets/maya-avatar.jpg" alt="Maya caricature portrait" />
-        <img class="host-avatar" src="assets/sam-avatar.jpg" alt="Sam caricature portrait" />
+        <div class="host-avatar-item">
+          <img class="host-avatar" src="assets/maya-avatar.jpg" alt="Maya caricature portrait" width="84" height="84" />
+          <span class="host-name">Maya</span>
+        </div>
+        <div class="host-avatar-item">
+          <img class="host-avatar" src="assets/sam-avatar.jpg" alt="Sam caricature portrait" width="84" height="84" />
+          <span class="host-name">Sam</span>
+        </div>
       </div>
       <div>
         <div class="podcast-kicker">Saturday Audio Recap · Maya &amp; Sam · ${dur}</div>
@@ -1579,7 +1595,7 @@ function renderDiscoveries() {
     const isSaved = savedIds.has(v.video_id);
     const subs = v.subscriber_count ? `${fmtViews(v.subscriber_count)} subs` : "";
     const demoBtn = v.demo_start_time
-      ? `<button class="demo-btn" data-vid="${esc(v.video_id)}" data-start="${v.demo_start_time}" type="button">⚡ Jump to Demo (${fmtTime(v.demo_start_time)})</button>`
+      ? `<button class="demo-btn" data-vid="${esc(v.video_id)}" data-start="${v.demo_start_time}" type="button" title="Skip intro and jump straight to the walkthrough">⚡ Jump to Walkthrough (${fmtTime(v.demo_start_time)})</button>`
       : "";
     return `
       <article class="card">
@@ -1790,7 +1806,7 @@ function renderCards() {
         `).join("")}
       </div>` : "";
     const demoBtnHtml = v.demo_start_time
-      ? `<button class="demo-btn" data-vid="${esc(v.video_id)}" data-start="${v.demo_start_time}" type="button" title="Skip intro and jump straight to demo">⚡ Jump to Demo (${fmtTime(v.demo_start_time)})</button>`
+      ? `<button class="demo-btn" data-vid="${esc(v.video_id)}" data-start="${v.demo_start_time}" type="button" title="Skip intro and jump straight to the walkthrough">⚡ Jump to Walkthrough (${fmtTime(v.demo_start_time)})</button>`
       : "";
     const sibs = siblingsByLead[v.video_id] || [];
     const clusterHtml = sibs.length ? `

@@ -3,11 +3,11 @@
   <channel>
     <title>First Pour AI — Saturday Morning Recap</title>
     <link>https://firstpour-ai.github.io/</link>
-    <description>A cozy 4-minute two-host weekend catch-up on the week's most practical AI tutorials, without tech jargon or hype.</description>
+    <description>A cozy 4-minute two-host weekend catch-up on the week's most practical AI guides, without tech jargon or hype.</description>
     <language>en-us</language>
     <atom:link href="https://firstpour-ai.github.io/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>First Pour AI (Maya &amp; Sam)</itunes:author>
-    <itunes:summary>A cozy 4-minute two-host weekend catch-up on the week's most practical AI tutorials, without tech jargon or hype.</itunes:summary>
+    <itunes:summary>A cozy 4-minute two-host weekend catch-up on the week's most practical AI guides, without tech jargon or hype.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:owner>
