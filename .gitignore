@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+data/compact_for_analysis.txt
+drive_folders.json
+.DS_Store
+Thumbs.db

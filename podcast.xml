@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>First Pour AI — Saturday Morning Recap</title>
+    <link>https://firstpour-ai.github.io/</link>
+    <description>A cozy 4-minute two-host weekend catch-up on the week's most practical AI tutorials, without tech jargon or hype.</description>
+    <language>en-us</language>
+    <atom:link href="https://firstpour-ai.github.io/podcast.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>First Pour AI (Maya &amp; Sam)</itunes:author>
+    <itunes:summary>A cozy 4-minute two-host weekend catch-up on the week's most practical AI tutorials, without tech jargon or hype.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner>
+      <itunes:name>First Pour AI</itunes:name>
+      <itunes:email>firstpourai@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://firstpour-ai.github.io/assets/podcast-cover.jpg" />
+    <itunes:category text="Technology">
+      <itunes:category text="Tech News" />
+    </itunes:category>
+    <item>
+      <title>Welcome to First Pour AI: Cutting Through the Hype</title>
+      <description>In the premiere episode of First Pour AI, Maya and Sam welcome listeners over morning coffee to break down this week's most practical AI video guides without the hype.</description>
+      <itunes:summary>In the premiere episode of First Pour AI, Maya and Sam welcome listeners over morning coffee to break down this week's most practical AI video guides without the hype.</itunes:summary>
+      <link>https://firstpour-ai.github.io/</link>
+      <guid isPermaLink="false">first-pour-ai-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 19:31:24 +0000</pubDate>
+      <enclosure url="https://firstpour-ai.github.io/audio/2026-11-29.mp3" length="1906892" type="audio/mpeg" />
+      <itunes:duration>159</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
