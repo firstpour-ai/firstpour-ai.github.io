@@ -855,16 +855,16 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     }
     .podcast-title { font-family: var(--serif); font-size: 1.25rem; font-weight: 500; margin: 0 0 4px; }
     .podcast-desc { font-size: 0.85rem; color: var(--muted); margin: 0; }
-    .host-intro-block { display: flex; gap: 16px; align-items: flex-start; }
-    @media (max-width: 560px) { .host-intro-block { flex-direction: column; gap: 12px; } }
-    .host-avatars { display: flex; align-items: flex-start; gap: 10px; flex-shrink: 0; }
-    .host-avatar-item { display: flex; flex-direction: column; align-items: center; gap: 5px; }
+    .host-intro-block { display: flex; gap: 16px; align-items: center; }
+    @media (max-width: 560px) { .host-intro-block { gap: 13px; align-items: flex-start; } }
+    .host-avatars { display: flex; flex-direction: column; align-items: center; gap: 10px; flex-shrink: 0; }
+    .host-avatar-item { display: flex; flex-direction: column; align-items: center; gap: 4px; }
     .host-avatar {
-      width: 84px; height: 84px; border-radius: 999px; object-fit: cover; object-position: center 20%;
+      width: 82px; height: 82px; border-radius: 999px; object-fit: cover; object-position: center 20%;
       border: 2.5px solid var(--paper); box-shadow: 0 2px 10px rgba(28, 25, 23, 0.08), 0 0 0 1.5px var(--accent-line);
       background: var(--bg);
     }
-    @media (max-width: 560px) { .host-avatar { width: 72px; height: 72px; } }
+    @media (max-width: 560px) { .host-avatar { width: 68px; height: 68px; } }
     .host-name { font-size: 0.72rem; font-weight: 600; color: var(--muted); line-height: 1; }
     .host-bio { font-size: 0.8rem; color: var(--ink-soft); margin: 7px 0 0; line-height: 1.48; }
     .podcast-controls { display: flex; flex-direction: column; gap: 8px; }
@@ -1528,11 +1528,11 @@ function renderPodcastBar() {
     <div class="host-intro-block">
       <div class="host-avatars">
         <div class="host-avatar-item">
-          <img class="host-avatar" src="assets/maya-avatar.jpg" alt="Maya caricature portrait" width="84" height="84" />
+          <img class="host-avatar" src="assets/maya-avatar.jpg" alt="Maya caricature portrait" width="82" height="82" />
           <span class="host-name">Maya</span>
         </div>
         <div class="host-avatar-item">
-          <img class="host-avatar" src="assets/sam-avatar.jpg" alt="Sam caricature portrait" width="84" height="84" />
+          <img class="host-avatar" src="assets/sam-avatar.jpg" alt="Sam caricature portrait" width="82" height="82" />
           <span class="host-name">Sam</span>
         </div>
       </div>
