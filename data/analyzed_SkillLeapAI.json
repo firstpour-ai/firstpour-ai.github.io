@@ -2,6 +2,33 @@
   "channel_slug": "SkillLeapAI",
   "videos": [
     {
+      "video_id": "CmSVWd0TV-g",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "app-and-web-building",
+        "skills-and-prompts",
+        "automation",
+        "claude-code"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 15,
+      "practical_summary": "Learn how to convert Claude AI artifacts directly into installed Mac or PC desktop apps complete with custom icons, menu bar utilities, and file system permissions.",
+      "practical_takeaways": [
+        "Turn any web artifact created inside the Claude desktop app into a standalone desktop tool by clicking Share and selecting Install as app (0:18).",
+        "Build system-level productivity utilities—such as folder sorters and teleprompters—by granting the installed app permission to read desktop files and run commands (8:00)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Desktop",
+        "Claude Code"
+      ]
+    },
+    {
       "video_id": "m787D6i0hbU",
       "source_basis": "Gemini Video + Description",
       "tags": [

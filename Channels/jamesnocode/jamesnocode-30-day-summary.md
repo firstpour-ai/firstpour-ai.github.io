@@ -1,15 +1,30 @@
 # @jamesnocode (James NoCode) — 30-Day AI Practical Summary
 
 - **Window:** 2026-10-31 to 2026-11-30 (30 days)
-- **Videos Analyzed:** 7 *(skipped 0 Shorts <= 90s)*
-- **Average Usefulness Score:** 9.29 / 10 | **Must-Watch (8–10):** 6
-- **Top Tags:** `#app-and-web-building`, `#ai-agents`, `#mcp-and-tools`, `#skills-and-prompts`, `#gemini`
+- **Videos Analyzed:** 8 *(skipped 0 Shorts <= 90s)*
+- **Average Usefulness Score:** 9.25 / 10 | **Must-Watch (8–10):** 7
+- **Top Tags:** `#app-and-web-building`, `#ai-agents`, `#mcp-and-tools`, `#skills-and-prompts`, `#chatgpt`
+
+---
+
+## [Build a Real CRM App with OpenCode + Flowglad (Full Beginner to Advanced Tutorial)](https://www.youtube.com/watch?v=-xC_qHF8CCo)
+**Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
+**Date:** 2026-11-30 · **Duration:** 35m 30s · **Views:** 295 · **Basis:** Gemini Video + Chapters + Description  
+**Tags:** `#chatgpt` `#app-and-web-building` `#ai-agents` `#mcp-and-tools` `#sponsored-tool`
+
+**Practical Summary:** Learn how to build a custom customer management application by pairing OpenCode—an open-source AI coding assistant—with Flowglad to connect backend databases, email triggers, and Google Sheets without manual coding.
+
+**Key Takeaways:**
+- Connect OpenCode to external app services through Flowglad's authentication setup using step-by-step prompt instructions (15:55).
+- Organize complex AI software builds into incremental steps using project specification files (spec.md and agents.md) to keep your assistant focused (20:16).
+
+**Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=-xC_qHF8CCo&t=0s) · [2:17 Part 1: What Flowglad is](https://www.youtube.com/watch?v=-xC_qHF8CCo&t=137s) · [4:40 Part 2: A tour of Flowglad](https://www.youtube.com/watch?v=-xC_qHF8CCo&t=280s) · [7:51 Part 3: Build the CRM with OpenCode](https://www.youtube.com/watch?v=-xC_qHF8CCo&t=471s) · [8:02 What OpenCode is](https://www.youtube.com/watch?v=-xC_qHF8CCo&t=482s) · [10:03 Create a project in OpenCode](https://www.youtube.com/watch?v=-xC_qHF8CCo&t=603s) · [11:21 Build and Plan modes](https://www.youtube.com/watch?v=-xC_qHF8CCo&t=681s) · [12:07 Pick a model and a provider](https://www.youtube.com/watch?v=-xC_qHF8CCo&t=727s) · [15:55 Connect OpenCode to Flowglad (MCP + OAuth)](https://www.youtube.com/watch?v=-xC_qHF8CCo&t=955s) · [19:05 Check the Flowglad tools](https://www.youtube.com/watch?v=-xC_qHF8CCo&t=1145s)
 
 ---
 
 ## [Learn 90% of the NEW Google Antigravity in 20 Minutes (2026 Update)](https://www.youtube.com/watch?v=KUtFranDRaw)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-26 · **Duration:** 21m 24s · **Views:** 7,408 · **Basis:** Chapters + Description  
+**Date:** 2026-11-26 · **Duration:** 21m 24s · **Views:** 7,532 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#app-and-web-building` `#automation`
 
 **Practical Summary:** 21-minute comprehensive tour and live build ('Fridge Chef') in the redesigned Google Antigravity: Software Engineering vs. Knowledge Work layouts, Gemini 4 Carbon/Hydrogen/Neon, Orchestrator, Swarm, Marketplace plugins, /schedule automations, Voice Mode, Remote Control, and built-in browser testing with real cost breakdown.
@@ -24,7 +39,7 @@
 
 ## [Learn 90% Of Supabase In Under 25 Minutes (2026 Tutorial)](https://www.youtube.com/watch?v=Pp6aTBoD0DM)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-20 · **Duration:** 22m 46s · **Views:** 1,351 · **Basis:** Chapters + Description  
+**Date:** 2026-11-20 · **Duration:** 22m 46s · **Views:** 1,365 · **Basis:** Chapters + Description  
 **Tags:** `#app-and-web-building` `#mcp-and-tools` `#ai-agents`
 
 **Practical Summary:** 23-minute end-to-end Supabase tutorial connecting a real coding agent to build 'Gift Stash'—covering Postgres tables, SQL Editor, Auth/Logins, Row Level Security, Storage, Realtime updates, and Edge Functions.
@@ -38,7 +53,7 @@
 
 ## [Learn 90% of Google AI Studio’s Advanced Features in Under 25 Minutes (2026)](https://www.youtube.com/watch?v=fVBpYMZzN-0)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-17 · **Duration:** 23m 59s · **Views:** 1,411 · **Basis:** Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 23m 59s · **Views:** 1,418 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#antigravity` `#app-and-web-building` `#mcp-and-tools`
 
 **Practical Summary:** This deep dive shows you how to use Google's AI playground to test ideas, connect to Google Maps, and sync your work directly to your coding tools. It covers everything from setting rules to tracking your actual costs.
@@ -53,7 +68,7 @@
 
 ## [The Best Free AI Models in OpenCode: I Tested The Top Ones (2026)](https://www.youtube.com/watch?v=WY5-O853Xsg)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-13 · **Duration:** 17m 33s · **Views:** 6,459 · **Basis:** Chapters + Description  
+**Date:** 2026-11-13 · **Duration:** 17m 33s · **Views:** 6,534 · **Basis:** Chapters + Description  
 **Tags:** `#model-benchmarks` `#app-and-web-building`
 
 **Practical Summary:** 17.5-minute 3-round head-to-head test (build, rule change, bug fix) comparing free coding models inside OpenCode—DeepSeek, GLM, Beam, and MiMo—with a clear podium ranking.
@@ -67,7 +82,7 @@
 
 ## [Learn 90% of DeepSeek Harness in Under 20 Minutes (Claude Code Alternative)](https://www.youtube.com/watch?v=Szq0P5vEoAs)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 16m 53s · **Views:** 5,216 · **Basis:** Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 16m 53s · **Views:** 5,282 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#ai-agents` `#app-and-web-building` `#skills-and-prompts`
 
 **Practical Summary:** 17-minute walkthrough of DeepSeek Harness (Claude Code alternative)—covering desktop/web setup, plan mode, subagents, custom plugin creation, automation tasks, cost, and privacy.
@@ -81,7 +96,7 @@
 
 ## [Learn 90% of Codex In Under 20 Minutes (2026 Tutorial)](https://www.youtube.com/watch?v=KlpTiPmidpk)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-04 · **Duration:** 18m 19s · **Views:** 2,901 · **Basis:** Chapters + Description  
+**Date:** 2026-11-04 · **Duration:** 18m 19s · **Views:** 2,937 · **Basis:** Chapters + Description  
 **Tags:** `#chatgpt` `#app-and-web-building` `#ai-agents` `#skills-and-prompts`
 
 **Practical Summary:** 18-minute practical guide to OpenAI Codex: AGENTS.md setup, plan-first builds, git worktrees for risky edits, subagents, automated code review, custom skills, and scheduled tasks.
@@ -95,7 +110,7 @@
 
 ## [Master OpenCode 2.0 in Under an Hour: Full Course for Beginners (2026)](https://www.youtube.com/watch?v=aLeDrIRbTC8)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-02 · **Duration:** 51m 10s · **Views:** 10,530 · **Basis:** Chapters + Description  
+**Date:** 2026-11-02 · **Duration:** 51m 10s · **Views:** 10,697 · **Basis:** Chapters + Description  
 **Tags:** `#app-and-web-building` `#mcp-and-tools` `#skills-and-prompts`
 
 **Practical Summary:** This is a complete beginner's course on using a free AI coding tool, covering everything from installation to managing helper bots and permissions. It is a perfect starting point for anyone wanting to build apps with AI for free.

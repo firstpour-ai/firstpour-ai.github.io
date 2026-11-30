@@ -370,28 +370,6 @@
         "Anthropic Sonnet 5.5",
         "Anthropic Haiku 5.5"
       ]
-    },
-    {
-      "video_id": "rl6QMOrwY5w",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "model-benchmarks",
-        "ai-business",
-        "sponsored-tool"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 1,
-        "shelf_life": 1
-      },
-      "practical_summary": "12-minute analysis of why teams adopt open-weight/Chinese coding models like Kimi K3.1 Pro (price, 'good enough' benchmarks, deployment control, and security trade-offs).",
-      "practical_takeaways": [
-        "Weigh cost vs. data-residency requirements before routing enterprise code through third-party hosted open-weight APIs."
-      ],
-      "tools_mentioned": [
-        "Kimi K3.1 Pro"
-      ]
     }
   ]
 }

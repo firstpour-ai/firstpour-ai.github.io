@@ -2,6 +2,32 @@
   "channel_slug": "dylandavisAI",
   "videos": [
     {
+      "video_id": "BfqRf9YZCM4",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "claude-workspace",
+        "mcp-and-tools",
+        "ai-agents",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 177,
+      "practical_summary": "Learn how to safely configure permissions for Claude desktop plugins and app integrations so your AI assistant can work autonomously without accidentally sending unapproved emails or deleting files.",
+      "practical_takeaways": [
+        "Categorize permissions by risk: assign safe read/draft actions to Always Allow, easily reversible changes to Needs Approval, and non-reversible actions like sending or deleting to Always Ask or Blocked (08:46).",
+        "For tasks involving more than 10 to 15 large files, sync them locally to your computer rather than using cloud app plugins to avoid plugin data caps (10:01)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Desktop"
+      ]
+    },
+    {
       "video_id": "QOJcTAmJSiw",
       "source_basis": "Gemini Video + Description",
       "tags": [
@@ -387,32 +413,6 @@
         "ChatGPT",
         "Claude",
         "Gemini"
-      ]
-    },
-    {
-      "video_id": "pEUn-a3Swks",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "skills-and-prompts",
-        "automation",
-        "claude-workspace",
-        "education"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "This video breaks down seven internal AI usage habits from Anthropic's research on its own employees, providing exact prompt templates to stop bottlenecking agents, automate repetitive tasks, and optimize AI context.",
-      "practical_takeaways": [
-        "Ask all clarifying questions upfront before starting long tasks so the AI can run uninterrupted while you are in meetings (01:53).",
-        "Convert any task performed twice into a reusable skill or custom instruction prompt rather than executing it manually a third time (03:39).",
-        "Require long AI responses to start with a 3-line executive summary covering findings, required approvals, and uncertainties to cut reading time (04:50)."
-      ],
-      "tools_mentioned": [
-        "Claude",
-        "ChatGPT"
       ]
     }
   ]

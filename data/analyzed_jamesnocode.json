@@ -2,6 +2,37 @@
   "channel_slug": "jamesnocode",
   "videos": [
     {
+      "video_id": "-xC_qHF8CCo",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "app-and-web-building",
+        "ai-agents",
+        "mcp-and-tools",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 600,
+      "practical_summary": "Learn how to build a custom customer management application by pairing OpenCode—an open-source AI coding assistant—with Flowglad to connect backend databases, email triggers, and Google Sheets without manual coding.",
+      "practical_takeaways": [
+        "Connect OpenCode to external app services through Flowglad's authentication setup using step-by-step prompt instructions (15:55).",
+        "Organize complex AI software builds into incremental steps using project specification files (spec.md and agents.md) to keep your assistant focused (20:16)."
+      ],
+      "tools_mentioned": [
+        "OpenCode",
+        "Flowglad",
+        "Gmail",
+        "Google Sheets",
+        "OpenAI GPT-6",
+        "DeepSeek",
+        "OpenRouter"
+      ]
+    },
+    {
       "video_id": "KUtFranDRaw",
       "source_basis": "Chapters + Description",
       "tags": [
