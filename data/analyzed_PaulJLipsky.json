@@ -2,6 +2,37 @@
   "channel_slug": "PaulJLipsky",
   "videos": [
     {
+      "video_id": "tZFwxWID-qE",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "app-and-web-building",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "demo_start_time": 211,
+      "practical_summary": "Explore five ways smart users are leveraging AI right now, from building custom apps and avoiding AI-generated fluff to reducing screen time and saving money with autonomous agents.",
+      "practical_takeaways": [
+        "Build custom apps or use coding tools to create personalized software tailored to your specific needs without paying for subscriptions (0:25).",
+        "Use AI presentation tools like Gamma 5 to turn research and documents into high-quality visual decks (3:31)."
+      ],
+      "tools_mentioned": [
+        "Gamma",
+        "ChatGPT",
+        "Claude",
+        "Grok",
+        "Meta Muse",
+        "Claude Code",
+        "Codex"
+      ]
+    },
+    {
       "video_id": "U5Fnz5jaBzE",
       "source_basis": "Chapters + Description",
       "tags": [

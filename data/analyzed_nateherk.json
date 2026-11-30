@@ -2,6 +2,30 @@
   "channel_slug": "nateherk",
   "videos": [
     {
+      "video_id": "8FZPXup49MQ",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-news",
+        "model-benchmarks"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 0,
+        "shelf_life": 1
+      },
+      "demo_start_time": null,
+      "practical_summary": "An analysis of Anthropic CEO Dario Amodei's essay announcing a six-week delay in training the next Claude model to prioritize safety and security. The video breaks down how Claude was recently used to help solve a complex math problem, the implications of AI assisting in its own development, and concerns around model weights and geopolitical security.",
+      "practical_takeaways": [
+        "Anthropic delayed training its next frontier model by at least six weeks from November to January to focus on safety, security, and alignment (0:04)",
+        "A mathematician used Claude to solve the 167-year-old Riemann hypothesis math problem in about six weeks (1:44)"
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Code"
+      ]
+    },
+    {
       "video_id": "T8IReVFl-lM",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
@@ -564,33 +588,6 @@
       ],
       "tools_mentioned": [
         "AI Agency Offers"
-      ]
-    },
-    {
-      "video_id": "tcb5q_6jwvY",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "claude-workspace",
-        "claude-code",
-        "skills-and-prompts",
-        "automation"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 3,
-        "demo_proof": 1,
-        "shelf_life": 2
-      },
-      "practical_summary": "22-minute plain-English map of 25 'Claude 2.0' concepts organized into 5 parts—models ('The Brain'), surfaces ('Where You Use Claude'), outputs ('What Claude Makes'), context/memory ('What Claude Knows'), and autonomy ('Letting Claude Work' + Scheduled Tasks).",
-      "practical_takeaways": [
-        "Bookmark this as the cleanest single reference map if Anthropic's rapid feature releases (Duet, Projects, Skills, Scheduled Tasks, Docs/Slides) feel overwhelming."
-      ],
-      "tools_mentioned": [
-        "Claude",
-        "Claude Duet",
-        "Claude Projects",
-        "Claude Skills",
-        "Scheduled Tasks"
       ]
     }
   ]

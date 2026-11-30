@@ -1,15 +1,30 @@
 # @TeachersTech (Teacher's Tech) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-30 to 2026-11-29 (30 days)
-- **Videos Analyzed:** 6 *(skipped 0 Shorts <= 90s)*
-- **Average Usefulness Score:** 9.5 / 10 | **Must-Watch (8–10):** 6
-- **Top Tags:** `#automation`, `#app-and-web-building`, `#claude`, `#sponsored-tool`, `#claude-workspace`
+- **Window:** 2026-10-31 to 2026-11-30 (30 days)
+- **Videos Analyzed:** 7 *(skipped 0 Shorts <= 90s)*
+- **Average Usefulness Score:** 9.57 / 10 | **Must-Watch (8–10):** 7
+- **Top Tags:** `#automation`, `#app-and-web-building`, `#gemini`, `#claude`, `#sponsored-tool`
+
+---
+
+## [How to Use Google Antigravity Step by Step (It Builds More Than Apps)](https://www.youtube.com/watch?v=stp5ht7GHac)
+**Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
+**Date:** 2026-11-30 · **Duration:** 17m 09s · **Views:** 1,584 · **Basis:** Gemini Video + Chapters + Description  
+**Tags:** `#gemini` `#antigravity` `#app-and-web-building` `#automation`
+
+**Practical Summary:** Learn how to use Google Antigravity to build apps, browser games, and 3D-printable models entirely on your computer using plain-English instructions.
+
+**Key Takeaways:**
+- Download and set up Google Antigravity on Windows or Mac, configure permission levels, and organize your work using project folders (1:01).
+- Build a daily planner app called Focus Deck entirely from a spoken description, including habit tracking and timers (5:00).
+
+**Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=stp5ht7GHac&t=0s) · [0:29 What Google Antigravity is](https://www.youtube.com/watch?v=stp5ht7GHac&t=29s) · [1:01 Download, Windows and Mac, plans](https://www.youtube.com/watch?v=stp5ht7GHac&t=61s) · [1:48 Switch to the Knowledge Work layout](https://www.youtube.com/watch?v=stp5ht7GHac&t=108s) · [2:23 Projects are folders](https://www.youtube.com/watch?v=stp5ht7GHac&t=143s) · [3:07 Permission levels explained](https://www.youtube.com/watch?v=stp5ht7GHac&t=187s) · [4:08 Pick a model](https://www.youtube.com/watch?v=stp5ht7GHac&t=248s) · [5:00 Build an app: Focus Deck](https://www.youtube.com/watch?v=stp5ht7GHac&t=300s) · [7:20 Try the finished app](https://www.youtube.com/watch?v=stp5ht7GHac&t=440s) · [8:44 Ask for changes](https://www.youtube.com/watch?v=stp5ht7GHac&t=524s)
 
 ---
 
 ## [How to Build a Web App with Claude Code (It Puts It Online for You)](https://www.youtube.com/watch?v=HsbJ5vjVdf4)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-24 · **Duration:** 17m 51s · **Views:** 5,549 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 17m 51s · **Views:** 5,727 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#app-and-web-building` `#automation` `#sponsored-tool`
 
 **Practical Summary:** Learn how to use a virtual private server and Claude Code to build, secure, and publish a web application online from simple text prompts.
@@ -25,7 +40,7 @@
 
 ## [How to Use Claude Artifacts Step by Step (It's Not Just Chat Now)](https://www.youtube.com/watch?v=uYwE5e8LiN8)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-23 · **Duration:** 18m 38s · **Views:** 8,264 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 18m 38s · **Views:** 8,512 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#automation` `#app-and-web-building`
 
 **Practical Summary:** Learn how to use all six Claude artifact types—documents, slide decks, designs, spreadsheets, dashboards, and whiteboards—to build, edit, and export real working projects alongside your chat.
@@ -41,7 +56,7 @@
 
 ## [How to Make a Website with Gemini Notebook (It’s Instant!)](https://www.youtube.com/watch?v=fMJPfCa8Uns)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-19 · **Duration:** 9m 16s · **Views:** 32,764 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 9m 16s · **Views:** 33,238 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#automation` `#app-and-web-building` `#education`
 
 **Practical Summary:** Learn how to use Gemini Notebook's new feature to turn your documents, web links, or spreadsheets into interactive websites and dashboards using a single prompt.
@@ -56,7 +71,7 @@
 
 ## [Best free-trial PDF to Word Converters for Business (Adobe Acrobat tested)](https://www.youtube.com/watch?v=rRD8ygiTXQQ)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 8m 34s · **Views:** 282,318 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 8m 34s · **Views:** 281,967 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#automation` `#sponsored-tool`
 
 **Practical Summary:** This video tests Adobe Scan and Adobe Acrobat Pro for turning physical paper documents, contracts, and receipts into searchable PDFs and editable Microsoft Word files.
@@ -71,7 +86,7 @@
 
 ## [How to Build Your First AI Agent in Claude Code (It Runs Your Week)](https://www.youtube.com/watch?v=p_8qG98AtgY)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-11 · **Duration:** 19m 23s · **Views:** 120,428 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-11 · **Duration:** 19m 23s · **Views:** 123,117 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#ai-agents` `#automation` `#mcp-and-tools`
 
 **Practical Summary:** Build your own AI assistant to handle boring business chores like drafting emails and tracking inventory without writing a single line of code. This step-by-step guide shows you how to automate your weekly routine.
@@ -86,7 +101,7 @@
 
 ## [How to Use Google Gemini Step by Step (It Can Do Your Work Now)](https://www.youtube.com/watch?v=ntVTAaHL5KM)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-09 · **Duration:** 24m 45s · **Views:** 125,660 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-09 · **Duration:** 24m 45s · **Views:** 127,632 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#ai-agents` `#automation` `#app-and-web-building`
 
 **Practical Summary:** This video provides a complete step-by-step walkthrough of the latest Google Gemini features including Notebooks, Skills, Tasks, and Scheduled Actions using a continuous small-business coffee roaster example.

@@ -2,6 +2,34 @@
   "channel_slug": "TeachersTech",
   "videos": [
     {
+      "video_id": "stp5ht7GHac",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "app-and-web-building",
+        "automation",
+        "antigravity"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 30,
+      "practical_summary": "Learn how to use Google Antigravity to build apps, browser games, and 3D-printable models entirely on your computer using plain-English instructions.",
+      "practical_takeaways": [
+        "Download and set up Google Antigravity on Windows or Mac, configure permission levels, and organize your work using project folders (1:01).",
+        "Build a daily planner app called Focus Deck entirely from a spoken description, including habit tracking and timers (5:00)."
+      ],
+      "tools_mentioned": [
+        "Google Antigravity",
+        "Gemini",
+        "Godot",
+        "Blender",
+        "Bambu Studio"
+      ]
+    },
+    {
       "video_id": "HsbJ5vjVdf4",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
