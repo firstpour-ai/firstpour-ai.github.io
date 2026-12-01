@@ -1,15 +1,31 @@
 # @simpletivity (Simpletivity with Scott Friesen) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-31 to 2026-11-30 (30 days)
-- **Videos Analyzed:** 4 *(skipped 5 Shorts <= 90s)*
-- **Average Usefulness Score:** 8.5 / 10 | **Must-Watch (8–10):** 4
-- **Top Tags:** `#automation`, `#ai-business`, `#sponsored-tool`, `#gemini`, `#skills-and-prompts`
+- **Window:** 2026-11-01 to 2026-12-01 (30 days)
+- **Videos Analyzed:** 5 *(skipped 5 Shorts <= 90s)*
+- **Average Usefulness Score:** 8.6 / 10 | **Must-Watch (8–10):** 5
+- **Top Tags:** `#automation`, `#ai-business`, `#sponsored-tool`, `#gemini`, `#ai-agents`
+
+---
+
+## [How to use Gemini Tasks - Tutorial for Beginners](https://www.youtube.com/watch?v=Q4jdvtrZzpI)
+**Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
+**Date:** 2026-12-01 · **Duration:** 8m 39s · **Views:** 12,453 · **Basis:** Gemini Video + Chapters + Description  
+**Tags:** `#gemini` `#ai-agents` `#automation` `#skills-and-prompts`
+
+**Practical Summary:** Learn how to use Gemini Tasks to automate multi-step chores like auditing your email for subscriptions and organizing the data into a spreadsheet. You'll see how to connect your assistant to other apps and schedule these tasks to run automatically in the background.
+
+**Key Takeaways:**
+- Enable "Connectors" in the settings to let Gemini access your emails, documents, and other apps like Canva or Dropbox (0:46).
+- Switch to "Task" mode to run complex background jobs, such as scanning 90 days of emails to find recurring payments and drafting cancellation requests (1:55).
+- Set up "Scheduled Tasks" to repeat your workflows automatically on a weekly or monthly basis (6:37).
+
+**Key Chapters:** [0:00 What is Gemini Tasks?](https://www.youtube.com/watch?v=Q4jdvtrZzpI&t=0s) · [0:37 Connect Apps to Gemini](https://www.youtube.com/watch?v=Q4jdvtrZzpI&t=37s) · [1:40 Create a Gemini Task](https://www.youtube.com/watch?v=Q4jdvtrZzpI&t=100s) · [3:44 Review Gemini Results](https://www.youtube.com/watch?v=Q4jdvtrZzpI&t=224s) · [5:05 Draft Emails with Gemini](https://www.youtube.com/watch?v=Q4jdvtrZzpI&t=305s) · [6:08 Schedule Recurring Tasks](https://www.youtube.com/watch?v=Q4jdvtrZzpI&t=368s) · [7:29 Manage Scheduled Tasks](https://www.youtube.com/watch?v=Q4jdvtrZzpI&t=449s)
 
 ---
 
 ## [How to use Gemini Skills - Google AI Tutorial](https://www.youtube.com/watch?v=z5cSKYwaD4I)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-24 · **Duration:** 9m 25s · **Views:** 56,309 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 9m 25s · **Views:** 60,919 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Learn how to create custom 'Skills' in Google Gemini to automate repetitive tasks like summarizing meeting notes or generating specific reports with consistent formatting.
@@ -24,7 +40,7 @@
 
 ## [How to Never Forget a Follow-Up Email (3 Easy Steps)](https://www.youtube.com/watch?v=2ZsgJzOKR9w)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 9m 44s · **Views:** 2,554 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 9m 44s · **Views:** 2,591 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#ai-business` `#automation` `#sponsored-tool`
 
 **Practical Summary:** This guide demonstrates how to use AI-powered email features to prioritize client inquiries and automate follow-up reminders so you never lose a potential lead.
@@ -39,7 +55,7 @@
 
 ## [Meet Viktor: The AI Employee That Saves You 5 Hours a Week](https://www.youtube.com/watch?v=ilGGTkm2Yy8)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 9m 15s · **Views:** 2,652 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 9m 15s · **Views:** 2,664 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#ai-agents` `#automation` `#sponsored-tool` `#ai-business`
 
 **Practical Summary:** Learn how to use Viktor, an AI assistant that lives in Slack or Microsoft Teams, to automate business tasks like tracking client follow-ups and drafting personalized emails.
@@ -54,7 +70,7 @@
 
 ## [Turn Your Old Website into Something Fresh with AI](https://www.youtube.com/watch?v=FiF3Lb3virw)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-03 · **Duration:** 8m 33s · **Views:** 2,397 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-03 · **Duration:** 8m 33s · **Views:** 2,408 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#app-and-web-building` `#ai-business` `#sponsored-tool`
 
 **Practical Summary:** Learn how to modernize an outdated website using an AI-powered builder that generates a professional layout from simple text descriptions.

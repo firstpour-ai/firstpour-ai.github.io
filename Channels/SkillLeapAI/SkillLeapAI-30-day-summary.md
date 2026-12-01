@@ -1,6 +1,6 @@
 # @SkillLeapAI (Skill Leap AI) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-31 to 2026-11-30 (30 days)
+- **Window:** 2026-11-01 to 2026-12-01 (30 days)
 - **Videos Analyzed:** 7 *(skipped 20 Shorts <= 90s)*
 - **Average Usefulness Score:** 9.14 / 10 | **Must-Watch (8–10):** 7
 - **Top Tags:** `#claude`, `#skills-and-prompts`, `#automation`, `#app-and-web-building`, `#claude-code`
@@ -9,7 +9,7 @@
 
 ## [Claude is Now an App Factory for everyone](https://www.youtube.com/watch?v=CmSVWd0TV-g)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-30 · **Duration:** 14m 17s · **Views:** 78 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-30 · **Duration:** 14m 17s · **Views:** 8,266 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#app-and-web-building` `#skills-and-prompts` `#automation` `#claude-code`
 
 **Practical Summary:** Learn how to convert Claude AI artifacts directly into installed Mac or PC desktop apps complete with custom icons, menu bar utilities, and file system permissions.
@@ -22,7 +22,7 @@
 
 ## [Claude + Blender Is Insane](https://www.youtube.com/watch?v=m787D6i0hbU)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-25 · **Duration:** 15m 37s · **Views:** 60,832 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-25 · **Duration:** 15m 37s · **Views:** 64,096 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-workspace` `#automation` `#mcp-and-tools` `#creative-media`
 
 **Practical Summary:** You can now have Claude create full 3D animated commercials for you without ever having to learn complicated design software. Just give it a website link or a simple idea, and it will handle everything from the script to the final video.
@@ -35,7 +35,7 @@
 
 ## [Claude Sheets Full Tutorial (Plus Whiteboards and Data)](https://www.youtube.com/watch?v=05u-fDAC014)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 10m 58s · **Views:** 9,705 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 10m 58s · **Views:** 9,822 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** This video walks through how to use Claude's built-in office tools to turn messy text prompts into visual whiteboards, functional spreadsheets with active formulas, presentation slides, and animated data reports.
@@ -50,7 +50,7 @@
 
 ## [Claude Fable 5.2 Full Tutorial (Real Use Cases)](https://www.youtube.com/watch?v=B3KSjklvg-I)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-12 · **Duration:** 15m 20s · **Views:** 17,365 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-12 · **Duration:** 15m 20s · **Views:** 17,429 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#app-and-web-building` `#claude-code` `#skills-and-prompts` `#creative-media`
 
 **Practical Summary:** Explore 10 practical projects built using Claude Fable 5.2, ranging from interactive 3D web applications and desktop apps to 3D-printable files. Learn how to structure detailed prompts for complex web artifacts and leverage Claude Code for automated deployment.
@@ -65,7 +65,7 @@
 
 ## [How to Make a ChatGPT GIF (Full Tutorial)](https://www.youtube.com/watch?v=9FtoFKfzkv0)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 10m 07s · **Views:** 11,915 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-10 · **Duration:** 10m 07s · **Views:** 11,992 · **Basis:** Gemini Video + Description  
 **Tags:** `#chatgpt` `#skills-and-prompts` `#creative-media` `#sponsored-tool`
 
 **Practical Summary:** Learn how to use ChatGPT Images 2.6 to generate animated GIFs, maintain character consistency across chats with saved image references, and edit product scenes without altering branding text.
@@ -78,7 +78,7 @@
 
 ## [You Won’t Believe the Websites Claude Can Build Now](https://www.youtube.com/watch?v=6m9Wihe9sJ8)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-05 · **Duration:** 14m 29s · **Views:** 46,454 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-05 · **Duration:** 14m 29s · **Views:** 47,724 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#app-and-web-building` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Learn how to generate and launch interactive websites without writing code by feeding detailed style prompts into the Claude Code desktop app.
@@ -91,7 +91,7 @@
 
 ## [Claude Duet Is Here: The End of Prompting?](https://www.youtube.com/watch?v=ZdXXv-0aPfI)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-03 · **Duration:** 12m 36s · **Views:** 47,870 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-03 · **Duration:** 12m 36s · **Views:** 48,191 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#ai-agents` `#claude-workspace` `#automation` `#skills-and-prompts`
 
 **Practical Summary:** Anthropic's Claude Duet introduces proactive AI agents that message you first, running tasks in the background on cloud servers. This guide demonstrates how to set up automated morning briefs, manage project launches, and configure rules for proactive notifications.

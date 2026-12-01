@@ -398,37 +398,6 @@
         "Claude Code",
         "Baalda"
       ]
-    },
-    {
-      "video_id": "3BkoIxN-EXs",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "claude-workspace",
-        "automation",
-        "mcp-and-tools",
-        "ai-business"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "Learn a 5-step framework to build live, auto-updating dashboards in Claude using native connectors, complete with exact prompts and design best practices.",
-      "practical_takeaways": [
-        "Use a 5-step framework (Goal, Metrics, Check, Design, Build) to build focused dashboards that solve specific business questions (4:07).",
-        "Set up Claude routines to automatically refresh data and generate daily AI insights every morning (11:10)."
-      ],
-      "tools_mentioned": [
-        "Claude",
-        "Snowflake",
-        "BigQuery",
-        "Databricks",
-        "Redshift",
-        "ClickHouse",
-        "YouTube",
-        "Stripe"
-      ]
     }
   ]
 }

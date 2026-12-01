@@ -2,6 +2,37 @@
   "channel_slug": "simpletivity",
   "videos": [
     {
+      "video_id": "Q4jdvtrZzpI",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 17,
+      "practical_summary": "Learn how to use Gemini Tasks to automate multi-step chores like auditing your email for subscriptions and organizing the data into a spreadsheet. You'll see how to connect your assistant to other apps and schedule these tasks to run automatically in the background.",
+      "practical_takeaways": [
+        "Enable \"Connectors\" in the settings to let Gemini access your emails, documents, and other apps like Canva or Dropbox (0:46).",
+        "Switch to \"Task\" mode to run complex background jobs, such as scanning 90 days of emails to find recurring payments and drafting cancellation requests (1:55).",
+        "Set up \"Scheduled Tasks\" to repeat your workflows automatically on a weekly or monthly basis (6:37)."
+      ],
+      "tools_mentioned": [
+        "Google Gemini",
+        "Google Workspace",
+        "Gmail",
+        "Google Sheets",
+        "Canva",
+        "Dropbox",
+        "Wix"
+      ]
+    },
+    {
       "video_id": "z5cSKYwaD4I",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

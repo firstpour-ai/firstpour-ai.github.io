@@ -2,6 +2,35 @@
   "channel_slug": "googleantigravity",
   "videos": [
     {
+      "video_id": "3FGRgi9QxwY",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "antigravity",
+        "ai-agents",
+        "automation",
+        "ai-news"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 45,
+      "practical_summary": "Google Antigravity Episode 10 introduces new Gemini 4 models (Carbon, Hydrogen, and Neon) alongside advanced multi-agent features like Orchestrator and the /swarm command. It also highlights a redesigned app interface featuring a dedicated non-developer layout, cloud-hosted remote agents, real-time voice mode, and offline Gemma 4 vision support.",
+      "practical_takeaways": [
+        "Utilize Orchestrator mode and the /swarm command to dispatch multi-agent teams with automated verifiers across parallel coding tasks (1:41).",
+        "Access remote cloud-hosted agents that execute in the background, real-time voice control, and a streamlined Knowledge Work layout for non-technical workflows (3:48)."
+      ],
+      "tools_mentioned": [
+        "Google Antigravity",
+        "Gemini 4 Carbon",
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Neon",
+        "Gemma 4"
+      ]
+    },
+    {
       "video_id": "Li3fV7uA8Ww",
       "source_basis": "Gemini Video + Description",
       "tags": [

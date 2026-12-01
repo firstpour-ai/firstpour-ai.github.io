@@ -2,6 +2,37 @@
   "channel_slug": "KevinStratvert",
   "videos": [
     {
+      "video_id": "yP1itqkFJEY",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-business",
+        "automation",
+        "ai-agents",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 38,
+      "practical_summary": "This tutorial demonstrates how to use Gemini as a business assistant to automate market research, analyze internal spreadsheets, and generate complex deliverables like financial forecasts and slide decks. You will learn to connect your business apps, create reusable AI instructions called 'Skills,' and schedule recurring automated tasks.",
+      "practical_takeaways": [
+        "Connect Gemini to Google Workspace or third-party apps like HubSpot to allow the AI to analyze data directly from your spreadsheets and documents (2:11).",
+        "Build 'Skills' to store reusable prompt instructions for repetitive tasks, ensuring the AI follows specific brand guidelines every time (4:01).",
+        "Automate your workflow by using 'Schedules' to run complex data analysis or reporting tasks at specific times, such as every Monday morning (6:17)."
+      ],
+      "tools_mentioned": [
+        "Gemini",
+        "Google Sheets",
+        "Google Slides",
+        "Google Workspace",
+        "HubSpot",
+        "Microsoft 365"
+      ]
+    },
+    {
       "video_id": "tSnTC_gdaw0",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

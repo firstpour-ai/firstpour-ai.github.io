@@ -1,15 +1,31 @@
 # @KevinStratvert (Kevin Stratvert) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-31 to 2026-11-30 (30 days)
-- **Videos Analyzed:** 8 *(skipped 1 Shorts <= 90s)*
-- **Average Usefulness Score:** 9.12 / 10 | **Must-Watch (8–10):** 8
-- **Top Tags:** `#skills-and-prompts`, `#automation`, `#ai-agents`, `#chatgpt`, `#creative-media`
+- **Window:** 2026-11-01 to 2026-12-01 (30 days)
+- **Videos Analyzed:** 9 *(skipped 1 Shorts <= 90s)*
+- **Average Usefulness Score:** 9.11 / 10 | **Must-Watch (8–10):** 9
+- **Top Tags:** `#automation`, `#ai-agents`, `#skills-and-prompts`, `#sponsored-tool`, `#ai-business`
+
+---
+
+## [How to Use Gemini for Business](https://www.youtube.com/watch?v=yP1itqkFJEY)
+**Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
+**Date:** 2026-12-01 · **Duration:** 8m 52s · **Views:** 220 · **Basis:** Gemini Video + Chapters + Description  
+**Tags:** `#gemini` `#ai-business` `#automation` `#ai-agents` `#sponsored-tool`
+
+**Practical Summary:** This tutorial demonstrates how to use Gemini as a business assistant to automate market research, analyze internal spreadsheets, and generate complex deliverables like financial forecasts and slide decks. You will learn to connect your business apps, create reusable AI instructions called 'Skills,' and schedule recurring automated tasks.
+
+**Key Takeaways:**
+- Connect Gemini to Google Workspace or third-party apps like HubSpot to allow the AI to analyze data directly from your spreadsheets and documents (2:11).
+- Build 'Skills' to store reusable prompt instructions for repetitive tasks, ensuring the AI follows specific brand guidelines every time (4:01).
+- Automate your workflow by using 'Schedules' to run complex data analysis or reporting tasks at specific times, such as every Monday morning (6:17).
+
+**Key Chapters:** [0:00 Introduction](https://www.youtube.com/watch?v=yP1itqkFJEY&t=0s) · [0:38 Getting started and competitor research](https://www.youtube.com/watch?v=yP1itqkFJEY&t=38s) · [2:11 Connect your business apps](https://www.youtube.com/watch?v=yP1itqkFJEY&t=131s) · [2:51 Analyze sales data and customer feedback](https://www.youtube.com/watch?v=yP1itqkFJEY&t=171s) · [4:01 Create and use Skills](https://www.youtube.com/watch?v=yP1itqkFJEY&t=241s) · [5:46 Personalize Gemini with Memory](https://www.youtube.com/watch?v=yP1itqkFJEY&t=346s) · [6:17 Automate recurring tasks with Schedules](https://www.youtube.com/watch?v=yP1itqkFJEY&t=377s) · [7:05 Plan a complex business project](https://www.youtube.com/watch?v=yP1itqkFJEY&t=425s) · [7:53 Review the Google Sheets financial forecast](https://www.youtube.com/watch?v=yP1itqkFJEY&t=473s) · [8:17 Review the Google Slides presentation](https://www.youtube.com/watch?v=yP1itqkFJEY&t=497s)
 
 ---
 
 ## [How to Make a Roblox Game with AI (No Coding)](https://www.youtube.com/watch?v=tSnTC_gdaw0)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-23 · **Duration:** 11m 04s · **Views:** 58,246 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 11m 04s · **Views:** 65,005 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#chatgpt` `#ai-agents` `#skills-and-prompts` `#creative-media` `#sponsored-tool`
 
 **Practical Summary:** Learn how to build a complete Roblox obstacle course from scratch using AI prompts, including world design, animation, and automated playtesting.
@@ -24,7 +40,7 @@
 
 ## [How to Build an App with Microsoft Copilot (No Coding!)](https://www.youtube.com/watch?v=meVsuyn6XJg)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 6m 39s · **Views:** 89,269 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 6m 39s · **Views:** 91,920 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#app-and-web-building` `#skills-and-prompts` `#automation` `#sponsored-tool`
 
 **Practical Summary:** Learn how to transform a standard Excel spreadsheet into a functional, interactive business application with a dashboard and data-entry forms using simple English instructions.
@@ -39,7 +55,7 @@
 
 ## [How to Use Claude with Blender](https://www.youtube.com/watch?v=hnpNRoKdneo)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-18 · **Duration:** 5m 33s · **Views:** 126,839 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-18 · **Duration:** 5m 33s · **Views:** 131,961 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#mcp-and-tools` `#ai-agents` `#creative-media` `#automation`
 
 **Practical Summary:** Learn how to link Claude to the 3D design software Blender using a direct tool connection. This allows you to build, change, and animate 3D scenes just by describing what you want in plain English.
@@ -54,7 +70,7 @@
 
 ## [Why Laptops Are Getting So Expensive](https://www.youtube.com/watch?v=WAdkVxs-O4Y)
 **Score:** 9/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-12 · **Duration:** 7m 48s · **Views:** 31,031 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-12 · **Duration:** 7m 48s · **Views:** 31,228 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#chatgpt` `#ai-news` `#ai-business` `#education`
 
 **Practical Summary:** This video explains how the massive demand for AI data centers is driving up the cost of computer parts like memory and storage, making laptops more expensive or less powerful for the same price.
@@ -69,7 +85,7 @@
 
 ## [Create FREE Realistic AI Voices with Google AI Studio!](https://www.youtube.com/watch?v=shpOEg__ICo)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-11 · **Duration:** 5m 45s · **Views:** 62,883 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-11 · **Duration:** 5m 45s · **Views:** 64,023 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#creative-media` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Learn how to use Google AI Studio's free text-to-speech tool to generate realistic voices, customize tone with natural language prompts, and create multi-speaker dialogues.
@@ -84,7 +100,7 @@
 
 ## [How to Use Claude Code for FREE with Ollama](https://www.youtube.com/watch?v=NkkAwdm2k7s)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-10 · **Duration:** 7m 00s · **Views:** 265,383 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 7m 00s · **Views:** 271,823 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#ai-agents` `#automation` `#app-and-web-building`
 
 **Practical Summary:** Learn how to run Claude's coding tools entirely on your own computer for free. This method lets you build and edit software without paying for monthly subscriptions or cloud fees.
@@ -99,7 +115,7 @@
 
 ## [How to Use Ollama (Free Local AI)](https://www.youtube.com/watch?v=btMoPRHz8eM)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-05 · **Duration:** 6m 40s · **Views:** 317,048 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-05 · **Duration:** 6m 40s · **Views:** 322,150 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#automation` `#app-and-web-building` `#skills-and-prompts`
 
 **Practical Summary:** Learn how to set up and use Ollama to run powerful AI models directly on your computer for free, ensuring your data stays private and works without an internet connection. You will also see how to connect it to a coding assistant to build a functional website from scratch using only local resources.
@@ -114,7 +130,7 @@
 
 ## [vidIQ Tutorial for Beginners (Step-by-Step)](https://www.youtube.com/watch?v=I_192sI3UPM)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-03 · **Duration:** 13m 25s · **Views:** 26,090 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-03 · **Duration:** 13m 25s · **Views:** 26,506 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#ai-business` `#ai-agents` `#skills-and-prompts` `#sponsored-tool`
 
 **Practical Summary:** This tutorial demonstrates how to use vidIQ's AI-powered toolkit to find high-demand video topics, research keywords, and optimize your YouTube titles and thumbnails for better performance.

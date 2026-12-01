@@ -2,6 +2,33 @@
   "channel_slug": "TeachersTech",
   "videos": [
     {
+      "video_id": "5ZnBLrxJ45k",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "automation",
+        "skills-and-prompts",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 110,
+      "practical_summary": "This guide demonstrates how to transform static PDF documents into interactive presentations and audio briefings using Adobe Acrobat's AI Assistant.",
+      "practical_takeaways": [
+        "Generate a full slide deck from a PDF by selecting 'Read' then 'Explain as slides' in the Acrobat web interface (4:15).",
+        "Create a 'PDF Space' to combine multiple documents and generate a single presentation that synthesizes information from all of them (5:26)."
+      ],
+      "tools_mentioned": [
+        "Adobe Acrobat",
+        "Adobe Acrobat AI Assistant",
+        "Adobe Express",
+        "PowerPoint"
+      ]
+    },
+    {
       "video_id": "stp5ht7GHac",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

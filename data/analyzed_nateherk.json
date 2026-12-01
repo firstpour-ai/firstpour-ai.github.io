@@ -2,6 +2,36 @@
   "channel_slug": "nateherk",
   "videos": [
     {
+      "video_id": "2PfpYZjPAxM",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "creative-media",
+        "ai-business",
+        "ai-news"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "demo_start_time": 381,
+      "practical_summary": "In this interview, Higgsfield AI co-founder Mahi de Silva discusses how generative video platforms are reducing media production costs by up to 90%, allowing solo creators to build ad agencies and short-form video series.",
+      "practical_takeaways": [
+        "Micro-dramas (short episodic vertical videos) represent a $14 billion market in Asia that solo creators can easily target using AI video generation tools (4:15).",
+        "Higgsfield open-sources its film contest submissions, letting creators inspect the full project assets, camera settings, and prompt workflows behind winning videos (6:21)."
+      ],
+      "tools_mentioned": [
+        "Higgsfield AI",
+        "Seedance",
+        "GPT Image",
+        "Nano Banana",
+        "Wan 3.0",
+        "FLUX.3 Video",
+        "Kling 4.0"
+      ]
+    },
+    {
       "video_id": "8FZPXup49MQ",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

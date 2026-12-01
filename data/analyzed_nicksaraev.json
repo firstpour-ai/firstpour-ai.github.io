@@ -342,34 +342,6 @@
         "Claude Code",
         "Claude"
       ]
-    },
-    {
-      "video_id": "8c6JZ18W0Bo",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "claude-code",
-        "claude-workspace",
-        "ai-agents",
-        "skills-and-prompts"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "This quick guide shows you how to set up Claude on your computer to build apps and automate your daily work. You'll learn how to give Claude a memory so it remembers your project details every time you start a new chat.",
-      "practical_takeaways": [
-        "Start your project by typing '/init' to create a saved instruction note so Claude remembers your progress without wasting credits (2:32).",
-        "Turn successful tasks into reusable skills or let extra mini-bots handle side jobs to finish complex projects faster (3:20)."
-      ],
-      "tools_mentioned": [
-        "Claude Code",
-        "Claude",
-        "Anthropic Opus 5.5",
-        "Anthropic Sonnet 5.5",
-        "Anthropic Haiku 5.5"
-      ]
     }
   ]
 }

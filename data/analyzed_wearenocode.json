@@ -339,33 +339,6 @@
         "Claude Code",
         "Anthropic"
       ]
-    },
-    {
-      "video_id": "_MvXiFkj4l0",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "ai-news",
-        "creative-media",
-        "skills-and-prompts"
-      ],
-      "rubric": {
-        "actionability": 1,
-        "signal": 1,
-        "demo_proof": 1,
-        "shelf_life": 1
-      },
-      "practical_summary": "This conceptual video envisions a major 'Claude 2.0' update, showcasing hypothetical features like native motion graphics (Claude Motion), proactive agents (Duet), and cloud-based task scheduling. It provides a high-production look at how the Anthropic ecosystem might evolve to handle complex, multi-agent workflows and automated document generation.",
-      "practical_takeaways": [
-        "Understand the potential for 'Nested Sessions' where a master chat coordinates multiple sub-agents to handle different parts of a project simultaneously.",
-        "Explore the concept of 'Proactive Agents' that monitor connected apps and reach out with drafts or reminders before being prompted."
-      ],
-      "tools_mentioned": [
-        "Claude",
-        "Anthropic",
-        "Claude Code",
-        "Claude Duet",
-        "Claude Motion"
-      ]
     }
   ]
 }
