@@ -170,28 +170,6 @@
         "Claude Projects",
         "Claude Scheduled Tasks"
       ]
-    },
-    {
-      "video_id": "mD8Z2AUPbjE",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "ai-business",
-        "ai-agents"
-      ],
-      "rubric": {
-        "actionability": 1,
-        "signal": 2,
-        "demo_proof": 1,
-        "shelf_life": 2
-      },
-      "practical_summary": "Practical translation of Alex Hormozi's AI playbook (including 5 support agents handling 120k tickets at 90% resolution) for small/solo operators without a $100M team—where Hormozi is right, where guardrails are essential, and why AI should buy back time rather than just pile on output.",
-      "practical_takeaways": [
-        "Target repetitive customer support and bottlenecked workflows first, with human guardrails.",
-        "Stop letting 'it's faster to do it myself' block delegation of repeatable tasks."
-      ],
-      "tools_mentioned": [
-        "AI Support Agents"
-      ]
     }
   ]
 }

@@ -2,6 +2,31 @@
   "channel_slug": "nateherk",
   "videos": [
     {
+      "video_id": "H2nWsau3ItE",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "automation",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 29,
+      "practical_summary": "Learn five concrete tips to stop hitting your Claude usage limit, including tracking your tokens with commands like /usage, using smaller models for routine tasks, and keeping chats compact.",
+      "practical_takeaways": [
+        "Run /usage to see a detailed breakdown of where your token usage is going (0:29).",
+        "Switch routine tasks from Opus to Sonnet to preserve your daily limit (2:07).",
+        "Use /autocompact 400k to automatically shrink large chat histories before they drain your limits (6:50)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Code"
+      ]
+    },
+    {
       "video_id": "2PfpYZjPAxM",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

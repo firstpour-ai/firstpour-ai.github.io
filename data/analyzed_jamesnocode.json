@@ -2,6 +2,36 @@
   "channel_slug": "jamesnocode",
   "videos": [
     {
+      "video_id": "ZvmDxJQebFo",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "app-and-web-building",
+        "automation",
+        "mcp-and-tools",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 249,
+      "practical_summary": "Learn how to build and launch a fully functional real estate web app using an AI coding assistant and a cloud backend platform that handles authentication, databases, and image storage.",
+      "practical_takeaways": [
+        "Connect an AI coding agent to cloud tools using developer extension connectors (11:11).",
+        "Set up a database, user sign-in with role permissions, and file storage for house photos (13:57).",
+        "Publish the final web application directly to the internet with a single cloud command (23:17)."
+      ],
+      "tools_mentioned": [
+        "OpenCode",
+        "Appwrite",
+        "Claude",
+        "ChatGPT",
+        "Cursor"
+      ]
+    },
+    {
       "video_id": "-xC_qHF8CCo",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
@@ -177,29 +207,6 @@
       "tools_mentioned": [
         "OpenAI Codex",
         "AGENTS.md"
-      ]
-    },
-    {
-      "video_id": "aLeDrIRbTC8",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "app-and-web-building",
-        "mcp-and-tools",
-        "skills-and-prompts"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "This is a complete beginner's course on using a free AI coding tool, covering everything from installation to managing helper bots and permissions. It is a perfect starting point for anyone wanting to build apps with AI for free.",
-      "practical_takeaways": [
-        "Use this as your go-to guide for free AI coding—pay special attention to the lessons on helper bots and setting up permissions (Lessons 5–7 and 11)."
-      ],
-      "tools_mentioned": [
-        "OpenCode 2.0",
-        "MCP"
       ]
     }
   ]

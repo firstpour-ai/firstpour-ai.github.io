@@ -2,6 +2,32 @@
   "channel_slug": "PaulJLipsky",
   "videos": [
     {
+      "video_id": "oeNGgRFsbxY",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "antigravity",
+        "app-and-web-building",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 25,
+      "practical_summary": "Learn how to use Google's new Frontend Design skill in Antigravity with Gemini 4 Neon to build websites and landing pages that look professional and avoid generic AI design patterns.",
+      "practical_takeaways": [
+        "Copy the GitHub link for the Gemini Frontend Design skill and paste it into Antigravity with a setup prompt (8:16).",
+        "Use slash commands like /gemini-frontend-design when prompting your assistant to apply the custom design rules (8:40)."
+      ],
+      "tools_mentioned": [
+        "Gemini 4 Neon",
+        "Antigravity",
+        "Gemini Frontend Design"
+      ]
+    },
+    {
       "video_id": "tZFwxWID-qE",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
@@ -464,34 +490,6 @@
       "tools_mentioned": [
         "Google Antigravity",
         "Fish Audio API"
-      ]
-    },
-    {
-      "video_id": "J55M-rnX-hY",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "ai-agents",
-        "automation",
-        "sponsored-tool"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 0
-      },
-      "practical_summary": "29-minute mobile workflow walkthrough comparing Grok Bot, Viktor, ChatGPT, NotebookLM, Claude, Gemini, and Meta Muse on iPhone Duo split-screen to manage agents on the go.",
-      "practical_takeaways": [
-        "Jump to 19:30 ('My AI Workflows') for the practical split-screen mobile agent tier list."
-      ],
-      "tools_mentioned": [
-        "Grok Bot",
-        "Viktor",
-        "ChatGPT",
-        "NotebookLM",
-        "Claude",
-        "Gemini",
-        "Meta Muse"
       ]
     }
   ]

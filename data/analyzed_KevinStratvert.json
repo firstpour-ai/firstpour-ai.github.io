@@ -2,6 +2,33 @@
   "channel_slug": "KevinStratvert",
   "videos": [
     {
+      "video_id": "hvjWxwj---E",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-workspace",
+        "automation",
+        "mcp-and-tools",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 29,
+      "practical_summary": "This tutorial demonstrates how to connect the Claude desktop assistant directly to QuickBooks Online using QuickBooks Labs to automate transaction categorization, receipt matching from Gmail, bank statement reconciliation, and monthly bookkeeping workflows.",
+      "practical_takeaways": [
+        "Connect Claude to QuickBooks Online using the QuickBooks Labs connector in Claude's desktop app (1:50).",
+        "Use a custom prompt to have Claude review your past bookkeeping, create a rules file, and propose category matches for your approval (3:14)."
+      ],
+      "tools_mentioned": [
+        "QuickBooks Online",
+        "Claude",
+        "Gmail"
+      ]
+    },
+    {
       "video_id": "yP1itqkFJEY",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

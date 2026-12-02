@@ -319,29 +319,6 @@
         "Claude",
         "Claude Sonnet"
       ]
-    },
-    {
-      "video_id": "KDyPHt4lW60",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "claude-code",
-        "automation",
-        "app-and-web-building"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "14.5-minute showcase of 33 concrete Claude Code & Claude projects across home hardware, personal finance, and creative utilities—removing smart-TV ads, fixing routers, repurposing old iPads, canceling subscriptions, and translating kids' games (free prompt pack).",
-      "practical_takeaways": [
-        "Pick 2–3 high-payoff personal builds (router/Wi-Fi diagnostics, subscription audit, or old-iPad wall dashboard) using the free prompt pack."
-      ],
-      "tools_mentioned": [
-        "Claude Code",
-        "Claude"
-      ]
     }
   ]
 }

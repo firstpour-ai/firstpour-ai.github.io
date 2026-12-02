@@ -1,15 +1,30 @@
 # @PaulJLipsky (Paul J Lipsky) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-01 to 2026-12-01 (30 days)
+- **Window:** 2026-11-02 to 2026-12-02 (30 days)
 - **Videos Analyzed:** 19 *(skipped 0 Shorts <= 90s)*
-- **Average Usefulness Score:** 6.47 / 10 | **Must-Watch (8–10):** 6
-- **Top Tags:** `#claude`, `#gemini`, `#chatgpt`, `#app-and-web-building`, `#model-benchmarks`
+- **Average Usefulness Score:** 6.63 / 10 | **Must-Watch (8–10):** 7
+- **Top Tags:** `#gemini`, `#claude`, `#app-and-web-building`, `#model-benchmarks`, `#chatgpt`
+
+---
+
+## [Google Just Revealed How to Prompt Neon](https://www.youtube.com/watch?v=oeNGgRFsbxY)
+**Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
+**Date:** 2026-12-02 · **Duration:** 10m 53s · **Views:** 37,184 · **Basis:** Gemini Video + Chapters + Description  
+**Tags:** `#gemini` `#antigravity` `#app-and-web-building` `#skills-and-prompts`
+
+**Practical Summary:** Learn how to use Google's new Frontend Design skill in Antigravity with Gemini 4 Neon to build websites and landing pages that look professional and avoid generic AI design patterns.
+
+**Key Takeaways:**
+- Copy the GitHub link for the Gemini Frontend Design skill and paste it into Antigravity with a setup prompt (8:16).
+- Use slash commands like /gemini-frontend-design when prompting your assistant to apply the custom design rules (8:40).
+
+**Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=oeNGgRFsbxY&t=0s) · [0:25 Website Before and After](https://www.youtube.com/watch?v=oeNGgRFsbxY&t=25s) · [2:09 Landing Page Comparison](https://www.youtube.com/watch?v=oeNGgRFsbxY&t=129s) · [2:59 Bakery Website Comparison](https://www.youtube.com/watch?v=oeNGgRFsbxY&t=179s) · [3:35 Habit Tracker Comparison](https://www.youtube.com/watch?v=oeNGgRFsbxY&t=215s) · [4:17 What the Skill Does](https://www.youtube.com/watch?v=oeNGgRFsbxY&t=257s) · [5:07 Five Design Rules](https://www.youtube.com/watch?v=oeNGgRFsbxY&t=307s) · [8:16 Install the Skill](https://www.youtube.com/watch?v=oeNGgRFsbxY&t=496s) · [8:40 Build Your Website](https://www.youtube.com/watch?v=oeNGgRFsbxY&t=520s)
 
 ---
 
 ## [5 Genius Ways People Are Using AI Right Now](https://www.youtube.com/watch?v=tZFwxWID-qE)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-30 · **Duration:** 11m 54s · **Views:** 96,342 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-30 · **Duration:** 11m 54s · **Views:** 107,618 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#grok` `#ai-agents` `#automation` `#app-and-web-building` `#sponsored-tool`
 
 **Practical Summary:** Explore five ways smart users are leveraging AI right now, from building custom apps and avoiding AI-generated fluff to reducing screen time and saving money with autonomous agents.
@@ -24,7 +39,7 @@
 
 ## [AI News: New Claude Apps (Insane), Jensen's Back, and So Many ChatGPT Updates.](https://www.youtube.com/watch?v=U5Fnz5jaBzE)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-27 · **Duration:** 22m 21s · **Views:** 117,983 · **Basis:** Chapters + Description  
+**Date:** 2026-11-27 · **Duration:** 22m 21s · **Views:** 121,446 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#ai-news` `#claude-workspace`
 
 **Practical Summary:** Weekly AI news digest covering NVIDIA's CEO twist, building apps directly with Claude Apps, Gemini GIF generation, cheaper AI subscription tiers, iPhone dictation fixes, plus rapid-fire OpenAI, Google, Anthropic, and Meta updates.
@@ -38,7 +53,7 @@
 
 ## [Claude Is So Different Now (Every Update That Matters)](https://www.youtube.com/watch?v=h7oIQqSuqjc)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-25 · **Duration:** 18m 46s · **Views:** 208,063 · **Basis:** Chapters + Description  
+**Date:** 2026-11-25 · **Duration:** 18m 46s · **Views:** 212,198 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#mcp-and-tools` `#app-and-web-building`
 
 **Practical Summary:** 19-minute practical tour of Claude's 7 biggest recent workspace upgrades—Whiteboards, Sheets, Connectors, Movers, Design, Duet/Projects, and Models—demonstrating how Paul uses them daily as an all-in-one workspace.
@@ -52,7 +67,7 @@
 
 ## [Google’s New Antigravity For Knowledge Work](https://www.youtube.com/watch?v=QjbubjsKqYc)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-24 · **Duration:** 22m 42s · **Views:** 137,174 · **Basis:** Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 22m 42s · **Views:** 139,896 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#antigravity` `#automation` `#ai-agents` `#mcp-and-tools`
 
 **Practical Summary:** 23-minute end-to-end walkthrough of Google Antigravity for everyday knowledge work powered by Gemini 4 Neon: setup, Project organization, model selection, local files + financial dashboards, Google Workspace app connections, scheduled automations, voice/browser tasks, and mobile limitations.
@@ -67,7 +82,7 @@
 
 ## [Fable 5.2 vs Opus 5.5 with Creative Work (Higgsfield MCP)](https://www.youtube.com/watch?v=VJOG2tis9eE)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-23 · **Duration:** 19m 47s · **Views:** 12,635 · **Basis:** Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 19m 47s · **Views:** 12,857 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#model-benchmarks` `#creative-media` `#mcp-and-tools` `#sponsored-tool`
 
 **Practical Summary:** This video compares two powerful AI models to see which one creates better ads, videos, and websites when connected to creative plug-ins. It helps you decide if the more expensive version is actually worth the extra cost for design work.
@@ -81,7 +96,7 @@
 
 ## [Big AI News: OpenAI Fumbled but Google Won The Week (Again)](https://www.youtube.com/watch?v=gxoKLsWRRxs)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-20 · **Duration:** 26m 24s · **Views:** 133,235 · **Basis:** Chapters + Description  
+**Date:** 2026-11-20 · **Duration:** 26m 24s · **Views:** 133,542 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#ai-news` `#model-benchmarks`
 
 **Practical Summary:** 26-minute weekly AI roundup testing GPT-6.2 Astra & Sol against Gemini 4 Neon, exploring Project Genie 4 interactive worlds, Gemini Tasks personal agent, Gemini Notebook websites, Anthropic's IPO, and AI security news.
@@ -95,7 +110,7 @@
 
 ## [Gemini's New Personal Agent Is Here (Muse Killer?)](https://www.youtube.com/watch?v=ZTQ_c6Rq85o)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 15m 05s · **Views:** 436,866 · **Basis:** Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 15m 05s · **Views:** 443,315 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#ai-agents` `#automation`
 
 **Practical Summary:** 15-minute hands-on setup and test of Google's Gemini Personal Agent (text/SMS & email task handling, payments, rollout limits, setup steps) and how it stacks up against Meta Muse.
@@ -109,7 +124,7 @@
 
 ## [Gemini Neon Is Here (Personally Tested)](https://www.youtube.com/watch?v=AbfheTIO2Ec)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-18 · **Duration:** 9m 41s · **Views:** 214,226 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-18 · **Duration:** 9m 41s · **Views:** 215,528 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-news` `#model-benchmarks` `#app-and-web-building`
 
 **Practical Summary:** This video evaluates Google's newly released Gemini 4 Neon model by comparing its output speed and visual coding quality against Gemini 4 Carbon across 3D web games and multi-style animations. Gemini 4 Neon demonstrates comparable or superior visual generation capabilities while operating roughly 2.5x faster than Carbon.
@@ -122,7 +137,7 @@
 
 ## [Claude Now Creates Cinematic Animations (Free Skill)](https://www.youtube.com/watch?v=LnNX_ZsTzxw)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 15m 24s · **Views:** 112,295 · **Basis:** Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 15m 24s · **Views:** 113,997 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#gemini` `#claude-code` `#creative-media` `#skills-and-prompts`
 
 **Practical Summary:** Learn how to create 3D animations and add AI-generated voices and music using free downloadable templates. This tutorial provides everything you need to start making professional-looking videos with simple text prompts.
@@ -136,7 +151,7 @@
 
 ## [The Pocket-Sized AI Voice Controller (Genspark VoicePad)](https://www.youtube.com/watch?v=oBI5-NabniU)
 **Score:** 4/10 (Skip / Light) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 0/2  
-**Date:** 2026-11-16 · **Duration:** 7m 58s · **Views:** 20,694 · **Basis:** Chapters + Description  
+**Date:** 2026-11-16 · **Duration:** 7m 58s · **Views:** 20,814 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#mcp-and-tools` `#automation` `#sponsored-tool`
 
 **Practical Summary:** 8-minute sponsored hardware review testing the pocket-sized Genspark SecondBrain VoicePad—Bluetooth setup, noisy coffee-shop dictation, voice text editing, 5 customizable app-shortcut buttons with Claude/ChatGPT, and meeting notes.
@@ -150,7 +165,7 @@
 
 ## [The Craziest AI Week of The Year...](https://www.youtube.com/watch?v=nTXUndFOTCw)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-13 · **Duration:** 27m 23s · **Views:** 162,059 · **Basis:** Chapters + Description  
+**Date:** 2026-11-13 · **Duration:** 27m 23s · **Views:** 162,195 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#gemini` `#grok` `#ai-news` `#model-benchmarks` `#claude-workspace`
 
 **Practical Summary:** Stay updated with the latest AI news, including tips on choosing the right AI model for your needs and a look at the new Claude Office Suite. This weekly roundup covers everything from business tools to AI on your Apple Watch.
@@ -164,7 +179,7 @@
 
 ## [Gemini 4 Hydrogen Just Dropped (Personally Tested)](https://www.youtube.com/watch?v=bm8x0hopWTU)
 **Score:** 6/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-12 · **Duration:** 8m 50s · **Views:** 210,574 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-12 · **Duration:** 8m 50s · **Views:** 211,587 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#antigravity` `#model-benchmarks` `#ai-news` `#creative-media` `#app-and-web-building`
 
 **Practical Summary:** An overview of Google's Gemini 4 Hydrogen model release, breaking down its positioning as a fast daily driver alongside pricing, benchmarks, and creative testing examples.
@@ -177,7 +192,7 @@
 
 ## [Fable 5.2: 18 Wild Things People Are Building](https://www.youtube.com/watch?v=o8hqvv3Cbls)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-11 · **Duration:** 23m 57s · **Views:** 39,431 · **Basis:** Chapters + Description  
+**Date:** 2026-11-11 · **Duration:** 23m 57s · **Views:** 39,483 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#app-and-web-building` `#model-benchmarks` `#creative-media`
 
 **Practical Summary:** 24-minute showcase of 18 creative Fable 5.2 builds (games, 3D animations, video edits, hardware/music prototypes, plus Paul's own animated short and Zelda-style game) with honest notes on costs and why Paul still uses Opus 5.5 daily.
@@ -191,7 +206,7 @@
 
 ## [Gemini 4 Carbon Is Here (Fully Tested)](https://www.youtube.com/watch?v=YTA_DsiYwAc)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 17m 46s · **Views:** 218,022 · **Basis:** Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 17m 46s · **Views:** 218,418 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#model-benchmarks` `#app-and-web-building`
 
 **Practical Summary:** 18-minute two-week hands-on evaluation of Gemini 4 Carbon vs. Argon across playable games, code-generated images, business apps, bug fixing, writing, and video editing, plus access and pricing.
@@ -205,7 +220,7 @@
 
 ## [Fable 5.2 Just Dropped (Full Breakdown)](https://www.youtube.com/watch?v=5oHVBWzSBT8)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-09 · **Duration:** 8m 38s · **Views:** 44,701 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-09 · **Duration:** 8m 38s · **Views:** 44,717 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#ai-news` `#model-benchmarks` `#sponsored-tool`
 
 **Practical Summary:** An overview of Anthropic's Claude Fable 5.2 and Mythos 5.2 release, examining updated benchmark metrics across coding, knowledge work, and physical robotics control compared to legacy models.
@@ -218,7 +233,7 @@
 
 ## [Meta Muse Just Got Insanely Powerful (3 Free Updates)](https://www.youtube.com/watch?v=FAhzpiTmwqw)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-09 · **Duration:** 17m 44s · **Views:** 175,228 · **Basis:** Chapters + Description  
+**Date:** 2026-11-09 · **Duration:** 17m 44s · **Views:** 176,614 · **Basis:** Chapters + Description  
 **Tags:** `#ai-agents` `#app-and-web-building` `#automation`
 
 **Practical Summary:** 18-minute free-feature guide to Meta Muse's new Spaces, upgraded models/memory, and Voice Mode—demonstrating how to build dashboards, apps, and reports by voice and set Spaces to update automatically.
@@ -232,7 +247,7 @@
 
 ## [AI News: New Grok Bot Limits, Muse Voice Is Here, ChatGPT Images 2.6 and More!](https://www.youtube.com/watch?v=85mhGo9jNGY)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-06 · **Duration:** 28m 53s · **Views:** 79,810 · **Basis:** Chapters + Description  
+**Date:** 2026-11-06 · **Duration:** 28m 53s · **Views:** 79,953 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#grok` `#ai-news` `#ai-agents`
 
 **Practical Summary:** 29-minute AI news roundup featuring ChatGPT Images 2.6, Gemini Omni 1.2 Flash, Grok Bot usage-saving tips, Meta Muse Voice & Grok Bot phone call demos, Claude/Codex limit changes, and Perplexity Teammates.
@@ -246,7 +261,7 @@
 
 ## [Google Antigravity Explained for Normal People (Full Tutorial)](https://www.youtube.com/watch?v=oBaT-wo9RTY)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-05 · **Duration:** 22m 57s · **Views:** 285,112 · **Basis:** Chapters + Description  
+**Date:** 2026-11-05 · **Duration:** 22m 57s · **Views:** 288,995 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#antigravity` `#app-and-web-building` `#mcp-and-tools`
 
 **Practical Summary:** 23-minute beginner-friendly full tutorial for Google Antigravity: installation/settings, project folders, model selection, building and reviewing a web app, building a game, generating images with code, and motion graphics—including Paul's visual polish prompt.
@@ -256,19 +271,5 @@
 - Great starter companion to QjbubjsKqYc (Antigravity for Knowledge Work).
 
 **Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=oBaT-wo9RTY&t=0s) · [3:06 Setup and Settings](https://www.youtube.com/watch?v=oBaT-wo9RTY&t=186s) · [8:05 Projects and Models](https://www.youtube.com/watch?v=oBaT-wo9RTY&t=485s) · [10:37 Build an App](https://www.youtube.com/watch?v=oBaT-wo9RTY&t=637s) · [14:02 Fish Audio API](https://www.youtube.com/watch?v=oBaT-wo9RTY&t=842s) · [15:36 Review the App](https://www.youtube.com/watch?v=oBaT-wo9RTY&t=936s) · [17:01 Build a Game](https://www.youtube.com/watch?v=oBaT-wo9RTY&t=1021s) · [20:19 Images With Code](https://www.youtube.com/watch?v=oBaT-wo9RTY&t=1219s) · [21:35 Create Motion Graphics](https://www.youtube.com/watch?v=oBaT-wo9RTY&t=1295s)
-
----
-
-## [AI Agents on iPhone Duo Are Just Incredible](https://www.youtube.com/watch?v=J55M-rnX-hY)
-**Score:** 6/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 0/2  
-**Date:** 2026-11-02 · **Duration:** 29m 25s · **Views:** 94,352 · **Basis:** Chapters + Description  
-**Tags:** `#claude` `#chatgpt` `#gemini` `#grok` `#ai-agents` `#automation` `#sponsored-tool`
-
-**Practical Summary:** 29-minute mobile workflow walkthrough comparing Grok Bot, Viktor, ChatGPT, NotebookLM, Claude, Gemini, and Meta Muse on iPhone Duo split-screen to manage agents on the go.
-
-**Key Takeaways:**
-- Jump to 19:30 ('My AI Workflows') for the practical split-screen mobile agent tier list.
-
-**Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=J55M-rnX-hY&t=0s) · [1:27 Grok Bot](https://www.youtube.com/watch?v=J55M-rnX-hY&t=87s) · [4:13 Viktor](https://www.youtube.com/watch?v=J55M-rnX-hY&t=253s) · [6:07 ChatGPT](https://www.youtube.com/watch?v=J55M-rnX-hY&t=367s) · [9:27 NotebookLM](https://www.youtube.com/watch?v=J55M-rnX-hY&t=567s) · [10:27 Claude](https://www.youtube.com/watch?v=J55M-rnX-hY&t=627s) · [14:06 Gemini](https://www.youtube.com/watch?v=J55M-rnX-hY&t=846s) · [16:36 Meta Muse](https://www.youtube.com/watch?v=J55M-rnX-hY&t=996s) · [19:30 My AI Workflows](https://www.youtube.com/watch?v=J55M-rnX-hY&t=1170s)
 
 ---

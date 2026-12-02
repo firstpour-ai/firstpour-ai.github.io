@@ -2,6 +2,30 @@
   "channel_slug": "dylandavisAI",
   "videos": [
     {
+      "video_id": "8uxu5iFDV3Y",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "skills-and-prompts",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "demo_start_time": 28,
+      "practical_summary": "Learn a framework based on Anthropic engineering advice to get much more value out of AI assistants by asking for outcomes instead of tasks, testing hypotheses against raw data, and adopting cross-disciplinary perspectives.",
+      "practical_takeaways": [
+        "Ask for outcomes instead of tasks (e.g., asking AI to help identify business problems rather than just making a monthly report) (4:03).",
+        "Feed AI raw, unsummarized data and prompt it to test your hypotheses, challenge your assumptions, or analyze from different expert viewpoints (6:49)."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
       "video_id": "BfqRf9YZCM4",
       "source_basis": "Gemini Video + Description",
       "tags": [
@@ -387,32 +411,6 @@
         "ChatGPT",
         "Claude",
         "Claude Cowork"
-      ]
-    },
-    {
-      "video_id": "uhiT-nv1FXA",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "automation",
-        "skills-and-prompts",
-        "ai-agents",
-        "mcp-and-tools"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "Dylan Davis outlines a 6-step framework to move beyond simple Q&A prompting into full AI workflow automation. The guide covers leveraging voice dictation, filtering repetitive tasks, saving iterative chats into reusable skills, setting up plugin permissions, and choosing appropriate model reasoning levels.",
-      "practical_takeaways": [
-        "Filter weekly tasks for AI readiness by asking: Can you define what good looks like, can AI access the needed data, and what is the cost of a mistake? (2:59)",
-        "Configure plugin permissions and use ChatGPT Desktop local execution mode so AI can interact directly with local files and integrated tools like Gmail or CRMs (8:25)"
-      ],
-      "tools_mentioned": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
       ]
     }
   ]

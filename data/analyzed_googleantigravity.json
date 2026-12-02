@@ -164,35 +164,6 @@
         "AlphaFold",
         "Gemini 3.8 Flash High"
       ]
-    },
-    {
-      "video_id": "UO2mTQMlB-8",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "antigravity",
-        "ai-agents",
-        "mcp-and-tools",
-        "automation"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "This update for Google's AI platform introduces better ways for AI bots to talk to each other and new settings for automatically approving safe tasks. It’s designed to make your automated workflows much smoother and faster.",
-      "practical_takeaways": [
-        "Use a simple keyboard shortcut in the command tool to automatically approve safe file changes and use a command to clear out old, unneeded chat data (02:35).",
-        "Set up the app link to automatically handle simple tasks while stopping to ask you for permission on risky system commands (03:10)."
-      ],
-      "tools_mentioned": [
-        "Google Antigravity",
-        "Gemini 4 Argon",
-        "Antigravity CLI",
-        "Antigravity SDK",
-        "Blender",
-        "Jupyter Notebook"
-      ]
     }
   ]
 }
