@@ -2,6 +2,32 @@
   "channel_slug": "SkillLeapAI",
   "videos": [
     {
+      "video_id": "GruN1EOV1Pw",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "claude-workspace",
+        "ai-agents",
+        "skills-and-prompts",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 294,
+      "practical_summary": "Learn how to use the redesigned Claude Projects to manage complex tasks through automated 'threads' that run in the cloud, even when your computer is off. This guide shows how to set up a product launch kit, perform competitor research, and schedule recurring AI tasks.",
+      "practical_takeaways": [
+        "Access the new Projects interface via the 'Code' tab to use multi-threaded conversations that update all related tasks at once when you provide new info (5:12).",
+        "Use 'Scheduled Tasks' within a project to automate recurring work like weekly competitor pricing checks or daily research summaries (12:02)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Code"
+      ]
+    },
+    {
       "video_id": "CmSVWd0TV-g",
       "source_basis": "Gemini Video + Description",
       "tags": [
@@ -164,36 +190,6 @@
         "Claude",
         "Netlify",
         "Unsplash"
-      ]
-    },
-    {
-      "video_id": "ZdXXv-0aPfI",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "ai-agents",
-        "claude-workspace",
-        "automation",
-        "skills-and-prompts"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "demo_start_time": 174,
-      "practical_summary": "Anthropic's Claude Duet introduces proactive AI agents that message you first, running tasks in the background on cloud servers. This guide demonstrates how to set up automated morning briefs, manage project launches, and configure rules for proactive notifications.",
-      "practical_takeaways": [
-        "Organize background AI tasks into dedicated channels and set initial prompt priorities so the assistant can continuously monitor your connected email or calendar without requiring direct prompts (3:47).",
-        "Control notification frequency by prompting the assistant to send urgent items in real time while batching non-urgent task recaps into a single daily summary (11:16)."
-      ],
-      "tools_mentioned": [
-        "Claude",
-        "Claude Duet",
-        "Gmail",
-        "Google Calendar",
-        "Google Drive",
-        "Canva"
       ]
     }
   ]

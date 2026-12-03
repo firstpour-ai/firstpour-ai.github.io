@@ -2,6 +2,30 @@
   "channel_slug": "dylandavisAI",
   "videos": [
     {
+      "video_id": "6U6ELQOEYM4",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "skills-and-prompts",
+        "ai-agents"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "demo_start_time": 185,
+      "practical_summary": "Learn how to stop AI feedback loops and unnecessary edits by structuring review prompts with strict error criteria, mandatory exact quotes, and clear stop conditions.",
+      "practical_takeaways": [
+        "Define what constitutes a real error and force the AI to quote exact problematic sentences categorized as MUST FIX or OPTIONAL to prevent hallucinated feedback (3:05).",
+        "Send back only modified text during follow-up reviews and limit edits to three rounds before prompting the AI to rethink the macro strategy instead of endless nitpicking (7:37)."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
       "video_id": "8uxu5iFDV3Y",
       "source_basis": "Gemini Video + Description",
       "tags": [

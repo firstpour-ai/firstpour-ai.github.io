@@ -1,15 +1,30 @@
 # @KevinStratvert (Kevin Stratvert) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-02 to 2026-12-02 (30 days)
-- **Videos Analyzed:** 10 *(skipped 1 Shorts <= 90s)*
-- **Average Usefulness Score:** 9.0 / 10 | **Must-Watch (8–10):** 10
-- **Top Tags:** `#automation`, `#sponsored-tool`, `#ai-agents`, `#skills-and-prompts`, `#claude`
+- **Window:** 2026-11-03 to 2026-12-03 (30 days)
+- **Videos Analyzed:** 10 *(skipped 2 Shorts <= 90s)*
+- **Average Usefulness Score:** 9.1 / 10 | **Must-Watch (8–10):** 10
+- **Top Tags:** `#automation`, `#skills-and-prompts`, `#ai-agents`, `#sponsored-tool`, `#claude`
 
 ---
 
-## [AI Bookkeeping with QuickBooks Online (2026)](https://www.youtube.com/watch?v=hvjWxwj---E)
+## [How to Use Claude in Google Sheets](https://www.youtube.com/watch?v=nEt2GuinJjA)
+**Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
+**Date:** 2026-12-03 · **Duration:** 11m 57s · **Views:** 9,864 · **Basis:** Gemini Video + Chapters + Description  
+**Tags:** `#claude` `#skills-and-prompts` `#automation` `#ai-agents` `#sponsored-tool`
+
+**Practical Summary:** This tutorial demonstrates how to use the official Claude add-on for Google Sheets to automate data cleaning, formula writing, and dashboard creation. You'll also learn how to set up automated workflows that analyze new data entries and draft responses using Zapier.
+
+**Key Takeaways:**
+- Install the Claude add-on to write formulas across multiple tabs and use 'Skills' to fix formatting errors automatically (0:22).
+- Build a fully interactive dashboard with charts and filters just by describing your business goals to the AI (6:08).
+
+**Key Chapters:** [0:00 Introduction](https://www.youtube.com/watch?v=nEt2GuinJjA&t=0s) · [0:22 Set up Claude in Google Sheets](https://www.youtube.com/watch?v=nEt2GuinJjA&t=22s) · [1:38 Write net revenue formulas](https://www.youtube.com/watch?v=nEt2GuinJjA&t=98s) · [2:47 Calculate profit across sheets](https://www.youtube.com/watch?v=nEt2GuinJjA&t=167s) · [4:00 Clean up data with Claude Skills](https://www.youtube.com/watch?v=nEt2GuinJjA&t=240s) · [5:19 Analyze sales and customer feedback](https://www.youtube.com/watch?v=nEt2GuinJjA&t=319s) · [6:08 Build an interactive dashboard](https://www.youtube.com/watch?v=nEt2GuinJjA&t=368s) · [7:34 Schedule daily reports with Claude](https://www.youtube.com/watch?v=nEt2GuinJjA&t=454s) · [9:02 Automate Google Sheets with Zapier](https://www.youtube.com/watch?v=nEt2GuinJjA&t=542s) · [10:21 Review the Zapier workflow](https://www.youtube.com/watch?v=nEt2GuinJjA&t=621s)
+
+---
+
+## [QuickBooks + Claude: AI Bookkeeping Tutorial (2026)](https://www.youtube.com/watch?v=hvjWxwj---E)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-02 · **Duration:** 9m 31s · **Views:** 6,731 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-02 · **Duration:** 9m 31s · **Views:** 9,326 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#automation` `#mcp-and-tools` `#sponsored-tool`
 
 **Practical Summary:** This tutorial demonstrates how to connect the Claude desktop assistant directly to QuickBooks Online using QuickBooks Labs to automate transaction categorization, receipt matching from Gmail, bank statement reconciliation, and monthly bookkeeping workflows.
@@ -24,7 +39,7 @@
 
 ## [How to Use Gemini for business](https://www.youtube.com/watch?v=yP1itqkFJEY)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-01 · **Duration:** 8m 52s · **Views:** 33,766 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-01 · **Duration:** 8m 52s · **Views:** 379,552 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#ai-business` `#automation` `#ai-agents` `#sponsored-tool`
 
 **Practical Summary:** This tutorial demonstrates how to use Gemini as a business assistant to automate market research, analyze internal spreadsheets, and generate complex deliverables like financial forecasts and slide decks. You will learn to connect your business apps, create reusable AI instructions called 'Skills,' and schedule recurring automated tasks.
@@ -40,7 +55,7 @@
 
 ## [How to Make a Roblox Game with AI (No Coding)](https://www.youtube.com/watch?v=tSnTC_gdaw0)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-23 · **Duration:** 11m 04s · **Views:** 70,341 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 11m 04s · **Views:** 75,116 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#chatgpt` `#ai-agents` `#skills-and-prompts` `#creative-media` `#sponsored-tool`
 
 **Practical Summary:** Learn how to build a complete Roblox obstacle course from scratch using AI prompts, including world design, animation, and automated playtesting.
@@ -55,7 +70,7 @@
 
 ## [How to Build an App with Microsoft Copilot (No Coding!)](https://www.youtube.com/watch?v=meVsuyn6XJg)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 6m 39s · **Views:** 94,817 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 6m 39s · **Views:** 97,253 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#app-and-web-building` `#skills-and-prompts` `#automation` `#sponsored-tool`
 
 **Practical Summary:** Learn how to transform a standard Excel spreadsheet into a functional, interactive business application with a dashboard and data-entry forms using simple English instructions.
@@ -70,7 +85,7 @@
 
 ## [How to Use Claude with Blender](https://www.youtube.com/watch?v=hnpNRoKdneo)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-18 · **Duration:** 5m 33s · **Views:** 137,429 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-18 · **Duration:** 5m 33s · **Views:** 141,958 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#mcp-and-tools` `#ai-agents` `#creative-media` `#automation`
 
 **Practical Summary:** Learn how to link Claude to the 3D design software Blender using a direct tool connection. This allows you to build, change, and animate 3D scenes just by describing what you want in plain English.
@@ -85,7 +100,7 @@
 
 ## [Why Laptops Are Getting So Expensive](https://www.youtube.com/watch?v=WAdkVxs-O4Y)
 **Score:** 9/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-12 · **Duration:** 7m 48s · **Views:** 31,399 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-12 · **Duration:** 7m 48s · **Views:** 31,571 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#chatgpt` `#ai-news` `#ai-business` `#education`
 
 **Practical Summary:** This video explains how the massive demand for AI data centers is driving up the cost of computer parts like memory and storage, making laptops more expensive or less powerful for the same price.
@@ -100,7 +115,7 @@
 
 ## [Create FREE Realistic AI Voices with Google AI Studio!](https://www.youtube.com/watch?v=shpOEg__ICo)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-11 · **Duration:** 5m 45s · **Views:** 65,134 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-11 · **Duration:** 5m 45s · **Views:** 66,236 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#creative-media` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Learn how to use Google AI Studio's free text-to-speech tool to generate realistic voices, customize tone with natural language prompts, and create multi-speaker dialogues.
@@ -115,7 +130,7 @@
 
 ## [How to Use Claude Code for FREE with Ollama](https://www.youtube.com/watch?v=NkkAwdm2k7s)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-10 · **Duration:** 7m 00s · **Views:** 278,073 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 7m 00s · **Views:** 283,290 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#ai-agents` `#automation` `#app-and-web-building`
 
 **Practical Summary:** Learn how to run Claude's coding tools entirely on your own computer for free. This method lets you build and edit software without paying for monthly subscriptions or cloud fees.
@@ -130,7 +145,7 @@
 
 ## [How to Use Ollama (Free Local AI)](https://www.youtube.com/watch?v=btMoPRHz8eM)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-05 · **Duration:** 6m 40s · **Views:** 327,367 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-05 · **Duration:** 6m 40s · **Views:** 331,888 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#automation` `#app-and-web-building` `#skills-and-prompts`
 
 **Practical Summary:** Learn how to set up and use Ollama to run powerful AI models directly on your computer for free, ensuring your data stays private and works without an internet connection. You will also see how to connect it to a coding assistant to build a functional website from scratch using only local resources.
@@ -140,20 +155,5 @@
 - Connect Ollama to OpenCode to automatically generate and save website files directly to your local folders (4:33).
 
 **Key Chapters:** [0:00 Introduction](https://www.youtube.com/watch?v=btMoPRHz8eM&t=0s) · [0:28 Download and install Ollama on Windows](https://www.youtube.com/watch?v=btMoPRHz8eM&t=28s) · [1:49 Choose a local AI model](https://www.youtube.com/watch?v=btMoPRHz8eM&t=109s) · [2:41 Run your first prompt and ask follow-up questions](https://www.youtube.com/watch?v=btMoPRHz8eM&t=161s) · [3:24 Chat history and new conversations](https://www.youtube.com/watch?v=btMoPRHz8eM&t=204s) · [3:44 Analyze a PDF locally](https://www.youtube.com/watch?v=btMoPRHz8eM&t=224s) · [4:33 Install OpenCode and connect Ollama](https://www.youtube.com/watch?v=btMoPRHz8eM&t=273s) · [5:21 Select your local model in OpenCode](https://www.youtube.com/watch?v=btMoPRHz8eM&t=321s) · [5:43 Build a website with local AI](https://www.youtube.com/watch?v=btMoPRHz8eM&t=343s) · [6:27 Wrap up](https://www.youtube.com/watch?v=btMoPRHz8eM&t=387s)
-
----
-
-## [vidIQ Tutorial for Beginners (Step-by-Step)](https://www.youtube.com/watch?v=I_192sI3UPM)
-**Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-03 · **Duration:** 13m 25s · **Views:** 26,961 · **Basis:** Gemini Video + Chapters + Description  
-**Tags:** `#claude` `#chatgpt` `#ai-business` `#ai-agents` `#skills-and-prompts` `#sponsored-tool`
-
-**Practical Summary:** This tutorial demonstrates how to use vidIQ's AI-powered toolkit to find high-demand video topics, research keywords, and optimize your YouTube titles and thumbnails for better performance.
-
-**Key Takeaways:**
-- Use the 'AI Coach' to generate personalized video ideas based on your channel's specific performance data and current YouTube trends (2:17).
-- Connect vidIQ directly to ChatGPT or Claude to receive a plain-English analysis of your channel's health and a 30-day action plan for growth (11:43).
-
-**Key Chapters:** [0:00 Introduction](https://www.youtube.com/watch?v=I_192sI3UPM&t=0s) · [0:50 Get started with vidIQ](https://www.youtube.com/watch?v=I_192sI3UPM&t=50s) · [1:32 Connect your YouTube channel](https://www.youtube.com/watch?v=I_192sI3UPM&t=92s) · [2:17 Find video ideas with AI Coach](https://www.youtube.com/watch?v=I_192sI3UPM&t=137s) · [4:25 Research keywords and search demand](https://www.youtube.com/watch?v=I_192sI3UPM&t=265s) · [6:08 Explore matching search terms](https://www.youtube.com/watch?v=I_192sI3UPM&t=368s) · [6:40 Find outlier videos](https://www.youtube.com/watch?v=I_192sI3UPM&t=400s) · [8:23 Optimize existing videos and titles](https://www.youtube.com/watch?v=I_192sI3UPM&t=503s) · [9:31 Improve thumbnails](https://www.youtube.com/watch?v=I_192sI3UPM&t=571s) · [10:10 Optimize your video description](https://www.youtube.com/watch?v=I_192sI3UPM&t=610s)
 
 ---

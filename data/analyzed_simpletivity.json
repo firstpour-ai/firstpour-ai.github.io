@@ -109,30 +109,6 @@
         "Google Sheets",
         "Gmail"
       ]
-    },
-    {
-      "video_id": "FiF3Lb3virw",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "app-and-web-building",
-        "ai-business",
-        "sponsored-tool"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "demo_start_time": 91,
-      "practical_summary": "Learn how to modernize an outdated website using an AI-powered builder that generates a professional layout from simple text descriptions.",
-      "practical_takeaways": [
-        "Use a chat-based setup to define your business type, target audience, and desired features like booking forms or newsletters (1:31).",
-        "Refine your site by either clicking directly on elements to change text and images or by asking the AI assistant to update global styles like brand colors (5:35)."
-      ],
-      "tools_mentioned": [
-        "Hostinger AI Builder"
-      ]
     }
   ]
 }

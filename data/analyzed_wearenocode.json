@@ -2,6 +2,32 @@
   "channel_slug": "wearenocode",
   "videos": [
     {
+      "video_id": "lEAE91WsXZg",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "claude-code",
+        "mcp-and-tools",
+        "skills-and-prompts",
+        "ai-agents"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 63,
+      "practical_summary": "This guide breaks down seven practical techniques to stop wasting token limits in Claude Code, showing how context buildup, prompt cache expiration, and unneeded background tool connectors drain your allowance. It demonstrates practical commands and custom helper mods to audit usage, auto-summarize long sessions, and tune thinking effort levels.",
+      "practical_takeaways": [
+        "Disable unused tool connectors with /mcp and trim project instruction files under 200 lines to prevent starting every chat with half your context window full (4:06).",
+        "Use /handoff or /clear when switching tasks or taking long breaks to prevent cold chats from re-reading your entire conversation history at full price (5:12)."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Anthropic Claude"
+      ]
+    },
+    {
       "video_id": "fBSI3HLoxWc",
       "source_basis": "Gemini Video + Description",
       "tags": [

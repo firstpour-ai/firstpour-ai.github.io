@@ -2,6 +2,37 @@
   "channel_slug": "nateherk",
   "videos": [
     {
+      "video_id": "csuqL67z0iE",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-news",
+        "skills-and-prompts",
+        "education"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 275,
+      "practical_summary": "This video explains the urgent industry-wide shift to 'post-quantum' encryption triggered by AI advancements and provides a clear checklist for protecting your personal and business data.",
+      "practical_takeaways": [
+        "Enable automatic software updates on all devices to receive new security 'locks' as they are released by major tech providers (3:57).",
+        "Switch from text-message login codes to dedicated authentication apps to prevent hackers from intercepting your account access (4:48)."
+      ],
+      "tools_mentioned": [
+        "Anthropic",
+        "Google",
+        "Apple",
+        "Cloudflare",
+        "Microsoft",
+        "OpenAI",
+        "Oracle",
+        "Amazon"
+      ]
+    },
+    {
       "video_id": "H2nWsau3ItE",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

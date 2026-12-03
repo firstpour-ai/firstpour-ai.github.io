@@ -2,6 +2,33 @@
   "channel_slug": "KevinStratvert",
   "videos": [
     {
+      "video_id": "nEt2GuinJjA",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "skills-and-prompts",
+        "automation",
+        "ai-agents",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 22,
+      "practical_summary": "This tutorial demonstrates how to use the official Claude add-on for Google Sheets to automate data cleaning, formula writing, and dashboard creation. You'll also learn how to set up automated workflows that analyze new data entries and draft responses using Zapier.",
+      "practical_takeaways": [
+        "Install the Claude add-on to write formulas across multiple tabs and use 'Skills' to fix formatting errors automatically (0:22).",
+        "Build a fully interactive dashboard with charts and filters just by describing your business goals to the AI (6:08)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Google Sheets",
+        "Zapier"
+      ]
+    },
+    {
       "video_id": "hvjWxwj---E",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
@@ -245,33 +272,6 @@
         "Qwen 3.5",
         "Gemma 4",
         "OpenCode"
-      ]
-    },
-    {
-      "video_id": "I_192sI3UPM",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "ai-business",
-        "ai-agents",
-        "skills-and-prompts",
-        "sponsored-tool"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "demo_start_time": 92,
-      "practical_summary": "This tutorial demonstrates how to use vidIQ's AI-powered toolkit to find high-demand video topics, research keywords, and optimize your YouTube titles and thumbnails for better performance.",
-      "practical_takeaways": [
-        "Use the 'AI Coach' to generate personalized video ideas based on your channel's specific performance data and current YouTube trends (2:17).",
-        "Connect vidIQ directly to ChatGPT or Claude to receive a plain-English analysis of your channel's health and a 30-day action plan for growth (11:43)."
-      ],
-      "tools_mentioned": [
-        "vidIQ",
-        "ChatGPT",
-        "Claude"
       ]
     }
   ]
