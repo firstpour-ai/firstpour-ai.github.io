@@ -2,6 +2,32 @@
   "channel_slug": "KevinStratvert",
   "videos": [
     {
+      "video_id": "_TPnQwieQfE",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "automation",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 66,
+      "practical_summary": "This video provides a comprehensive, step-by-step guide on using Microsoft Copilot in Outlook to manage your inbox, draft emails, and automate scheduling. Viewers learn how to use natural language prompts to prioritize messages, summarize project threads, and set up automated email rules.",
+      "practical_takeaways": [
+        "Use Copilot to prioritize your inbox and generate summaries of long email threads (1:10).",
+        "Draft and refine email responses by asking Copilot to adjust tone or length (2:52).",
+        "Create automated email rules using simple, plain-English instructions (4:15)."
+      ],
+      "tools_mentioned": [
+        "Microsoft Outlook",
+        "Microsoft Copilot",
+        "Microsoft 365"
+      ]
+    },
+    {
       "video_id": "nEt2GuinJjA",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

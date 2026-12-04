@@ -2,6 +2,33 @@
   "channel_slug": "RoboNuggets",
   "videos": [
     {
+      "video_id": "at053oNEsgc",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "app-and-web-building",
+        "skills-and-prompts",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 45,
+      "practical_summary": "Learn how to turn Claude chat artifacts into standalone desktop programs and transition them into fully independent web or desktop software to avoid platform lock-in.",
+      "practical_takeaways": [
+        "Prompt Claude Desktop to build custom tools (like file cleanups or time trackers) and install them directly into your computer start menu (0:45).",
+        "Choose the right format for your app—moving from quick prototypes in Claude to local web pages or desktop software to share with others (7:59)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Desktop",
+        "Electron",
+        "Antigravity"
+      ]
+    },
+    {
       "video_id": "7cX9Jqgi7_I",
       "source_basis": "Transcript + Chapters + Description",
       "tags": [
@@ -173,31 +200,6 @@
       ],
       "tools_mentioned": [
         "Claude Dashboards"
-      ]
-    },
-    {
-      "video_id": "nIgKOAe3dxs",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "ai-agents",
-        "automation",
-        "mcp-and-tools"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "Comprehensive 28-minute reference covering 38 practical Grok Bot features—memory import, sub-bot hiring, inbox-first workflows, voice memo replies, reusable skills, event triggers, passive routines, PC/1Password/X/phone-call integrations, Claude Code bridge, and backlog management.",
-      "practical_takeaways": [
-        "Start with Inbox First + Review Before Sending + Passive Routines to keep autonomous bots safe.",
-        "Bridge Grok Bot with Claude Code and 1Password/PC tools for end-to-end personal ops."
-      ],
-      "tools_mentioned": [
-        "Grok Bot",
-        "Claude Code",
-        "1Password"
       ]
     }
   ]

@@ -1,15 +1,30 @@
 # @RoboNuggets (Jay E | RoboNuggets) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-03 to 2026-12-03 (30 days)
-- **Videos Analyzed:** 8 *(skipped 11 Shorts <= 90s)*
-- **Average Usefulness Score:** 8.5 / 10 | **Must-Watch (8–10):** 6
-- **Top Tags:** `#claude`, `#claude-code`, `#ai-agents`, `#skills-and-prompts`, `#claude-workspace`
+- **Window:** 2026-11-04 to 2026-12-04 (30 days)
+- **Videos Analyzed:** 8 *(skipped 10 Shorts <= 90s)*
+- **Average Usefulness Score:** 8.75 / 10 | **Must-Watch (8–10):** 6
+- **Top Tags:** `#claude`, `#skills-and-prompts`, `#claude-code`, `#app-and-web-building`, `#claude-workspace`
+
+---
+
+## [The NEW Claude Apps is Unreal for Custom Software (Master it in 13 mins)](https://www.youtube.com/watch?v=at053oNEsgc)
+**Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
+**Date:** 2026-12-04 · **Duration:** 13m 04s · **Views:** 45,585 · **Basis:** Gemini Video + Chapters + Description  
+**Tags:** `#claude` `#antigravity` `#app-and-web-building` `#skills-and-prompts` `#automation`
+
+**Practical Summary:** Learn how to turn Claude chat artifacts into standalone desktop programs and transition them into fully independent web or desktop software to avoid platform lock-in.
+
+**Key Takeaways:**
+- Prompt Claude Desktop to build custom tools (like file cleanups or time trackers) and install them directly into your computer start menu (0:45).
+- Choose the right format for your app—moving from quick prototypes in Claude to local web pages or desktop software to share with others (7:59).
+
+**Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=at053oNEsgc&t=0s) · [0:45 Level 1 - First app](https://www.youtube.com/watch?v=at053oNEsgc&t=45s) · [2:30 Level 2 - App ideas](https://www.youtube.com/watch?v=at053oNEsgc&t=150s) · [5:48 Level 3 - The limits](https://www.youtube.com/watch?v=at053oNEsgc&t=348s) · [7:59 Level 4 - Ownership](https://www.youtube.com/watch?v=at053oNEsgc&t=479s) · [11:05 The framework](https://www.youtube.com/watch?v=at053oNEsgc&t=665s) · [11:38 Wrap up](https://www.youtube.com/watch?v=at053oNEsgc&t=698s)
 
 ---
 
 ## [Build your FIRST AI Agent with Claude (in 5 mins)](https://www.youtube.com/watch?v=7cX9Jqgi7_I)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-26 · **Duration:** 5m 47s · **Views:** 153,780 · **Basis:** Transcript + Chapters + Description  
+**Date:** 2026-11-26 · **Duration:** 5m 47s · **Views:** 170,371 · **Basis:** Transcript + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#ai-agents` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Turn Claude into your personal assistant that manages your to-do list and runs tasks automatically. You'll learn how to set up a home for your AI on your computer and even control it from your phone.
@@ -24,7 +39,7 @@
 
 ## [Anthropic Just Revealed the NEW Rules of Claude Code (Master it in 11mins)](https://www.youtube.com/watch?v=nT_oMAIZ3P4)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 3/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-24 · **Duration:** 11m 50s · **Views:** 125,223 · **Basis:** Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 11m 50s · **Views:** 126,182 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#skills-and-prompts`
 
 **Practical Summary:** Distills Anthropic's updated Claude Code best practices (from Lydia Hallie's engineering talk) into five operational habits: steering the model, knowing when to auto-approve vs. deny risky actions, verifying outputs systematically, and structuring fresh sessions.
@@ -39,7 +54,7 @@
 
 ## [Anthropic's Engineers Stopped Building AI Agents (Here's What They Build Instead)](https://www.youtube.com/watch?v=IMSYKloMFrE)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-23 · **Duration:** 16m 34s · **Views:** 1,258,881 · **Basis:** Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 16m 34s · **Views:** 1,292,110 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#skills-and-prompts` `#ai-agents`
 
 **Practical Summary:** Discover why experts are moving away from complex, one-off AI setups in favor of simple, reusable 'skills.' This video explains how to turn your repetitive daily tasks into a library of automated actions.
@@ -54,7 +69,7 @@
 
 ## [Anthropic Just Dropped 7 MASSIVE Claude Features (Master them in 15 mins)](https://www.youtube.com/watch?v=OMfU5iq8Eik)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-22 · **Duration:** 15m 24s · **Views:** 925,325 · **Basis:** Chapters + Description  
+**Date:** 2026-11-22 · **Duration:** 15m 24s · **Views:** 928,068 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#mcp-and-tools` `#app-and-web-building`
 
 **Practical Summary:** Hands-on walkthrough of 7 new Claude workspace capabilities—Meets, Whiteboards, Sheets, Data, Interactive Connectors, Themes, and Advisor—showing practical prompts to run spreadsheets, visual strategy boards, and connected workflows directly inside Claude.
@@ -69,7 +84,7 @@
 
 ## [Anthropic Just Shipped Claude's BIGGEST Harness Change Yet (Code Mode)](https://www.youtube.com/watch?v=Qf0EzOEall8)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-20 · **Duration:** 11m 19s · **Views:** 123,373 · **Basis:** Chapters + Description  
+**Date:** 2026-11-20 · **Duration:** 11m 19s · **Views:** 123,558 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#mcp-and-tools` `#model-benchmarks`
 
 **Practical Summary:** Learn about a new feature that lets Claude work faster and more efficiently by grouping several tasks together. This 'Code Mode' helps the AI handle complex tool connections while saving you money on usage costs.
@@ -84,7 +99,7 @@
 
 ## [The NEW Claude Fable 5.2 - No Hype Tests and 7 Great Use Cases](https://www.youtube.com/watch?v=QCSavlDtZOE)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-12 · **Duration:** 17m 12s · **Views:** 49,674 · **Basis:** Chapters + Description  
+**Date:** 2026-11-12 · **Duration:** 17m 12s · **Views:** 49,799 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#model-benchmarks` `#claude-workspace`
 
 **Practical Summary:** No-hype evaluation of Claude Fable 5.2 compared against Opus 5.5 across 7 real business/creative use cases, showing where the heavier Fable 5.2 model justifies its higher cost and where Opus 5.5 remains the smarter daily default.
@@ -99,7 +114,7 @@
 
 ## [Anthropic Just Launched Claude DASHBOARDS (Master it in 14 mins)](https://www.youtube.com/watch?v=9RPUZLJ4v7Q)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-05 · **Duration:** 14m 48s · **Views:** 171,899 · **Basis:** Chapters + Description  
+**Date:** 2026-11-05 · **Duration:** 14m 48s · **Views:** 172,384 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#app-and-web-building`
 
 **Practical Summary:** 14-minute practical guide to Claude Dashboards organized around 5 core pillars for turning business files, metrics, and workflows into live interactive dashboards inside Claude.
@@ -109,20 +124,5 @@
 - Reuse the 5-pillar pattern to build client or personal ops dashboards without external BI tools.
 
 **Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=9RPUZLJ4v7Q&t=0s) · [0:49 What Claude Dashboards is](https://www.youtube.com/watch?v=9RPUZLJ4v7Q&t=49s) · [2:48 Free PDF guide: every prompt in this video](https://www.youtube.com/watch?v=9RPUZLJ4v7Q&t=168s) · [3:03 Pillar 1](https://www.youtube.com/watch?v=9RPUZLJ4v7Q&t=183s) · [5:37 Pillar 2](https://www.youtube.com/watch?v=9RPUZLJ4v7Q&t=337s) · [8:21 Pillar 3](https://www.youtube.com/watch?v=9RPUZLJ4v7Q&t=501s) · [9:36 Pillar 4](https://www.youtube.com/watch?v=9RPUZLJ4v7Q&t=576s) · [12:06 Pillar 5](https://www.youtube.com/watch?v=9RPUZLJ4v7Q&t=726s) · [14:06 Wrap up](https://www.youtube.com/watch?v=9RPUZLJ4v7Q&t=846s)
-
----
-
-## [The ONLY Grok Bot Tutorial You'll Ever Need (ALL 38 Features Explained Simply)](https://www.youtube.com/watch?v=nIgKOAe3dxs)
-**Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-04 · **Duration:** 28m 17s · **Views:** 242,108 · **Basis:** Chapters + Description  
-**Tags:** `#claude` `#grok` `#ai-agents` `#automation` `#mcp-and-tools`
-
-**Practical Summary:** Comprehensive 28-minute reference covering 38 practical Grok Bot features—memory import, sub-bot hiring, inbox-first workflows, voice memo replies, reusable skills, event triggers, passive routines, PC/1Password/X/phone-call integrations, Claude Code bridge, and backlog management.
-
-**Key Takeaways:**
-- Start with Inbox First + Review Before Sending + Passive Routines to keep autonomous bots safe.
-- Bridge Grok Bot with Claude Code and 1Password/PC tools for end-to-end personal ops.
-
-**Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=nIgKOAe3dxs&t=0s) · [0:42 1. Bring Your Memory](https://www.youtube.com/watch?v=nIgKOAe3dxs&t=42s) · [1:39 2. Let Bots Hire](https://www.youtube.com/watch?v=nIgKOAe3dxs&t=99s) · [2:46 3. Dr Eggbot](https://www.youtube.com/watch?v=nIgKOAe3dxs&t=166s) · [3:40 4. Name Bots Well](https://www.youtube.com/watch?v=nIgKOAe3dxs&t=220s) · [4:47 5. Inbox First](https://www.youtube.com/watch?v=nIgKOAe3dxs&t=287s) · [6:03 6. Review Before Sending](https://www.youtube.com/watch?v=nIgKOAe3dxs&t=363s) · [6:30 7. Ramble, Then Restate](https://www.youtube.com/watch?v=nIgKOAe3dxs&t=390s) · [7:10 8. Voice Memo Replies](https://www.youtube.com/watch?v=nIgKOAe3dxs&t=430s) · [7:50 9. Make Skills](https://www.youtube.com/watch?v=nIgKOAe3dxs&t=470s)
 
 ---

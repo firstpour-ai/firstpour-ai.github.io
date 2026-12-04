@@ -185,29 +185,6 @@
       "tools_mentioned": [
         "DeepSeek Harness"
       ]
-    },
-    {
-      "video_id": "KlpTiPmidpk",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "app-and-web-building",
-        "ai-agents",
-        "skills-and-prompts"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "18-minute practical guide to OpenAI Codex: AGENTS.md setup, plan-first builds, git worktrees for risky edits, subagents, automated code review, custom skills, and scheduled tasks.",
-      "practical_takeaways": [
-        "Use AGENTS.md + isolated git worktrees (10:26) and automated review panels before merging agent changes."
-      ],
-      "tools_mentioned": [
-        "OpenAI Codex",
-        "AGENTS.md"
-      ]
     }
   ]
 }

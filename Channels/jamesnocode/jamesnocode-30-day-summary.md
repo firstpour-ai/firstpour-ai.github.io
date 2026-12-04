@@ -1,15 +1,15 @@
 # @jamesnocode (James NoCode) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-03 to 2026-12-03 (30 days)
-- **Videos Analyzed:** 8 *(skipped 0 Shorts <= 90s)*
-- **Average Usefulness Score:** 9.12 / 10 | **Must-Watch (8–10):** 7
-- **Top Tags:** `#app-and-web-building`, `#ai-agents`, `#mcp-and-tools`, `#chatgpt`, `#claude`
+- **Window:** 2026-11-04 to 2026-12-04 (30 days)
+- **Videos Analyzed:** 7 *(skipped 0 Shorts <= 90s)*
+- **Average Usefulness Score:** 9.0 / 10 | **Must-Watch (8–10):** 6
+- **Top Tags:** `#app-and-web-building`, `#mcp-and-tools`, `#ai-agents`, `#claude`, `#chatgpt`
 
 ---
 
 ## [Build and Deploy a Real Estate App with OpenCode + Appwrite (Full Beginner to Advanced Tutorial)](https://www.youtube.com/watch?v=ZvmDxJQebFo)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-02 · **Duration:** 42m 44s · **Views:** 700 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-02 · **Duration:** 42m 44s · **Views:** 814 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#app-and-web-building` `#automation` `#mcp-and-tools` `#sponsored-tool`
 
 **Practical Summary:** Learn how to build and launch a fully functional real estate web app using an AI coding assistant and a cloud backend platform that handles authentication, databases, and image storage.
@@ -25,7 +25,7 @@
 
 ## [Build a Real CRM App with OpenCode + Flowglad (Full Beginner to Advanced Tutorial)](https://www.youtube.com/watch?v=-xC_qHF8CCo)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-30 · **Duration:** 35m 30s · **Views:** 960 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-30 · **Duration:** 35m 30s · **Views:** 1,015 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#chatgpt` `#app-and-web-building` `#ai-agents` `#mcp-and-tools` `#sponsored-tool`
 
 **Practical Summary:** Learn how to build a custom customer management application by pairing OpenCode—an open-source AI coding assistant—with Flowglad to connect backend databases, email triggers, and Google Sheets without manual coding.
@@ -40,7 +40,7 @@
 
 ## [Learn 90% of the NEW Google Antigravity in 20 Minutes (2026 Update)](https://www.youtube.com/watch?v=KUtFranDRaw)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-26 · **Duration:** 21m 24s · **Views:** 8,618 · **Basis:** Chapters + Description  
+**Date:** 2026-11-26 · **Duration:** 21m 24s · **Views:** 8,846 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#app-and-web-building` `#automation`
 
 **Practical Summary:** 21-minute comprehensive tour and live build ('Fridge Chef') in the redesigned Google Antigravity: Software Engineering vs. Knowledge Work layouts, Gemini 4 Carbon/Hydrogen/Neon, Orchestrator, Swarm, Marketplace plugins, /schedule automations, Voice Mode, Remote Control, and built-in browser testing with real cost breakdown.
@@ -55,7 +55,7 @@
 
 ## [Learn 90% Of Supabase In Under 25 Minutes (2026 Tutorial)](https://www.youtube.com/watch?v=Pp6aTBoD0DM)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-20 · **Duration:** 22m 46s · **Views:** 1,611 · **Basis:** Chapters + Description  
+**Date:** 2026-11-20 · **Duration:** 22m 46s · **Views:** 1,678 · **Basis:** Chapters + Description  
 **Tags:** `#app-and-web-building` `#mcp-and-tools` `#ai-agents`
 
 **Practical Summary:** 23-minute end-to-end Supabase tutorial connecting a real coding agent to build 'Gift Stash'—covering Postgres tables, SQL Editor, Auth/Logins, Row Level Security, Storage, Realtime updates, and Edge Functions.
@@ -69,7 +69,7 @@
 
 ## [Learn 90% of Google AI Studio’s Advanced Features in Under 25 Minutes (2026)](https://www.youtube.com/watch?v=fVBpYMZzN-0)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-17 · **Duration:** 23m 59s · **Views:** 1,484 · **Basis:** Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 23m 59s · **Views:** 1,497 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#antigravity` `#app-and-web-building` `#mcp-and-tools`
 
 **Practical Summary:** This deep dive shows you how to use Google's AI playground to test ideas, connect to Google Maps, and sync your work directly to your coding tools. It covers everything from setting rules to tracking your actual costs.
@@ -84,7 +84,7 @@
 
 ## [The Best Free AI Models in OpenCode: I Tested The Top Ones (2026)](https://www.youtube.com/watch?v=WY5-O853Xsg)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-13 · **Duration:** 17m 33s · **Views:** 7,353 · **Basis:** Chapters + Description  
+**Date:** 2026-11-13 · **Duration:** 17m 33s · **Views:** 7,636 · **Basis:** Chapters + Description  
 **Tags:** `#model-benchmarks` `#app-and-web-building`
 
 **Practical Summary:** 17.5-minute 3-round head-to-head test (build, rule change, bug fix) comparing free coding models inside OpenCode—DeepSeek, GLM, Beam, and MiMo—with a clear podium ranking.
@@ -98,7 +98,7 @@
 
 ## [Learn 90% of DeepSeek Harness in Under 20 Minutes (Claude Code Alternative)](https://www.youtube.com/watch?v=Szq0P5vEoAs)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 16m 53s · **Views:** 5,737 · **Basis:** Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 16m 53s · **Views:** 5,826 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#ai-agents` `#app-and-web-building` `#skills-and-prompts`
 
 **Practical Summary:** 17-minute walkthrough of DeepSeek Harness (Claude Code alternative)—covering desktop/web setup, plan mode, subagents, custom plugin creation, automation tasks, cost, and privacy.
@@ -107,19 +107,5 @@
 - Solid step-by-step orientation if evaluating DeepSeek Harness alongside Claude Code or OpenCode.
 
 **Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=0s) · [1:31 Part 1: Set it up](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=91s) · [1:41 What Harness is](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=101s) · [2:48 The desktop app or the web](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=168s) · [3:26 Add a model](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=206s) · [4:34 Pick a workspace and start a session](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=274s) · [5:26 Part 2: The first build](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=326s) · [5:39 Access mode](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=339s) · [6:15 Modes and plan mode](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=375s) · [7:03 Build Pace Groups](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=423s)
-
----
-
-## [Learn 90% of Codex In Under 20 Minutes (2026 Tutorial)](https://www.youtube.com/watch?v=KlpTiPmidpk)
-**Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-04 · **Duration:** 18m 19s · **Views:** 3,141 · **Basis:** Chapters + Description  
-**Tags:** `#chatgpt` `#app-and-web-building` `#ai-agents` `#skills-and-prompts`
-
-**Practical Summary:** 18-minute practical guide to OpenAI Codex: AGENTS.md setup, plan-first builds, git worktrees for risky edits, subagents, automated code review, custom skills, and scheduled tasks.
-
-**Key Takeaways:**
-- Use AGENTS.md + isolated git worktrees (10:26) and automated review panels before merging agent changes.
-
-**Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=KlpTiPmidpk&t=0s) · [1:18 Part 1: The app](https://www.youtube.com/watch?v=KlpTiPmidpk&t=78s) · [1:31 Where is Codex?](https://www.youtube.com/watch?v=KlpTiPmidpk&t=91s) · [2:12 What it costs](https://www.youtube.com/watch?v=KlpTiPmidpk&t=132s) · [3:01 A quick tour: permissions and where the work happens](https://www.youtube.com/watch?v=KlpTiPmidpk&t=181s) · [4:23 Models and effort](https://www.youtube.com/watch?v=KlpTiPmidpk&t=263s) · [5:23 Part 2: The first build](https://www.youtube.com/watch?v=KlpTiPmidpk&t=323s) · [5:36 Project setup and AGENTS.md](https://www.youtube.com/watch?v=KlpTiPmidpk&t=336s) · [6:38 Planning first](https://www.youtube.com/watch?v=KlpTiPmidpk&t=398s) · [7:42 The build](https://www.youtube.com/watch?v=KlpTiPmidpk&t=462s)
 
 ---

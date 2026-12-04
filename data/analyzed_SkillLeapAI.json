@@ -2,6 +2,29 @@
   "channel_slug": "SkillLeapAI",
   "videos": [
     {
+      "video_id": "1u55oO3Mcg0",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "ai-news"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 0,
+        "shelf_life": 1
+      },
+      "demo_start_time": null,
+      "practical_summary": "This video clarifies that while rumors of AI breaking banking encryption are false, major tech companies and the NSA have issued a joint call to accelerate the adoption of new, more secure encryption standards. It explains that while no immediate threat exists, the industry is proactively shifting to stronger security protocols to stay ahead of potential future risks.",
+      "practical_takeaways": [
+        "Major tech companies and government agencies are urging a faster transition to new encryption standards to improve long-term security (1:26).",
+        "There is currently no evidence that existing banking encryption has been broken or that there is an immediate threat to user data (1:50)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "video_id": "GruN1EOV1Pw",
       "source_basis": "Gemini Video + Description",
       "tags": [

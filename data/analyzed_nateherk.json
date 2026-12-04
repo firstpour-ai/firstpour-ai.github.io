@@ -2,6 +2,34 @@
   "channel_slug": "nateherk",
   "videos": [
     {
+      "video_id": "hdFfDdPXRVk",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-code",
+        "ai-agents",
+        "skills-and-prompts",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 35,
+      "practical_summary": "A comprehensive breakdown of 39 actionable Claude Code techniques, covering setup optimizations, context rot prevention, custom terminal slash-commands, and advanced multi-agent orchestration.",
+      "practical_takeaways": [
+        "Prevent AI agent context rot by lowering auto-compact thresholds (/autocompact 400k) and setting precedence rules in your instructions file like 'When instructions and existing code disagree, the code wins' (3:30).",
+        "Streamline automated coding using built-in terminal commands such as /goal for explicit exit criteria, /ship for automated PR workflows, and /code-review to spin up fresh evaluator sub-agents (10:18)."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Clay",
+        "OpenAI Codex",
+        "Gemini"
+      ]
+    },
+    {
       "video_id": "csuqL67z0iE",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

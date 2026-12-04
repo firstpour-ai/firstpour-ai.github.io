@@ -411,31 +411,6 @@
         "ChatGPT",
         "Claude"
       ]
-    },
-    {
-      "video_id": "fgrJVdD12PA",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "skills-and-prompts",
-        "ai-agents",
-        "automation"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 2,
-        "demo_proof": 1,
-        "shelf_life": 2
-      },
-      "practical_summary": "Dylan Davis breaks down why native AI memory fails and introduces a three-tiered context architecture—Skills, Project/Folder Instructions, and an audited notes.md file—to make corrections permanent across ChatGPT and Claude sessions.",
-      "practical_takeaways": [
-        "Stop correcting errors only in chat drafts; explicitly command the AI to bake workflow corrections into the reusable Skill or project instruction file (3:29).",
-        "Maintain a lightweight 'notes.md' in your project directory with a prompt instructing the LLM to tick recurring mistakes and audit it periodically to graduate frequent issues into permanent rules (8:20)."
-      ],
-      "tools_mentioned": [
-        "ChatGPT",
-        "Claude",
-        "Claude Cowork"
-      ]
     }
   ]
 }

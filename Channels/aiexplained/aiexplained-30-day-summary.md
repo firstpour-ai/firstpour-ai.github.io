@@ -1,6 +1,6 @@
 # @aiexplained-official (AI Explained) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-03 to 2026-12-03 (30 days)
+- **Window:** 2026-11-04 to 2026-12-04 (30 days)
 - **Videos Analyzed:** 2 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 8.0 / 10 | **Must-Watch (8–10):** 2
 - **Top Tags:** `#claude`, `#gemini`, `#model-benchmarks`, `#chatgpt`, `#ai-news`
@@ -9,7 +9,7 @@
 
 ## [Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story](https://www.youtube.com/watch?v=KGA7B_c_S4s)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 30m 42s · **Views:** 154,237 · **Basis:** Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 30m 42s · **Views:** 155,184 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#model-benchmarks` `#ai-news`
 
 **Practical Summary:** 31-minute data-backed analysis of GPT-6.2 Astra, Gemini 4 Carbon/Neon, Anthropic's IPO context, how much AI is actually accelerating AI R&D, and why newer frontier models are becoming harder to monitor.
@@ -23,7 +23,7 @@
 
 ## [Fable 5.2: The Self-Improvement Loop Keeps Loopin’ … (plus Gemini Carbon)](https://www.youtube.com/watch?v=583ThJIqQ7k)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 31m 41s · **Views:** 255,263 · **Basis:** Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 31m 41s · **Views:** 255,544 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#gemini` `#model-benchmarks` `#claude-workspace`
 
 **Practical Summary:** 32-minute deep dive reading the 264-page Fable 5.2 system card and 30-page METR RSI report alongside hundreds of custom tests on Fable 5.2 and Gemini 4 Carbon—covering SimpleBench saturation, common-sense blind spots, and eval awareness.

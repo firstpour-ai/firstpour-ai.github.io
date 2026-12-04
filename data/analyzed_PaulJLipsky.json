@@ -2,6 +2,36 @@
   "channel_slug": "PaulJLipsky",
   "videos": [
     {
+      "video_id": "GSJzMTa8XbY",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-news",
+        "sponsored-tool",
+        "ai-agents"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 547,
+      "practical_summary": "This video breaks down major weekly AI announcements, including Anthropic's slowdown on frontier model releases and NSA encryption warnings. It also provides live hands-on reviews of the Meta Muse Charm hardware, ChatGPT's mobile app redesign, and setting up automated event triggers in Grok Bot.",
+      "practical_takeaways": [
+        "Customize your ChatGPT mobile app start screen under Settings > General to open directly into your preferred assistant view like Dot (16:28).",
+        "Automate agent workflows in Grok Bot by switching scheduled checks into event-driven triggers that run instantly when a new email or message arrives (19:07)."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Claude",
+        "Grok Bot",
+        "CodeRabbit",
+        "Meta Muse",
+        "Gemini",
+        "Amazon Ergo"
+      ]
+    },
+    {
       "video_id": "oeNGgRFsbxY",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
