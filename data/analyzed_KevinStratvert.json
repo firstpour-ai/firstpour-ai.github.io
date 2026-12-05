@@ -272,33 +272,6 @@
         "Gemma 4 12B",
         "Qwen 3.5 4B"
       ]
-    },
-    {
-      "video_id": "btMoPRHz8eM",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "automation",
-        "app-and-web-building",
-        "skills-and-prompts"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "demo_start_time": 28,
-      "practical_summary": "Learn how to set up and use Ollama to run powerful AI models directly on your computer for free, ensuring your data stays private and works without an internet connection. You will also see how to connect it to a coding assistant to build a functional website from scratch using only local resources.",
-      "practical_takeaways": [
-        "Install Ollama and download local models like Qwen 3.5 to chat and analyze documents privately on your PC (0:28).",
-        "Connect Ollama to OpenCode to automatically generate and save website files directly to your local folders (4:33)."
-      ],
-      "tools_mentioned": [
-        "Ollama",
-        "Qwen 3.5",
-        "Gemma 4",
-        "OpenCode"
-      ]
     }
   ]
 }

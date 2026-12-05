@@ -2,6 +2,30 @@
   "channel_slug": "dylandavisAI",
   "videos": [
     {
+      "video_id": "PwVEZD9PtF8",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "skills-and-prompts",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "demo_start_time": 233,
+      "practical_summary": "This video breaks down a 4-rule prompt framework designed to stop AI tools from guessing or hallucinating when analyzing your documents, invoices, and reports. It provides copy-paste prompt rules that force the AI to cite its source pages and admit when information is missing.",
+      "practical_takeaways": [
+        "Add 4 core rules to your system prompts: restrict answer sources to provided files (3:53), require precise file and page citations for every fact (5:08), explicitly instruct the AI to say 'not found' instead of guessing (6:26), and format outputs to be auditable in under 3 minutes (7:27).",
+        "Save these 4 rules into your recurring workspace instructions or custom AI project settings to automatically protect all future document extractions (9:03)."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
       "video_id": "6U6ELQOEYM4",
       "source_basis": "Gemini Video + Description",
       "tags": [

@@ -179,28 +179,6 @@
         "Claude Fable 5.2",
         "Claude Opus 5.5"
       ]
-    },
-    {
-      "video_id": "9RPUZLJ4v7Q",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "claude-workspace",
-        "app-and-web-building"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "14-minute practical guide to Claude Dashboards organized around 5 core pillars for turning business files, metrics, and workflows into live interactive dashboards inside Claude.",
-      "practical_takeaways": [
-        "Structure dashboard prompts around clear data sources and recurring KPI views.",
-        "Reuse the 5-pillar pattern to build client or personal ops dashboards without external BI tools."
-      ],
-      "tools_mentioned": [
-        "Claude Dashboards"
-      ]
     }
   ]
 }
