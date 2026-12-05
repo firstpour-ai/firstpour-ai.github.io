@@ -497,30 +497,6 @@
         "Meta Muse",
         "Perplexity Teammates"
       ]
-    },
-    {
-      "video_id": "oBaT-wo9RTY",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "google-gemini",
-        "app-and-web-building",
-        "mcp-and-tools"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "23-minute beginner-friendly full tutorial for Google Antigravity: installation/settings, project folders, model selection, building and reviewing a web app, building a game, generating images with code, and motion graphics—including Paul's visual polish prompt.",
-      "practical_takeaways": [
-        "Copy the 'Visual Quality Is a Top Priority' art-director polish prompt straight from the video description.",
-        "Great starter companion to QjbubjsKqYc (Antigravity for Knowledge Work)."
-      ],
-      "tools_mentioned": [
-        "Google Antigravity",
-        "Fish Audio API"
-      ]
     }
   ]
 }

@@ -2,6 +2,36 @@
   "channel_slug": "nicksaraev",
   "videos": [
     {
+      "video_id": "5C_l4yBFeq8",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-code",
+        "creative-media",
+        "automation",
+        "ai-agents"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 980,
+      "practical_summary": "Learn how to build an end-to-end automated video editing pipeline using AI coding assistants. Instead of manually editing timelines, you can command an AI agent to clean up speech, generate custom animated motion graphics using simple web code, and stitch the final video together.",
+      "practical_takeaways": [
+        "Use an AI agent to study screenshot frames from reference videos and generate matching, pixel-accurate motion graphics using standard HTML, SVG, and CSS (16:20).",
+        "Automate speech trimming and graphics placement by instructing the AI to detect pauses, strip out failed takes, and attach corresponding overlays to timecoded transcripts (31:01)."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Claude",
+        "Modal",
+        "Boat.dev",
+        "Hetzner",
+        "Higgsfield"
+      ]
+    },
+    {
       "video_id": "YGg5bBlA5bE",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
@@ -296,28 +326,6 @@
       "tools_mentioned": [
         "Claude Code",
         "Claude"
-      ]
-    },
-    {
-      "video_id": "3wCkFtIz88g",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "skills-and-prompts",
-        "claude-code"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 1,
-        "shelf_life": 2
-      },
-      "practical_summary": "5-minute distillation of Andrej Karpathy's real daily AI habits: short plain-English prompts, screenshots over long text explanations, custom personal model tests, cheap filters before Sonnet subagents, and sharing raw data rather than rigid apps.",
-      "practical_takeaways": [
-        "Paste screenshots instead of writing paragraphs when debugging UI or errors, and filter cheaply before invoking expensive subagents."
-      ],
-      "tools_mentioned": [
-        "Claude",
-        "Claude Sonnet"
       ]
     }
   ]

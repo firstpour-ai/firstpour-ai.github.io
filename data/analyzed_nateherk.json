@@ -2,6 +2,34 @@
   "channel_slug": "nateherk",
   "videos": [
     {
+      "video_id": "M7DZS0WnrGA",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-code",
+        "ai-agents",
+        "skills-and-prompts",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 534,
+      "practical_summary": "Explains five key rules for building with AI agents, shifting the focus from generating code to automated verification. It details practical strategies like separating reviewer agents from builder agents and converting manual corrections into permanent test checks.",
+      "practical_takeaways": [
+        "Never rely on an AI agent to grade its own output; always separate the builder agent from a fresh reviewer agent to catch hidden bugs (5:23).",
+        "Turn every manual correction into an automated, reusable test check so past errors do not resurface in future iterations (7:52)."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "OpenAI Codex",
+        "Devin",
+        "Grok Bot"
+      ]
+    },
+    {
       "video_id": "hdFfDdPXRVk",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
@@ -682,26 +710,6 @@
       "tools_mentioned": [
         "Scrollcraft Skill",
         "Claude Code"
-      ]
-    },
-    {
-      "video_id": "O3g_m2i2IGU",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "ai-business"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 1,
-        "shelf_life": 1
-      },
-      "practical_summary": "15-minute ranking of 13 AI business models from worst to best—highlighting overhyped traps, best beginner entry offers, 'AI SEO', sticky recurring retainers, and why selling judgment beats selling raw tool setup.",
-      "practical_takeaways": [
-        "Focus on sticky, outcome-tied offers and domain judgment instead of commoditized prompt packs or hype trends."
-      ],
-      "tools_mentioned": [
-        "AI Agency Offers"
       ]
     }
   ]

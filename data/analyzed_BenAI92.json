@@ -372,32 +372,6 @@
         "Composio",
         "The Printing Press"
       ]
-    },
-    {
-      "video_id": "Q0ArTNWXeAU",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "claude-workspace",
-        "automation",
-        "skills-and-prompts",
-        "mcp-and-tools"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "Learn 15 advanced, actionable tips for mastering Claude 3.5/5.5 workflows, covering expert briefing frameworks, artifact styling, skill creation, context management, and chat rewinds.",
-      "practical_takeaways": [
-        "Write structured briefs for complex tasks covering the job, why it matters, rules, and definition of done (02:25).",
-        "Use built-in artifacts for visual outputs like docs, slides, and live dashboards to speed up human review (06:06)."
-      ],
-      "tools_mentioned": [
-        "Claude",
-        "Claude Code",
-        "Baalda"
-      ]
     }
   ]
 }
