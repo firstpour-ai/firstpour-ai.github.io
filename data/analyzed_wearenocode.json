@@ -2,6 +2,32 @@
   "channel_slug": "wearenocode",
   "videos": [
     {
+      "video_id": "m12Nmojkd5g",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "claude-code",
+        "skills-and-prompts",
+        "automation",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "demo_start_time": 59,
+      "practical_summary": "Learn a five-level framework for using Claude Code, moving from standard chat prompts to automated background workflows powered by custom skills and project memory.",
+      "practical_takeaways": [
+        "Structure your prompts using a five-part brief—focusing on the final output, missing background context, real examples, pass/fail check criteria, and proof of work (3:48).",
+        "Turn repeated workflows into reusable custom skills and schedule them to execute automatically in the cloud without keeping your laptop open (6:24)."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Claude Desktop"
+      ]
+    },
+    {
       "video_id": "lEAE91WsXZg",
       "source_basis": "Gemini Video + Description",
       "tags": [
@@ -337,33 +363,6 @@
         "Tiger Data",
         "AgentRise",
         "BridgeMind"
-      ]
-    },
-    {
-      "video_id": "izSnNPynvps",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "skills-and-prompts",
-        "claude-code",
-        "automation",
-        "mcp-and-tools"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "This video outlines a shift from complex, scaffolded prompting to a more conversational approach with Claude, emphasizing the use of effort levels and self-verification lists. It also introduces custom 'mods' to manage token usage and credit efficiency by monitoring context windows and chat 'warmth.'",
-      "practical_takeaways": [
-        "Simplify prompts by using plain English, minimal context, and specific 'what good looks like' examples rather than rigid role-playing templates (1:44).",
-        "Set up 'pass/fail' verification lists in your prompts to force the AI to check its own work against objective criteria before responding (5:29).",
-        "Monitor chat 'warmth' and context window fullness to decide when to hand off a conversation to a new session, preventing expensive token re-reads (8:18)."
-      ],
-      "tools_mentioned": [
-        "Claude",
-        "Claude Code",
-        "Anthropic"
       ]
     }
   ]

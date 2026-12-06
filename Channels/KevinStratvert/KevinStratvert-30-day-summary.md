@@ -1,6 +1,6 @@
 # @KevinStratvert (Kevin Stratvert) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-05 to 2026-12-05 (30 days)
+- **Window:** 2026-11-06 to 2026-12-06 (30 days)
 - **Videos Analyzed:** 10 *(skipped 2 Shorts <= 90s)*
 - **Average Usefulness Score:** 9.1 / 10 | **Must-Watch (8–10):** 10
 - **Top Tags:** `#automation`, `#skills-and-prompts`, `#ai-agents`, `#sponsored-tool`, `#claude`
@@ -9,7 +9,7 @@
 
 ## [Microsoft Copilot in Outlook Just Got a Major Upgrade](https://www.youtube.com/watch?v=_TPnQwieQfE)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-04 · **Duration:** 6m 13s · **Views:** 19,094 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-04 · **Duration:** 6m 13s · **Views:** 22,639 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#automation` `#skills-and-prompts`
 
 **Practical Summary:** This video provides a comprehensive, step-by-step guide on using Microsoft Copilot in Outlook to manage your inbox, draft emails, and automate scheduling. Viewers learn how to use natural language prompts to prioritize messages, summarize project threads, and set up automated email rules.
@@ -25,7 +25,7 @@
 
 ## [How to Use Claude in Google Sheets](https://www.youtube.com/watch?v=nEt2GuinJjA)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-03 · **Duration:** 11m 57s · **Views:** 15,516 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-03 · **Duration:** 11m 57s · **Views:** 16,477 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#skills-and-prompts` `#automation` `#ai-agents` `#sponsored-tool`
 
 **Practical Summary:** This tutorial demonstrates how to use the official Claude add-on for Google Sheets to automate data cleaning, formula writing, and dashboard creation. You'll also learn how to set up automated workflows that analyze new data entries and draft responses using Zapier.
@@ -40,7 +40,7 @@
 
 ## [QuickBooks + Claude: AI Bookkeeping Tutorial (2026)](https://www.youtube.com/watch?v=hvjWxwj---E)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-02 · **Duration:** 9m 31s · **Views:** 11,466 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-02 · **Duration:** 9m 31s · **Views:** 11,905 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#automation` `#mcp-and-tools` `#sponsored-tool`
 
 **Practical Summary:** This tutorial demonstrates how to connect the Claude desktop assistant directly to QuickBooks Online using QuickBooks Labs to automate transaction categorization, receipt matching from Gmail, bank statement reconciliation, and monthly bookkeeping workflows.
@@ -55,7 +55,7 @@
 
 ## [How to Use Gemini for business](https://www.youtube.com/watch?v=yP1itqkFJEY)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-01 · **Duration:** 8m 52s · **Views:** 1,017,774 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-01 · **Duration:** 8m 52s · **Views:** 1,237,970 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#ai-business` `#automation` `#ai-agents` `#sponsored-tool`
 
 **Practical Summary:** This tutorial demonstrates how to use Gemini as a business assistant to automate market research, analyze internal spreadsheets, and generate complex deliverables like financial forecasts and slide decks. You will learn to connect your business apps, create reusable AI instructions called 'Skills,' and schedule recurring automated tasks.
@@ -71,7 +71,7 @@
 
 ## [How to Make a Roblox Game with AI (No Coding)](https://www.youtube.com/watch?v=tSnTC_gdaw0)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-23 · **Duration:** 11m 04s · **Views:** 84,336 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 11m 04s · **Views:** 87,897 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#chatgpt` `#ai-agents` `#skills-and-prompts` `#creative-media` `#sponsored-tool`
 
 **Practical Summary:** Learn how to build a complete Roblox obstacle course from scratch using AI prompts, including world design, animation, and automated playtesting.
@@ -86,7 +86,7 @@
 
 ## [How to Build an App with Microsoft Copilot (No Coding!)](https://www.youtube.com/watch?v=meVsuyn6XJg)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 6m 39s · **Views:** 101,433 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 6m 39s · **Views:** 102,171 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#app-and-web-building` `#skills-and-prompts` `#automation` `#sponsored-tool`
 
 **Practical Summary:** Learn how to transform a standard Excel spreadsheet into a functional, interactive business application with a dashboard and data-entry forms using simple English instructions.
@@ -101,7 +101,7 @@
 
 ## [How to Use Claude with Blender](https://www.youtube.com/watch?v=hnpNRoKdneo)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-18 · **Duration:** 5m 33s · **Views:** 150,463 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-18 · **Duration:** 5m 33s · **Views:** 153,060 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#mcp-and-tools` `#ai-agents` `#creative-media` `#automation`
 
 **Practical Summary:** Learn how to link Claude to the 3D design software Blender using a direct tool connection. This allows you to build, change, and animate 3D scenes just by describing what you want in plain English.
@@ -116,7 +116,7 @@
 
 ## [Why Laptops Are Getting So Expensive](https://www.youtube.com/watch?v=WAdkVxs-O4Y)
 **Score:** 9/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-12 · **Duration:** 7m 48s · **Views:** 31,864 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-12 · **Duration:** 7m 48s · **Views:** 31,952 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#chatgpt` `#ai-news` `#ai-business` `#education`
 
 **Practical Summary:** This video explains how the massive demand for AI data centers is driving up the cost of computer parts like memory and storage, making laptops more expensive or less powerful for the same price.
@@ -131,7 +131,7 @@
 
 ## [Create FREE Realistic AI Voices with Google AI Studio!](https://www.youtube.com/watch?v=shpOEg__ICo)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-11 · **Duration:** 5m 45s · **Views:** 67,886 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-11 · **Duration:** 5m 45s · **Views:** 68,356 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#creative-media` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Learn how to use Google AI Studio's free text-to-speech tool to generate realistic voices, customize tone with natural language prompts, and create multi-speaker dialogues.
@@ -146,7 +146,7 @@
 
 ## [How to Use Claude Code for FREE with Ollama](https://www.youtube.com/watch?v=NkkAwdm2k7s)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-10 · **Duration:** 7m 00s · **Views:** 293,062 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 7m 00s · **Views:** 295,990 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#ai-agents` `#automation` `#app-and-web-building`
 
 **Practical Summary:** Learn how to run Claude's coding tools entirely on your own computer for free. This method lets you build and edit software without paying for monthly subscriptions or cloud fees.

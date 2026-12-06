@@ -345,33 +345,6 @@
         "HubSpot",
         "YouTube"
       ]
-    },
-    {
-      "video_id": "k6JWDYvHr3U",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "claude-code",
-        "automation",
-        "mcp-and-tools",
-        "sponsored-tool"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "Learn how to use a custom 'Detox' skill for Claude to audit, clean up, and optimize your interface, skills, memory, connectors, and scheduled tasks in one automated workflow.",
-      "practical_takeaways": [
-        "Download and install the free Setup Detox skill (2:53) to automatically audit all five parts of your Claude setup.",
-        "Run the detox process regularly on a scheduled task (4:10) to clear dead files, prune unused skills, and save thousands of tokens per chat."
-      ],
-      "tools_mentioned": [
-        "Claude",
-        "Anthropic",
-        "Composio",
-        "The Printing Press"
-      ]
     }
   ]
 }

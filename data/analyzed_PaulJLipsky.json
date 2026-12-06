@@ -470,33 +470,6 @@
       "tools_mentioned": [
         "Meta Muse"
       ]
-    },
-    {
-      "video_id": "85mhGo9jNGY",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "ai-news",
-        "ai-agents",
-        "chatgpt-openai",
-        "google-gemini"
-      ],
-      "rubric": {
-        "actionability": 1,
-        "signal": 2,
-        "demo_proof": 1,
-        "shelf_life": 1
-      },
-      "practical_summary": "29-minute AI news roundup featuring ChatGPT Images 2.6, Gemini Omni 1.2 Flash, Grok Bot usage-saving tips, Meta Muse Voice & Grok Bot phone call demos, Claude/Codex limit changes, and Perplexity Teammates.",
-      "practical_takeaways": [
-        "Jump to 7:11 ('Save Grok Bot Usage') and 11:54 ('Muse Voice Demo') for immediately actionable tactics."
-      ],
-      "tools_mentioned": [
-        "ChatGPT Images 2.6",
-        "Gemini Omni 1.2",
-        "Grok Bot",
-        "Meta Muse",
-        "Perplexity Teammates"
-      ]
     }
   ]
 }
