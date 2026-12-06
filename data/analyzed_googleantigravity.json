@@ -131,31 +131,6 @@
         "Gemini 4 Hydrogen",
         "Gemini 4 Carbon"
       ]
-    },
-    {
-      "video_id": "9Y-bOQkXh-I",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "ai-agents",
-        "app-and-web-building",
-        "antigravity"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "demo_start_time": 18,
-      "practical_summary": "This video demonstrates how to use voice commands to interact with an AI coding assistant, allowing you to request code updates, approve permissions, and switch languages in real-time. It highlights how the assistant can handle complex development tasks like localization and UI styling through natural conversation.",
-      "practical_takeaways": [
-        "Use voice mode to request specific code changes, such as updating UI components for different languages (0:34).",
-        "Manage AI permissions and approve actions directly through voice prompts during the development process (1:34)."
-      ],
-      "tools_mentioned": [
-        "Google Antigravity",
-        "Gemini Live"
-      ]
     }
   ]
 }
