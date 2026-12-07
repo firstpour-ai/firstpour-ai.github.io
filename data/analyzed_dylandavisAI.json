@@ -2,6 +2,31 @@
   "channel_slug": "dylandavisAI",
   "videos": [
     {
+      "video_id": "TmrKns_wuJI",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "skills-and-prompts",
+        "ai-agents",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "demo_start_time": 300,
+      "practical_summary": "Feeding raw PDFs or heavy spreadsheets into AI tools wastes memory and slows down responses. This guide shows how to set up a dual-folder structure where AI desktop tools automatically convert complex files into light, readable text copies for faster and more accurate answers.",
+      "practical_takeaways": [
+        "Convert detailed spreadsheets into Markdown text using prompts that group repeating formulas, preserving data while cutting file size down dramatically.",
+        "Set up a dual-folder system ('Originals' for human files and 'AI Files' for text copies) along with an index file ('files.md') to reduce AI file-selection errors by up to 10x."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
       "video_id": "PwVEZD9PtF8",
       "source_basis": "Gemini Video + Description",
       "tags": [
@@ -410,30 +435,6 @@
       "tools_mentioned": [
         "Claude",
         "ChatGPT"
-      ]
-    },
-    {
-      "video_id": "nOcVlG4VHsY",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "automation",
-        "skills-and-prompts",
-        "ai-business"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 1,
-        "shelf_life": 2
-      },
-      "practical_summary": "Learn how to systematically identify and automate high-value tasks by auditing real work data from calendars and emails, scoring tasks by complexity, and conducting an LLM interview to generate functional prompt specifications.",
-      "practical_takeaways": [
-        "Audit past calendars, sent emails, and chat histories with an extraction prompt to rank recurring tasks by frequency instead of asking AI open-ended automation questions (05:24).",
-        "Score identified tasks by counting three metrics—steps, input sources, and judgment calls—then use an interactive interview prompt to construct a 1-page specification for the simplest task (07:19)."
-      ],
-      "tools_mentioned": [
-        "ChatGPT",
-        "Claude"
       ]
     }
   ]

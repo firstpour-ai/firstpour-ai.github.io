@@ -2,6 +2,38 @@
   "channel_slug": "PaulJLipsky",
   "videos": [
     {
+      "video_id": "rysij0jFDDM",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "antigravity",
+        "ai-agents",
+        "app-and-web-building",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 46,
+      "practical_summary": "This video highlights twelve practical projects created using Google Antigravity and Gemini Neon, ranging from interactive games to browser-based 3D animations. It offers useful workflow tips on configuring multi-agent swarms and publishing projects directly via Google AI Studio.",
+      "practical_takeaways": [
+        "Combine Gemini Neon as an orchestrator with lightweight secondary models in Antigravity to manage multi-step builds while saving quota (13:32).",
+        "Export Antigravity projects directly to GitHub and import them into Google AI Studio to easily publish shareable web applications (12:14)."
+      ],
+      "tools_mentioned": [
+        "Google Antigravity",
+        "Gemini 4 Neon",
+        "Blender",
+        "Three.js",
+        "Godot",
+        "Google AI Studio",
+        "Superhuman",
+        "Borumi"
+      ]
+    },
+    {
       "video_id": "GSJzMTa8XbY",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

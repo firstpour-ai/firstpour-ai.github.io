@@ -2,6 +2,33 @@
   "channel_slug": "KevinStratvert",
   "videos": [
     {
+      "video_id": "mKqDoEfcEC4",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-workspace",
+        "skills-and-prompts",
+        "automation",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 22,
+      "practical_summary": "Learn how to build, test, and update custom Claude Skills to reuse specific instructions across repetitive tasks, then automate customer email responses using Gmail integration and Zapier.",
+      "practical_takeaways": [
+        "Access built-in or custom instruction sets by typing a forward slash (/) into the Claude prompt box (1:05).",
+        "Connect Claude to Gmail or Zapier to automatically run your custom skill rules whenever new customer messages arrive (4:18)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Gmail",
+        "Zapier"
+      ]
+    },
+    {
       "video_id": "_TPnQwieQfE",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

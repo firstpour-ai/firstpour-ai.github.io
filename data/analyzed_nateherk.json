@@ -2,6 +2,35 @@
   "channel_slug": "nateherk",
   "videos": [
     {
+      "video_id": "cSZlKTpLZWw",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "creative-media",
+        "ai-business",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "demo_start_time": 1785,
+      "practical_summary": "AI video creator Rourke Heath outlines realistic pricing rates for commercial AI video projects and explains how to land paying brand clients through targeted spec work on LinkedIn.",
+      "practical_takeaways": [
+        "Build a client pipeline using spec work instead of cold email: create sample video ads for specific brands, post 3-4 spec pieces monthly on LinkedIn, connect with brand staff, and direct message your strongest clip (29:45).",
+        "Fix blurry logos and text on AI-generated product shots by prompting specifically for extreme close-up macro shots, giving the model enough pixel density to render small details sharply (23:50)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Seedance",
+        "HeyGen",
+        "Luma AI",
+        "Blender",
+        "Artlist"
+      ]
+    },
+    {
       "video_id": "M7DZS0WnrGA",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

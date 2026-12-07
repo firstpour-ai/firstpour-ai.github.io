@@ -2,6 +2,36 @@
   "channel_slug": "JeffSu",
   "videos": [
     {
+      "video_id": "4U6uNznuO98",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "antigravity",
+        "skills-and-prompts",
+        "ai-agents",
+        "mcp-and-tools"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 125,
+      "practical_summary": "This guide explains how to get the most out of Google Gemini using Google Antigravity. Learn key settings, project folder strategies, and built-in commands like /grill-me and /btw to streamline everyday workflows.",
+      "practical_takeaways": [
+        "Switch Antigravity to the Knowledge Work layout and disable data-training and telemetry settings to protect private data (10:22).",
+        "Consolidate your work into one master folder with an AGENTS.md file so your AI assistant automatically understands project context without manual switching (05:01).",
+        "Use the /grill-me command to have Gemini ask clarifying questions before building a plan, and use /btw to ask side questions without interrupting ongoing tasks (08:05)."
+      ],
+      "tools_mentioned": [
+        "Google Gemini",
+        "Google Antigravity",
+        "ChatGPT",
+        "Claude",
+        "Notion"
+      ]
+    },
+    {
       "video_id": "e0EGefCi7GE",
       "source_basis": "Chapters + Description",
       "tags": [

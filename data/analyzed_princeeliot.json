@@ -2,6 +2,33 @@
   "channel_slug": "princeeliot",
   "videos": [
     {
+      "video_id": "A6kVNeyjlaY",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-workspace",
+        "skills-and-prompts",
+        "automation",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 215,
+      "practical_summary": "This comprehensive 7-hour course covers everything needed to master Claude, from initial app setup and custom projects to connecting tools and building automated daily work routines.",
+      "practical_takeaways": [
+        "Learn how to configure Claude Projects, custom Skills, and external tool connections to automate repetitive business tasks (1:13:59).",
+        "Follow a complete start-to-finish workflow demonstration that shows how to hand over real administrative jobs to Claude (5:58:17)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Desktop",
+        "Claude in Chrome"
+      ]
+    },
+    {
       "video_id": "811Ffh9Fxxk",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

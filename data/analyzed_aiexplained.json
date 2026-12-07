@@ -2,6 +2,33 @@
   "channel_slug": "aiexplained",
   "videos": [
     {
+      "video_id": "S402tNrNeg4",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-news",
+        "model-benchmarks"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "demo_start_time": null,
+      "practical_summary": "An in-depth analysis of recent U.S. government interventions in advanced AI research alongside safety proposals from major AI labs like OpenAI and Anthropic.",
+      "practical_takeaways": [
+        "Learn why national security agencies are asking major AI labs to pause research into AI-driven code breaking and advanced math (0:00).",
+        "Understand the key safety proposals debated by AI leaders, including caps on model capabilities and limits on automated self-improvement (5:10)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "OpenAI",
+        "Anthropic",
+        "GPT-4",
+        "GPT-5"
+      ]
+    },
+    {
       "video_id": "KGA7B_c_S4s",
       "source_basis": "Chapters + Description",
       "tags": [

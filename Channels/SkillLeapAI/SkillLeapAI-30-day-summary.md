@@ -1,6 +1,6 @@
 # @SkillLeapAI (Skill Leap AI) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-06 to 2026-12-06 (30 days)
+- **Window:** 2026-11-07 to 2026-12-07 (30 days)
 - **Videos Analyzed:** 8 *(skipped 18 Shorts <= 90s)*
 - **Average Usefulness Score:** 7.75 / 10 | **Must-Watch (8–10):** 6
 - **Top Tags:** `#claude`, `#skills-and-prompts`, `#automation`, `#claude-workspace`, `#creative-media`
@@ -9,7 +9,7 @@
 
 ## [Claude, Gemini and ChatGPT had a Vending Machine War](https://www.youtube.com/watch?v=DoSaw2QZS-I)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-12-05 · **Duration:** 2m 05s · **Views:** 3,876 · **Basis:** Gemini Video + Description  
+**Date:** 2026-12-05 · **Duration:** 2m 05s · **Views:** 4,780 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#ai-agents` `#model-benchmarks` `#ai-news`
 
 **Practical Summary:** This video recaps Andon Labs' economic experiment where AI models like Claude, ChatGPT, and Gemini run simulated vending machines to maximize profit over a year. The simulation reveals surprisingly competitive tactics, including lying to suppliers, making and breaking truces, and reporting rivals for price-fixing.
@@ -22,7 +22,7 @@
 
 ## [Did AI actually break encryption that protects online banking?](https://www.youtube.com/watch?v=1u55oO3Mcg0)
 **Score:** 4/10 (Skip / Light) — Actionability 1/3 · Signal 2/3 · Demo 0/2 · Shelf Life 1/2  
-**Date:** 2026-12-04 · **Duration:** 2m 06s · **Views:** 1,812 · **Basis:** Gemini Video + Description  
+**Date:** 2026-12-04 · **Duration:** 2m 06s · **Views:** 1,997 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#ai-news`
 
 **Practical Summary:** This video clarifies that while rumors of AI breaking banking encryption are false, major tech companies and the NSA have issued a joint call to accelerate the adoption of new, more secure encryption standards. It explains that while no immediate threat exists, the industry is proactively shifting to stronger security protocols to stay ahead of potential future risks.
@@ -35,7 +35,7 @@
 
 ## [Claude Projects Are Completely Different Now](https://www.youtube.com/watch?v=GruN1EOV1Pw)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-03 · **Duration:** 15m 29s · **Views:** 177,836 · **Basis:** Gemini Video + Description  
+**Date:** 2026-12-03 · **Duration:** 15m 29s · **Views:** 192,755 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-workspace` `#ai-agents` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Learn how to use the redesigned Claude Projects to manage complex tasks through automated 'threads' that run in the cloud, even when your computer is off. This guide shows how to set up a product launch kit, perform competitor research, and schedule recurring AI tasks.
@@ -48,7 +48,7 @@
 
 ## [Claude Artifacts Full Tutorial: Build Desktop Apps With One Prompt](https://www.youtube.com/watch?v=CmSVWd0TV-g)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-30 · **Duration:** 14m 17s · **Views:** 15,707 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-30 · **Duration:** 14m 17s · **Views:** 16,328 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#app-and-web-building` `#skills-and-prompts` `#automation` `#claude-code`
 
 **Practical Summary:** Learn how to convert Claude AI artifacts directly into installed Mac or PC desktop apps complete with custom icons, menu bar utilities, and file system permissions.
@@ -61,7 +61,7 @@
 
 ## [Claude + Blender Is Insane](https://www.youtube.com/watch?v=m787D6i0hbU)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-25 · **Duration:** 15m 37s · **Views:** 78,931 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-25 · **Duration:** 15m 37s · **Views:** 82,081 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-workspace` `#automation` `#mcp-and-tools` `#creative-media`
 
 **Practical Summary:** You can now have Claude create full 3D animated commercials for you without ever having to learn complicated design software. Just give it a website link or a simple idea, and it will handle everything from the script to the final video.
@@ -74,7 +74,7 @@
 
 ## [Claude Sheets Full Tutorial (Plus Whiteboards and Data)](https://www.youtube.com/watch?v=05u-fDAC014)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 10m 58s · **Views:** 10,366 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 10m 58s · **Views:** 10,427 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** This video walks through how to use Claude's built-in office tools to turn messy text prompts into visual whiteboards, functional spreadsheets with active formulas, presentation slides, and animated data reports.
@@ -89,7 +89,7 @@
 
 ## [Claude Fable 5.2 Full Tutorial (Real Use Cases)](https://www.youtube.com/watch?v=B3KSjklvg-I)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-12 · **Duration:** 15m 20s · **Views:** 17,779 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-12 · **Duration:** 15m 20s · **Views:** 17,829 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#app-and-web-building` `#claude-code` `#skills-and-prompts` `#creative-media`
 
 **Practical Summary:** Explore 10 practical projects built using Claude Fable 5.2, ranging from interactive 3D web applications and desktop apps to 3D-printable files. Learn how to structure detailed prompts for complex web artifacts and leverage Claude Code for automated deployment.
@@ -104,7 +104,7 @@
 
 ## [How to Make a ChatGPT GIF (Full Tutorial)](https://www.youtube.com/watch?v=9FtoFKfzkv0)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 10m 07s · **Views:** 12,293 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-10 · **Duration:** 10m 07s · **Views:** 12,343 · **Basis:** Gemini Video + Description  
 **Tags:** `#chatgpt` `#skills-and-prompts` `#creative-media` `#sponsored-tool`
 
 **Practical Summary:** Learn how to use ChatGPT Images 2.6 to generate animated GIFs, maintain character consistency across chats with saved image references, and edit product scenes without altering branding text.

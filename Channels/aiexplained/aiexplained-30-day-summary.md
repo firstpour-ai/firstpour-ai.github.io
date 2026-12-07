@@ -1,15 +1,30 @@
 # @aiexplained-official (AI Explained) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-06 to 2026-12-06 (30 days)
-- **Videos Analyzed:** 2 *(skipped 0 Shorts <= 90s)*
-- **Average Usefulness Score:** 8.0 / 10 | **Must-Watch (8–10):** 2
-- **Top Tags:** `#claude`, `#gemini`, `#model-benchmarks`, `#chatgpt`, `#ai-news`
+- **Window:** 2026-11-07 to 2026-12-07 (30 days)
+- **Videos Analyzed:** 3 *(skipped 0 Shorts <= 90s)*
+- **Average Usefulness Score:** 7.0 / 10 | **Must-Watch (8–10):** 2
+- **Top Tags:** `#claude`, `#model-benchmarks`, `#chatgpt`, `#ai-news`, `#gemini`
+
+---
+
+## [The NSA Steps In, as US Govt Grasps Seriousness of AI](https://www.youtube.com/watch?v=S402tNrNeg4)
+**Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
+**Date:** 2026-12-07 · **Duration:** 23m 04s · **Views:** 53,533 · **Basis:** Gemini Video + Chapters + Description  
+**Tags:** `#claude` `#chatgpt` `#ai-news` `#model-benchmarks`
+
+**Practical Summary:** An in-depth analysis of recent U.S. government interventions in advanced AI research alongside safety proposals from major AI labs like OpenAI and Anthropic.
+
+**Key Takeaways:**
+- Learn why national security agencies are asking major AI labs to pause research into AI-driven code breaking and advanced math (0:00).
+- Understand the key safety proposals debated by AI leaders, including caps on model capabilities and limits on automated self-improvement (5:10).
+
+**Key Chapters:** [0:00 Introduction](https://www.youtube.com/watch?v=S402tNrNeg4&t=0s) · [3:54 A cap on superintelligence?](https://www.youtube.com/watch?v=S402tNrNeg4&t=234s) · [10:04 can perplexity be gamed?](https://www.youtube.com/watch?v=S402tNrNeg4&t=604s) · [12:19 No wall](https://www.youtube.com/watch?v=S402tNrNeg4&t=739s) · [16:42 superintelligence moment vs permanent condition](https://www.youtube.com/watch?v=S402tNrNeg4&t=1002s) · [19:48 Four Models of Threat](https://www.youtube.com/watch?v=S402tNrNeg4&t=1188s)
 
 ---
 
 ## [Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story](https://www.youtube.com/watch?v=KGA7B_c_S4s)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 30m 42s · **Views:** 156,667 · **Basis:** Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 30m 42s · **Views:** 157,721 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#model-benchmarks` `#ai-news`
 
 **Practical Summary:** 31-minute data-backed analysis of GPT-6.2 Astra, Gemini 4 Carbon/Neon, Anthropic's IPO context, how much AI is actually accelerating AI R&D, and why newer frontier models are becoming harder to monitor.
@@ -23,7 +38,7 @@
 
 ## [Fable 5.2: The Self-Improvement Loop Keeps Loopin’ … (plus Gemini Carbon)](https://www.youtube.com/watch?v=583ThJIqQ7k)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 31m 41s · **Views:** 256,085 · **Basis:** Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 31m 41s · **Views:** 256,392 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#gemini` `#model-benchmarks` `#claude-workspace`
 
 **Practical Summary:** 32-minute deep dive reading the 264-page Fable 5.2 system card and 30-page METR RSI report alongside hundreds of custom tests on Fable 5.2 and Gemini 4 Carbon—covering SimpleBench saturation, common-sense blind spots, and eval awareness.
