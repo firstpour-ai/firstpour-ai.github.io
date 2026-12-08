@@ -1,6 +1,6 @@
 # @RoboNuggets (Jay E | RoboNuggets) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-07 to 2026-12-07 (30 days)
+- **Window:** 2026-11-07 to 2026-12-08 (30 days)
 - **Videos Analyzed:** 7 *(skipped 5 Shorts <= 90s)*
 - **Average Usefulness Score:** 8.86 / 10 | **Must-Watch (8–10):** 5
 - **Top Tags:** `#claude`, `#skills-and-prompts`, `#claude-code`, `#app-and-web-building`, `#automation`

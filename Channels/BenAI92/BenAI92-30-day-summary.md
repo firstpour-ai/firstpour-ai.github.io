@@ -1,6 +1,6 @@
 # @BenAI92 (Ben AI) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-07 to 2026-12-07 (30 days)
+- **Window:** 2026-11-07 to 2026-12-08 (30 days)
 - **Videos Analyzed:** 12 *(skipped 1 Shorts <= 90s)*
 - **Average Usefulness Score:** 9.08 / 10 | **Must-Watch (8–10):** 11
 - **Top Tags:** `#claude`, `#automation`, `#skills-and-prompts`, `#mcp-and-tools`, `#claude-code`

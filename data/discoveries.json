@@ -1,99 +1,228 @@
 {
-  "updated_at": "2026-11-29T08:53:24+00:00",
+  "updated_at": "2026-12-08T15:02:01+00:00",
   "videos": [
     {
-      "video_id": "_bXcjHQNKR4",
-      "url": "https://www.youtube.com/watch?v=_bXcjHQNKR4",
-      "channel_handle": "@jamesblueai",
-      "channel_name": "James Blue",
-      "subscriber_count": 44400,
-      "title": "The Only NotebookLM Guide You'll Ever Need",
-      "upload_date": "2026-11-22",
-      "published_at": "2026-11-22T16:09:04Z",
-      "duration_seconds": 922,
-      "view_count": 27881,
-      "thumbnail": "https://i.ytimg.com/vi/_bXcjHQNKR4/hqdefault.jpg",
-      "chapters": [],
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "skills-and-prompts",
-        "automation",
-        "ai-business"
-      ],
-      "demo_start_time": 36,
-      "score": 10,
-      "practical_summary": "Learn how to use Gemini Notebook (formerly NotebookLM) for professional workflows, including custom chat personas, cloud code execution on spreadsheets, deep research, and exporting structured slide decks.",
-      "practical_takeaways": [
-        "Configure custom chat behavior (1:17) and enable cloud code execution (2:22) to run automated mathematical calculations and plot line charts directly from raw data spreadsheets.",
-        "Use Deep Research (4:07) to gather company overviews and turn messy meeting transcripts into interactive mind maps (10:40) or editable PowerPoint slide decks (12:43)."
-      ]
-    },
-    {
-      "video_id": "ZJ2qLwB6EiQ",
-      "url": "https://www.youtube.com/watch?v=ZJ2qLwB6EiQ",
-      "channel_handle": "@gurrutechsolutions",
-      "channel_name": "Gurru Tech Solutions",
-      "subscriber_count": 93300,
-      "title": "NotebookLM Huge Update: Turn Ideas into stunning websites",
-      "upload_date": "2026-11-21",
-      "published_at": "2026-11-21T11:02:30Z",
-      "duration_seconds": 343,
-      "view_count": 28555,
-      "thumbnail": "https://i.ytimg.com/vi/ZJ2qLwB6EiQ/hqdefault.jpg",
+      "video_id": "haBwCxaIhSg",
+      "url": "https://www.youtube.com/watch?v=haBwCxaIhSg",
+      "channel_handle": "@bitbiasedai",
+      "channel_name": "BitBiasedAI",
+      "subscriber_count": 50000,
+      "title": "Gemini Notebook Is Seriously Underrated: 7 Things You Can Do With It",
+      "upload_date": "2026-12-01",
+      "published_at": "2026-12-01T16:03:10Z",
+      "duration_seconds": 953,
+      "view_count": 37555,
+      "thumbnail": "https://i.ytimg.com/vi/haBwCxaIhSg/hqdefault.jpg",
       "chapters": [
         {
           "start_time": 0,
-          "title": "Introduction: NotebookLM Turn Documents into Websites"
+          "title": "Google NotebookLM Can Do All This"
         },
         {
-          "start_time": 38,
-          "title": "Setting Up NotebookLM & Uploading Sources"
+          "start_time": 72,
+          "title": "Why NotebookLM Isn't Just Another Chatbot"
         },
         {
-          "start_time": 80,
-          "title": "Generating Your First Website with One Simple Prompt"
+          "start_time": 136,
+          "title": "Building a Notebook From PDFs, Web Pages and YouTube"
         },
         {
-          "start_time": 107,
-          "title": "Reviewing the Generated Educational Site"
+          "start_time": 242,
+          "title": "Asking Questions and Checking Every Answer"
         },
         {
-          "start_time": 131,
-          "title": "Building an Advanced Learning Progress Tracker"
+          "start_time": 350,
+          "title": "Deep Research: Letting It Find the Sources"
         },
         {
-          "start_time": 170,
-          "title": "Navigating Subjects & Tracking Completed Lessons"
+          "start_time": 416,
+          "title": "Turning Documents Into an AI Podcast"
         },
         {
-          "start_time": 194,
-          "title": "Creating a Daily Learning Plan & Checklist"
+          "start_time": 526,
+          "title": "Making a Narrated Video"
         },
         {
-          "start_time": 220,
-          "title": "Sharing Options & Source Privacy Best Practices"
+          "start_time": 611,
+          "title": "The Interactive Mind Map"
         },
         {
-          "start_time": 253,
-          "title": "Downloading as HTML & Site Management"
+          "start_time": 647,
+          "title": "Flashcards and Quizzes"
         },
         {
-          "start_time": 273,
-          "title": "Summary, Tips & Final Thoughts"
+          "start_time": 692,
+          "title": "Reports, Infographics, Slide Decks and Data Tables"
+        },
+        {
+          "start_time": 772,
+          "title": "Features Most People Never Touch"
+        },
+        {
+          "start_time": 827,
+          "title": "Who Actually Gets Value From It"
+        },
+        {
+          "start_time": 867,
+          "title": "Cost, Limits and the Verdict"
         }
       ],
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
         "education",
-        "app-and-web-building",
-        "skills-and-prompts"
+        "skills-and-prompts",
+        "automation"
       ],
-      "demo_start_time": 38,
-      "score": 9,
-      "practical_summary": "Learn how to convert uploaded document sources into interactive learning websites and progress trackers inside Google's NotebookLM without any coding skills.",
+      "demo_start_time": 136,
+      "score": 10,
+      "practical_summary": "Learn how to use Google's NotebookLM to transform raw PDFs, web links, and YouTube videos into source-cited summaries, audio podcasts, slide decks, and interactive study tools.",
       "practical_takeaways": [
-        "Upload PDFs to NotebookLM and type custom prompts to instantly build interactive educational dashboards and quizzes (1:20).",
-        "Export your AI-generated interactive web app directly as an HTML file to host or share with students and parents (4:13)."
+        "Build a grounded notebook by uploading documents, URLs, or YouTube links, then click inline citation numbers to verify the exact source passage (02:16).",
+        "Use Studio features to instantly generate custom AI podcast discussions, interactive mind maps, practice quizzes, and structured report exports (06:57)."
+      ]
+    },
+    {
+      "video_id": "w_jXwmcJwLc",
+      "url": "https://www.youtube.com/watch?v=w_jXwmcJwLc",
+      "channel_handle": "@gurrutechsolutions",
+      "channel_name": "Gurru Tech Solutions",
+      "subscriber_count": 93500,
+      "title": "NotebookLM Can Now Build Entire Interactive Websites (100% FREE)",
+      "upload_date": "2026-11-30",
+      "published_at": "2026-11-30T05:00:36Z",
+      "duration_seconds": 434,
+      "view_count": 28985,
+      "thumbnail": "https://i.ytimg.com/vi/w_jXwmcJwLc/hqdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Introduction: Turning documents into 3D websites"
+        },
+        {
+          "start_time": 27,
+          "title": "Notebook interface overview & uploading sources"
+        },
+        {
+          "start_time": 74,
+          "title": "Testing a simple prompt: Basic website generation"
+        },
+        {
+          "start_time": 130,
+          "title": "Advanced prompt for interactive 3D elements & 60fps design"
+        },
+        {
+          "start_time": 190,
+          "title": "Interactive services, case studies, timeline & dynamic pricing"
+        },
+        {
+          "start_time": 274,
+          "title": "Testing the prompt on a new document: Student study guide"
+        },
+        {
+          "start_time": 342,
+          "title": "Sharing your website publicly & opening in a new tab"
+        },
+        {
+          "start_time": 387,
+          "title": "Wrap up & prompt download info"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "app-and-web-building",
+        "automation"
+      ],
+      "demo_start_time": 27,
+      "score": 10,
+      "practical_summary": "Learn how to use Gemini Notebook to convert any PDF or study guide into a fully interactive, 3D animated single-page website without writing code. The tutorial walks through uploading source documents, using basic versus advanced prompts, and sharing the resulting web page publicly.",
+      "practical_takeaways": [
+        "Upload any PDF, document, or resume as a source into Gemini Notebook (0:27)",
+        "Use a detailed prompt to instruct the assistant to generate an interactive website with 3D elements, pricing calculators, and quizzes (2:10)",
+        "Configure notebook sharing settings to make your generated website publicly accessible via a link (5:42)"
+      ]
+    },
+    {
+      "video_id": "YBS8eG654zc",
+      "url": "https://www.youtube.com/watch?v=YBS8eG654zc",
+      "channel_handle": "@yxii",
+      "channel_name": "Yxii",
+      "subscriber_count": 102000,
+      "title": "How to Make a VIRAL Roblox Game From Scratch With Claude AI (Step by Step)",
+      "upload_date": "2026-12-04",
+      "published_at": "2026-12-04T01:26:26Z",
+      "duration_seconds": 507,
+      "view_count": 40394,
+      "thumbnail": "https://i.ytimg.com/vi/YBS8eG654zc/hqdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Viral Roblox games make a hella ton of money"
+        },
+        {
+          "start_time": 41,
+          "title": "What you need"
+        },
+        {
+          "start_time": 82,
+          "title": "Step 1: Install Claude (and open Claude Code)"
+        },
+        {
+          "start_time": 112,
+          "title": "Step 2: Get ForgeGUI"
+        },
+        {
+          "start_time": 142,
+          "title": "Step 3: Connect ForgeGUI to Claude (ForgeMCP)"
+        },
+        {
+          "start_time": 175,
+          "title": "Step 4: Open Roblox Studio"
+        },
+        {
+          "start_time": 186,
+          "title": "Step 5: Connect Claude to Studio (MCP)"
+        },
+        {
+          "start_time": 235,
+          "title": "Step 6: Write the master prompt"
+        },
+        {
+          "start_time": 276,
+          "title": "Step 7: Send it to Claude (Opus 5.5, Extra)"
+        },
+        {
+          "start_time": 309,
+          "title": "Step 8: Guide Claude while it builds"
+        },
+        {
+          "start_time": 336,
+          "title": "Step 9: Ask for more (animations)"
+        },
+        {
+          "start_time": 365,
+          "title": "Step 10: Publish your game"
+        },
+        {
+          "start_time": 391,
+          "title": "Playtest: Kingdoms: Rise of Empires"
+        },
+        {
+          "start_time": 471,
+          "title": "Recap"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-code",
+        "app-and-web-building",
+        "automation"
+      ],
+      "demo_start_time": 82,
+      "score": 9,
+      "practical_summary": "Learn how to build a complete Clash of Clans-style strategy game in Roblox from scratch using Claude Code, ForgeGUI, and Roblox Studio. The tutorial provides a step-by-step workflow connecting coding assistants to game design tools.",
+      "practical_takeaways": [
+        "Step 1 to 5 cover installing Claude, setting up ForgeGUI for 3D assets and audio, and bridging them into Roblox Studio via server connections (1:22).",
+        "Step 6 to 10 cover drafting a master prompt with ChatGPT, feeding it into Claude Code with Opus 5.5, and guiding the assistant to build and publish the game (3:55)."
       ]
     }
   ]

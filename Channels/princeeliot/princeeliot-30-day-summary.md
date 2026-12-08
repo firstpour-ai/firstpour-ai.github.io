@@ -1,6 +1,6 @@
 # @princeeliot (Eliot Prince) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-07 to 2026-12-07 (30 days)
+- **Window:** 2026-11-07 to 2026-12-08 (30 days)
 - **Videos Analyzed:** 8 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 8.12 / 10 | **Must-Watch (8–10):** 5
 - **Top Tags:** `#claude`, `#ai-business`, `#claude-workspace`, `#skills-and-prompts`, `#automation`

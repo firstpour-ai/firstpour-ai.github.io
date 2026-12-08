@@ -1,6 +1,6 @@
 # @JeffSu (Jeff Su) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-07 to 2026-12-07 (30 days)
+- **Window:** 2026-11-07 to 2026-12-08 (30 days)
 - **Videos Analyzed:** 3 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 10.0 / 10 | **Must-Watch (8–10):** 3
 - **Top Tags:** `#claude`, `#chatgpt`, `#gemini`, `#skills-and-prompts`, `#mcp-and-tools`
