@@ -335,35 +335,6 @@
         "Claude Code",
         "Remote Labor Index"
       ]
-    },
-    {
-      "video_id": "IxpB4kjK620",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "claude-code",
-        "ai-agents",
-        "app-and-web-building",
-        "ai-business"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "This video showcases 12 diverse, high-value use cases for Claude Code, ranging from hardware-integrated bird feeders to 3D apartment simulators and automated video editing systems. It emphasizes shifting from simple chat interactions to building functional, revenue-generating systems and provides links to open-source tools like text-to-cad.",
-      "practical_takeaways": [
-        "Leverage Claude Code to build niche hardware/software integrations, such as a $30 bird feeder camera that identifies species and posts to a web journal.",
-        "Use AI agents to automate high-ticket services like creating App Store screenshots, 3D property tours, or custom brand asset generators for recurring revenue."
-      ],
-      "tools_mentioned": [
-        "Claude Code",
-        "Lovable",
-        "text-to-cad",
-        "Tiger Data",
-        "AgentRise",
-        "BridgeMind"
-      ]
     }
   ]
 }

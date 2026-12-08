@@ -2,6 +2,36 @@
   "channel_slug": "RoboNuggets",
   "videos": [
     {
+      "video_id": "XGyc4Q7wAVE",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-code",
+        "app-and-web-building",
+        "skills-and-prompts",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": null,
+      "practical_summary": "This video showcases 12 creative real-world applications built using Claude, ranging from custom smart TV operating systems and 3D home mockups to Wi-Fi troubleshooting and personal data privacy analysis.",
+      "practical_takeaways": [
+        "Use Claude Code to analyze large personal data exports from platforms like Facebook to see which external apps are sharing your activity timestamps (8:31).",
+        "Feed video tours and real estate links into Claude to render interactive 3D models of new homes furnished with your existing items (5:59)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Code",
+        "Fable 5.2",
+        "Arduino",
+        "Zillow",
+        "Meta"
+      ]
+    },
+    {
       "video_id": "at053oNEsgc",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

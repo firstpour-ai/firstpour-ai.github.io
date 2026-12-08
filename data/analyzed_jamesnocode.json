@@ -2,6 +2,33 @@
   "channel_slug": "jamesnocode",
   "videos": [
     {
+      "video_id": "RGOKwSCPang",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-agents",
+        "app-and-web-building",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 807,
+      "practical_summary": "Learn how to use OpenCode's latest desktop features—including autonomous goal execution, parallel sub-agents, in-browser visual comments, and scheduled automations—to build a working web app from scratch.",
+      "practical_takeaways": [
+        "Use the '/goal' command to define your target app state and let the AI self-test in a browser until console errors hit zero (13:27).",
+        "Delegate simultaneous tasks like writing shopping lists and generating shareable summaries to background sub-agents running in parallel (15:22).",
+        "Directly highlight UI elements in the integrated browser to prompt visual design tweaks without digging through code files (18:33)."
+      ],
+      "tools_mentioned": [
+        "OpenCode",
+        "OpenAI",
+        "GPT-6.2 Sol"
+      ]
+    },
+    {
       "video_id": "ZvmDxJQebFo",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

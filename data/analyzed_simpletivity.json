@@ -2,6 +2,30 @@
   "channel_slug": "simpletivity",
   "videos": [
     {
+      "video_id": "inS3Cp6jHQM",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "automation",
+        "skills-and-prompts",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 115,
+      "practical_summary": "This video demonstrates a step-by-step workflow for using an AI plan builder to organize a massive backlog of tasks into a manageable weekly schedule. You'll see how to set high-level goals, define your work pace, and let AI suggest specific calendar blocks to ensure you actually get things done.",
+      "practical_takeaways": [
+        "Define your quarterly success goals in plain English to help the AI prioritize which projects deserve the most focus (2:15).",
+        "Use the Mission Control dashboard to toggle between new tasks and easy wins to fill gaps in your calendar without burning out (8:10)."
+      ],
+      "tools_mentioned": [
+        "Amplenote"
+      ]
+    },
+    {
       "video_id": "Q4jdvtrZzpI",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

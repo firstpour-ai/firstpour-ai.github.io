@@ -1,15 +1,30 @@
 # @simpletivity (Simpletivity with Scott Friesen) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-07 to 2026-12-08 (30 days)
-- **Videos Analyzed:** 4 *(skipped 5 Shorts <= 90s)*
-- **Average Usefulness Score:** 8.75 / 10 | **Must-Watch (8–10):** 4
-- **Top Tags:** `#automation`, `#gemini`, `#ai-agents`, `#skills-and-prompts`, `#ai-business`
+- **Window:** 2026-11-08 to 2026-12-08 (30 days)
+- **Videos Analyzed:** 5 *(skipped 5 Shorts <= 90s)*
+- **Average Usefulness Score:** 8.8 / 10 | **Must-Watch (8–10):** 5
+- **Top Tags:** `#automation`, `#skills-and-prompts`, `#sponsored-tool`, `#gemini`, `#ai-agents`
+
+---
+
+## [I Let AI Plan My Week From My 400-Task Backlog](https://www.youtube.com/watch?v=inS3Cp6jHQM)
+**Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
+**Date:** 2026-12-08 · **Duration:** 8m 58s · **Views:** 1,396 · **Basis:** Gemini Video + Chapters + Description  
+**Tags:** `#automation` `#skills-and-prompts` `#sponsored-tool`
+
+**Practical Summary:** This video demonstrates a step-by-step workflow for using an AI plan builder to organize a massive backlog of tasks into a manageable weekly schedule. You'll see how to set high-level goals, define your work pace, and let AI suggest specific calendar blocks to ensure you actually get things done.
+
+**Key Takeaways:**
+- Define your quarterly success goals in plain English to help the AI prioritize which projects deserve the most focus (2:15).
+- Use the Mission Control dashboard to toggle between new tasks and easy wins to fill gaps in your calendar without burning out (8:10).
+
+**Key Chapters:** [0:00 Can AI Manage Tasks?](https://www.youtube.com/watch?v=inS3Cp6jHQM&t=0s) · [1:55 AI Plan Builder](https://www.youtube.com/watch?v=inS3Cp6jHQM&t=115s) · [3:15 Prioritize Your Projects](https://www.youtube.com/watch?v=inS3Cp6jHQM&t=195s) · [4:28 Set Your Work Pace](https://www.youtube.com/watch?v=inS3Cp6jHQM&t=268s) · [5:42 Build a Project Timeline](https://www.youtube.com/watch?v=inS3Cp6jHQM&t=342s) · [7:02 AI Calendar Scheduling](https://www.youtube.com/watch?v=inS3Cp6jHQM&t=422s)
 
 ---
 
 ## [How to use Gemini Tasks - Tutorial for Beginners](https://www.youtube.com/watch?v=Q4jdvtrZzpI)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-01 · **Duration:** 8m 39s · **Views:** 61,139 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-01 · **Duration:** 8m 39s · **Views:** 63,889 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#ai-agents` `#automation` `#skills-and-prompts`
 
 **Practical Summary:** Learn how to use Gemini Tasks to automate multi-step chores like auditing your email for subscriptions and organizing the data into a spreadsheet. You'll see how to connect your assistant to other apps and schedule these tasks to run automatically in the background.
@@ -25,7 +40,7 @@
 
 ## [How to use Gemini Skills - Google AI Tutorial](https://www.youtube.com/watch?v=z5cSKYwaD4I)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-24 · **Duration:** 9m 25s · **Views:** 74,305 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 9m 25s · **Views:** 75,812 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Learn how to create custom 'Skills' in Google Gemini to automate repetitive tasks like summarizing meeting notes or generating specific reports with consistent formatting.
@@ -40,7 +55,7 @@
 
 ## [How to Never Forget a Follow-Up Email (3 Easy Steps)](https://www.youtube.com/watch?v=2ZsgJzOKR9w)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 9m 44s · **Views:** 2,719 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 9m 44s · **Views:** 2,728 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#ai-business` `#automation` `#sponsored-tool`
 
 **Practical Summary:** This guide demonstrates how to use AI-powered email features to prioritize client inquiries and automate follow-up reminders so you never lose a potential lead.
@@ -55,7 +70,7 @@
 
 ## [Meet Viktor: The AI Employee That Saves You 5 Hours a Week](https://www.youtube.com/watch?v=ilGGTkm2Yy8)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 9m 15s · **Views:** 2,727 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 9m 15s · **Views:** 2,740 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#ai-agents` `#automation` `#sponsored-tool` `#ai-business`
 
 **Practical Summary:** Learn how to use Viktor, an AI assistant that lives in Slack or Microsoft Teams, to automate business tasks like tracking client follow-ups and drafting personalized emails.

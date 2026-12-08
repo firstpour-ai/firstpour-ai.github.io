@@ -2,6 +2,34 @@
   "channel_slug": "nateherk",
   "videos": [
     {
+      "video_id": "BNBex2O6hG4",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "skills-and-prompts",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "demo_start_time": null,
+      "practical_summary": "This video breaks down ten durable skills for working effectively with AI, moving away from fragile prompt tricks toward structured workflow design. It explains how to build verification loops, restrict agent permissions, and combine plain deterministic rules with AI reasoning to create reliable automations.",
+      "practical_takeaways": [
+        "Force AI to verify its work before answering by asking it to provide concrete proof, such as checking calculated figures against source data (4:24).",
+        "Use standard code or simple if-then logic for predictable steps, reserving AI only for tasks requiring nuance, judgment, or varied phrasing (10:50)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "ChatGPT",
+        "Grok",
+        "Claude Code"
+      ]
+    },
+    {
       "video_id": "cSZlKTpLZWw",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

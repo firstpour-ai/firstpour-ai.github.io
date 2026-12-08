@@ -2,6 +2,34 @@
   "channel_slug": "KevinStratvert",
   "videos": [
     {
+      "video_id": "5dYFPRxMF7c",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-business",
+        "automation",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 30,
+      "practical_summary": "This guide walks through setting up digital payment processing to accept credit cards, Apple Pay, and Venmo via invoices, web links, or directly on your iPhone.",
+      "practical_takeaways": [
+        "Enable 'Tap to Pay' on an iPhone XS or newer to accept contactless payments directly on your device without needing a separate card reader (4:41).",
+        "Generate reusable payment links and QR codes for social media or physical storefronts that automatically sync transaction data with your accounting software (3:48)."
+      ],
+      "tools_mentioned": [
+        "QuickBooks Online",
+        "QuickBooks Payments",
+        "Apple Pay",
+        "PayPal",
+        "Venmo"
+      ]
+    },
+    {
       "video_id": "mKqDoEfcEC4",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

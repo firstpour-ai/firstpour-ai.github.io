@@ -2,6 +2,32 @@
   "channel_slug": "TeachersTech",
   "videos": [
     {
+      "video_id": "GU2fVpoCTKQ",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "creative-media",
+        "model-benchmarks",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 159,
+      "practical_summary": "A side-by-side benchmark testing Higgsfield's new Happy Wan video generator against Seedance 2.5 across battle scenes, text legibility, lip sync, and single continuous shots up to 45 seconds long. It demonstrates how to test prompt iterations cheaply using low-resolution drafts before spending full credits on high-definition video.",
+      "practical_takeaways": [
+        "Run initial prompt tests in 480p draft mode (8:54) to verify camera movement and character framing at a fraction of the credit cost before generating at 1080p.",
+        "Happy Wan generates up to 45 seconds in a single prompt (8:29) with built-in dialogue and lip-syncing, cutting credit costs by over half compared to Seedance 2.5."
+      ],
+      "tools_mentioned": [
+        "Higgsfield",
+        "Happy Wan",
+        "Seedance 2.5"
+      ]
+    },
+    {
       "video_id": "5ZnBLrxJ45k",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

@@ -2,6 +2,59 @@
   "channel_slug": "PaulJLipsky",
   "videos": [
     {
+      "video_id": "DJL4sFZQNUg",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "creative-media",
+        "model-benchmarks",
+        "ai-news"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 32,
+      "practical_summary": "This video walks through Gemini's updated image generation interface, demonstrating selective element editing, camera angle adjustments, and side-by-side blind benchmark tests against previous model versions.",
+      "practical_takeaways": [
+        "Use Gemini's automatic image segmentation tool (4:18) to select individual objects like clothing or accessories and edit their colors or styles while keeping facial features and backgrounds intact.",
+        "Evaluate model detail retention on complex prompts like technical cross-sections and multi-person portraits using side-by-side comparative testing (9:16)."
+      ],
+      "tools_mentioned": [
+        "Gemini",
+        "Google AI Studio"
+      ]
+    },
+    {
+      "video_id": "NG8OgwHLy9U",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "sponsored-tool",
+        "ai-agents",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 98,
+      "practical_summary": "This video reviews the camera-free Even G2 smart glasses, demonstrating how to view text overlays, transcribe live conversations, and build custom AI bot integrations using Claude.",
+      "practical_takeaways": [
+        "Connect custom AI assistants to smart display glasses by building a lightweight bridge app with Claude to route messages to your HUD (09:10).",
+        "Use built-in tools like Conversate and Prep Notes to automatically transcribe meetings and display helpful talking points in your view (05:32)."
+      ],
+      "tools_mentioned": [
+        "Even G2",
+        "Even Realities",
+        "Claude",
+        "Grok Bot",
+        "Muse"
+      ]
+    },
+    {
       "video_id": "rysij0jFDDM",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

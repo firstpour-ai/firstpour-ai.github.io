@@ -1,6 +1,6 @@
 # @JeffSu (Jeff Su) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-07 to 2026-12-08 (30 days)
+- **Window:** 2026-11-08 to 2026-12-08 (30 days)
 - **Videos Analyzed:** 3 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 10.0 / 10 | **Must-Watch (8–10):** 3
 - **Top Tags:** `#claude`, `#chatgpt`, `#gemini`, `#skills-and-prompts`, `#mcp-and-tools`
@@ -9,7 +9,7 @@
 
 ## [The NEW Google Gemini is Insane (Master it in 15 Minutes)](https://www.youtube.com/watch?v=4U6uNznuO98)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-07 · **Duration:** 15m 17s · **Views:** 97,928 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-07 · **Duration:** 15m 17s · **Views:** 408,710 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#antigravity` `#skills-and-prompts` `#ai-agents` `#mcp-and-tools`
 
 **Practical Summary:** This guide explains how to get the most out of Google Gemini using Google Antigravity. Learn key settings, project folder strategies, and built-in commands like /grill-me and /btw to streamline everyday workflows.
@@ -25,7 +25,7 @@
 
 ## [It’s Boring, But These 8 AI Plugins Save You 10 Hours a Week](https://www.youtube.com/watch?v=e0EGefCi7GE)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-24 · **Duration:** 15m 06s · **Views:** 127,876 · **Basis:** Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 15m 06s · **Views:** 134,582 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#skills-and-prompts` `#mcp-and-tools` `#automation`
 
 **Practical Summary:** 15-minute zero-hype walkthrough of 8 everyday plugins and custom skills across ChatGPT, Claude, and Gemini—First-Party Data Plugin, Level Set Skill, Wispr Flow, Meeting Review Skill, FireCrawl, Excalidraw (editable diagrams), Brief Skill, and Supadata—with 3 free downloadable skills and honest caveats.
@@ -40,7 +40,7 @@
 
 ## [6 Insanely Practical AI Tips (in 18 minutes)](https://www.youtube.com/watch?v=9Hwanevuhd8)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-10 · **Duration:** 18m 10s · **Views:** 185,906 · **Basis:** Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 18m 10s · **Views:** 187,628 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** 18-minute evergreen AI productivity playbook covering 6 model-agnostic habits (with copy-paste prompts): Markdown Shortcut for dense PDFs, Folder Map context, Prompt Shortcuts, Intent Check before execution, Spare Key fallbacks, and Tool Rulebooks for email/calendar.
