@@ -304,29 +304,6 @@
       "tools_mentioned": [
         "Claude Fable 5.2"
       ]
-    },
-    {
-      "video_id": "yMKHtJpgZzc",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "claude-code",
-        "automation",
-        "skills-and-prompts"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "11-minute rapid-fire walkthrough of 13 practical personal workflows using Claude Code and voice/calling agents—such as calling your ISP to negotiate bills, diagnosing/speeding up your PC, and automating data-broker opt-outs.",
-      "practical_takeaways": [
-        "Use Claude Code directly on local system cleanup/diagnostics and pair voice agents with scripted bill-negotiation calls."
-      ],
-      "tools_mentioned": [
-        "Claude Code",
-        "Claude"
-      ]
     }
   ]
 }

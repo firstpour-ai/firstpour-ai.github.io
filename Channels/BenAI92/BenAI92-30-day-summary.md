@@ -1,15 +1,15 @@
 # @BenAI92 (Ben AI) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-08 to 2026-12-08 (30 days)
-- **Videos Analyzed:** 12 *(skipped 1 Shorts <= 90s)*
-- **Average Usefulness Score:** 9.08 / 10 | **Must-Watch (8–10):** 11
-- **Top Tags:** `#claude`, `#automation`, `#skills-and-prompts`, `#mcp-and-tools`, `#claude-code`
+- **Window:** 2026-11-09 to 2026-12-09 (30 days)
+- **Videos Analyzed:** 11 *(skipped 1 Shorts <= 90s)*
+- **Average Usefulness Score:** 9.18 / 10 | **Must-Watch (8–10):** 10
+- **Top Tags:** `#claude`, `#automation`, `#skills-and-prompts`, `#claude-code`, `#mcp-and-tools`
 
 ---
 
 ## [I Fully Automated My Video Editing With Claude (Full Guide)](https://www.youtube.com/watch?v=tHhlKXpJEHE)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-29 · **Duration:** 15m 52s · **Views:** 85,316 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-29 · **Duration:** 15m 52s · **Views:** 87,531 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#automation` `#creative-media` `#sponsored-tool`
 
 **Practical Summary:** This guide demonstrates a 6-step workflow to automate video editing using Claude, covering everything from automated cutting and storyboarding to generating motion graphics via code.
@@ -24,7 +24,7 @@
 
 ## [Claude Design 2.0 is Unbelievably Good (Master it in 17 min)](https://www.youtube.com/watch?v=6JkQlMufzGE)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-27 · **Duration:** 17m 49s · **Views:** 170,761 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-27 · **Duration:** 17m 49s · **Views:** 173,641 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#creative-media` `#mcp-and-tools` `#skills-and-prompts` `#sponsored-tool`
 
 **Practical Summary:** Learn how to use Claude with a direct tool connection to Higgsfield to create professional landing pages, product videos, and graphics. This guide shows you how to turn simple scripts into high-quality media using interactive previews and smart design rules.
@@ -39,7 +39,7 @@
 
 ## [How to Instantly Optimize Your Claude Budget with ONE Skill](https://www.youtube.com/watch?v=pULHlDNvmd4)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-25 · **Duration:** 16m 34s · **Views:** 18,275 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-25 · **Duration:** 16m 34s · **Views:** 18,402 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#mcp-and-tools` `#automation` `#skills-and-prompts`
 
 **Practical Summary:** Demonstrates a custom Claude Code budget mod and spend review skill that track real-time dollar costs per task, estimate expenses before execution, enforce spending limits, and optimize model and effort selection.
@@ -54,7 +54,7 @@
 
 ## [Anthropic’s Study Just Revealed How The Top 1% Uses AI differently](https://www.youtube.com/watch?v=81Jg17dQz1A)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-21 · **Duration:** 19m 07s · **Views:** 419,389 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-21 · **Duration:** 19m 07s · **Views:** 425,609 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#skills-and-prompts` `#ai-agents` `#automation`
 
 **Practical Summary:** This video distills six actionable habits of expert AI power-users based on Anthropic's research data, offering a 4-part prompt framework, setup cleanup strategies, and techniques to streamline model feedback.
@@ -69,7 +69,7 @@
 
 ## [How to Make Your Claude Setup Work With Any AI](https://www.youtube.com/watch?v=760CD-BhgcQ)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-19 · **Duration:** 11m 14s · **Views:** 24,513 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 11m 14s · **Views:** 24,581 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#claude-workspace` `#ai-agents` `#skills-and-prompts` `#mcp-and-tools`
 
 **Practical Summary:** Learn how to build a model-agnostic AI setup by decoupling memory, skills, connectors, and chat interfaces using local Markdown folders and open-standard tools.
@@ -84,7 +84,7 @@
 
 ## [Anthropic Just Revealed How To 10x Your Claude Memory](https://www.youtube.com/watch?v=uYdbxzxRWl8)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-17 · **Duration:** 16m 16s · **Views:** 86,402 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 16m 16s · **Views:** 86,630 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#ai-agents` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** This video explains how Claude organizes its memory and introduces a custom bot setup that automatically cleans and summarizes your past chat history. It is a great way to keep your AI assistant focused and organized over time.
@@ -99,7 +99,7 @@
 
 ## [Claude Meetings is a Game Changer (Master it in 12 minutes)](https://www.youtube.com/watch?v=-Bdw1BpM0AU)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-15 · **Duration:** 12m 21s · **Views:** 33,036 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-15 · **Duration:** 12m 21s · **Views:** 33,214 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#ai-agents` `#automation` `#skills-and-prompts`
 
 **Practical Summary:** Discover how to use Claude to manage your meetings, from taking live notes to automatically finishing tasks after the call ends. It shows you how to turn spoken decisions into actual work without lifting a finger.
@@ -114,7 +114,7 @@
 
 ## [Anthropic’s Simple Cheat Sheet for Picking Claude Models + Effort](https://www.youtube.com/watch?v=_ioUbQftxBc)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-14 · **Duration:** 15m 34s · **Views:** 82,151 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-14 · **Duration:** 15m 34s · **Views:** 82,339 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#skills-and-prompts` `#automation` `#mcp-and-tools`
 
 **Practical Summary:** This guide helps you pick the right Claude model and 'effort level' to get the best results while keeping costs low. It also explains why switching models in the middle of a chat can cause the AI to lose its train of thought.
@@ -129,7 +129,7 @@
 
 ## [Anthropic Just Dropped 4 BIG Updates (Master it in 15 min)](https://www.youtube.com/watch?v=vyhzL1tW7rE)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-13 · **Duration:** 14m 57s · **Views:** 108,739 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-13 · **Duration:** 14m 57s · **Views:** 108,787 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#automation` `#mcp-and-tools` `#app-and-web-building` `#sponsored-tool`
 
 **Practical Summary:** An overview of Anthropic's new features including Claude Sheets, Claude Whiteboards, Claude Data dashboards, artifact folders, and interactive connectors.
@@ -144,7 +144,7 @@
 
 ## [Anthropic Just Revealed How to Prompt Fable 5.2](https://www.youtube.com/watch?v=C45VVcCV9OY)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-11 · **Duration:** 13m 34s · **Views:** 249,714 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-11 · **Duration:** 13m 34s · **Views:** 249,858 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#skills-and-prompts` `#automation` `#sponsored-tool`
 
 **Practical Summary:** The creator breaks down Anthropic's new Claude Fable 5.2 model by comparing it directly to Opus 5.5 across three real-world tasks and providing eight specific prompting rules, including setup audits and effort controls.
@@ -159,7 +159,7 @@
 
 ## [Copy These 5 Claude Mods, Never Hit a Token Limit Again](https://www.youtube.com/watch?v=4d6OK7IGdBU)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-10 · **Duration:** 13m 53s · **Views:** 174,617 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 13m 53s · **Views:** 175,335 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#automation` `#mcp-and-tools`
 
 **Practical Summary:** Learn how to use six custom Claude mods (such as Input Router, Effort Optimizer, and Handoff) to drastically reduce your token usage by 42% to 75% without compromising output quality.
@@ -169,20 +169,5 @@
 - (8:54) Mod #4: Cache Clock provides a countdown timer for chat cache warmth to prevent expensive cold restarts.
 
 **Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=4d6OK7IGdBU&t=0s) · [1:46 Mod #1](https://www.youtube.com/watch?v=4d6OK7IGdBU&t=106s) · [4:53 Mod #2](https://www.youtube.com/watch?v=4d6OK7IGdBU&t=293s) · [6:51 Mod #3](https://www.youtube.com/watch?v=4d6OK7IGdBU&t=411s) · [8:54 Mod #4](https://www.youtube.com/watch?v=4d6OK7IGdBU&t=534s) · [10:14 Mod #5](https://www.youtube.com/watch?v=4d6OK7IGdBU&t=614s) · [11:58 Mod #6](https://www.youtube.com/watch?v=4d6OK7IGdBU&t=718s)
-
----
-
-## [Claude’s New Artifacts Are Amazing (Master it in 15 minutes)](https://www.youtube.com/watch?v=Lodg0K3_zqk)
-**Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-09 · **Duration:** 14m 55s · **Views:** 164,409 · **Basis:** Gemini Video + Chapters + Description  
-**Tags:** `#claude` `#claude-workspace` `#automation` `#mcp-and-tools` `#app-and-web-building`
-
-**Practical Summary:** Learn how to utilize Claude's five new live artifacts (Docs, Dashboards, Slides, Motion, and Design) to build collaborative documents, live analytics, slide decks, and internal apps.
-
-**Key Takeaways:**
-- Use /docs in chat to create editable, shareable documents that support embedded charts and collaborative editing (1:36).
-- Build live analytical dashboards connected to Stripe, HubSpot, and YouTube using /dashboard (3:28).
-
-**Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=Lodg0K3_zqk&t=0s) · [0:42 What Are Live Artifacts?](https://www.youtube.com/watch?v=Lodg0K3_zqk&t=42s) · [1:25 Claude Docs](https://www.youtube.com/watch?v=Lodg0K3_zqk&t=85s) · [3:20 Claude Dashboards](https://www.youtube.com/watch?v=Lodg0K3_zqk&t=200s) · [5:11 5-Step Dashboard Framework](https://www.youtube.com/watch?v=Lodg0K3_zqk&t=311s) · [7:17 Claude Slides](https://www.youtube.com/watch?v=Lodg0K3_zqk&t=437s) · [9:56 Claude Motion](https://www.youtube.com/watch?v=Lodg0K3_zqk&t=596s) · [11:45 Claude Design](https://www.youtube.com/watch?v=Lodg0K3_zqk&t=705s) · [13:08 Build Internal Apps](https://www.youtube.com/watch?v=Lodg0K3_zqk&t=788s)
 
 ---

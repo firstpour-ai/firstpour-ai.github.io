@@ -215,36 +215,6 @@
         "Claude Desktop App",
         "Gmail"
       ]
-    },
-    {
-      "video_id": "ntVTAaHL5KM",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "ai-agents",
-        "automation",
-        "app-and-web-building"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "demo_start_time": 23,
-      "practical_summary": "This video provides a complete step-by-step walkthrough of the latest Google Gemini features including Notebooks, Skills, Tasks, and Scheduled Actions using a continuous small-business coffee roaster example.",
-      "practical_takeaways": [
-        "Learn how to use the new Gemini layout and switch between models like Flash, Pro, and Argon (0:22).",
-        "Discover how to create and edit images, generate short videos, and build formatted PDFs and slide decks directly inside chat (4:48).",
-        "Set up reusable custom instructions called 'Skills' and automate multi-step jobs across your Google apps using Task mode and Scheduled actions (12:26)."
-      ],
-      "tools_mentioned": [
-        "Google Gemini",
-        "Google Docs",
-        "Google Sheets",
-        "Gmail",
-        "Google Calendar",
-        "Google Drive"
-      ]
     }
   ]
 }

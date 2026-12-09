@@ -2,6 +2,32 @@
   "channel_slug": "nateherk",
   "videos": [
     {
+      "video_id": "7DuqiSJj5kA",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-code",
+        "app-and-web-building",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 64,
+      "practical_summary": "Learn how to combine Google's Nano Banana 3 image model with Claude Code to automatically split product photos into transparent layers for multi-layered scroll websites.",
+      "practical_takeaways": [
+        "Connect a Google AI Studio API key to Claude Code via an environment file to enable automated image layer unstacking (3:10).",
+        "Generate multi-layer parallax scroll websites, custom lighting shifts, and consistent multi-angle product views directly from real photos (4:39)."
+      ],
+      "tools_mentioned": [
+        "Nano Banana 3",
+        "Claude Code",
+        "Google AI Studio"
+      ]
+    },
+    {
       "video_id": "BNBex2O6hG4",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
@@ -744,29 +770,6 @@
       ],
       "tools_mentioned": [
         "AI Workflows"
-      ]
-    },
-    {
-      "video_id": "mImbbszCjCI",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "app-and-web-building",
-        "creative-media",
-        "skills-and-prompts"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "11-minute design teardown of 10,000 AI-generated websites—identifying why most look cheap ('highlighter happy', missing 60-30-10 color balance, weak typography/motion) and sharing 3 concrete rules + the free Scrollcraft Website Design Skill.",
-      "practical_takeaways": [
-        "Apply the 60-30-10 color rule, 3-layer hierarchy, and 3 motion rules (or drop in the Scrollcraft Skill) to immediately de-AI-ify generated sites."
-      ],
-      "tools_mentioned": [
-        "Scrollcraft Skill",
-        "Claude Code"
       ]
     }
   ]

@@ -533,28 +533,6 @@
         "Gemini 4 Carbon",
         "PepoChat"
       ]
-    },
-    {
-      "video_id": "FAhzpiTmwqw",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "ai-agents",
-        "app-and-web-building",
-        "automation"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "18-minute free-feature guide to Meta Muse's new Spaces, upgraded models/memory, and Voice Mode—demonstrating how to build dashboards, apps, and reports by voice and set Spaces to update automatically.",
-      "practical_takeaways": [
-        "Use Meta Muse Spaces + Voice Mode (5:55) and automated Space updates (16:33) for zero-cost dashboard/app prototyping."
-      ],
-      "tools_mentioned": [
-        "Meta Muse"
-      ]
     }
   ]
 }

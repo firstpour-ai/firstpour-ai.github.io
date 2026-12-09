@@ -315,36 +315,6 @@
         "Claude Haiku",
         "Claude Sonnet"
       ]
-    },
-    {
-      "video_id": "Lodg0K3_zqk",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "claude-workspace",
-        "automation",
-        "mcp-and-tools",
-        "app-and-web-building"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "Learn how to utilize Claude's five new live artifacts (Docs, Dashboards, Slides, Motion, and Design) to build collaborative documents, live analytics, slide decks, and internal apps.",
-      "practical_takeaways": [
-        "Use /docs in chat to create editable, shareable documents that support embedded charts and collaborative editing (1:36).",
-        "Build live analytical dashboards connected to Stripe, HubSpot, and YouTube using /dashboard (3:28)."
-      ],
-      "tools_mentioned": [
-        "Claude",
-        "Google Docs",
-        "Notion",
-        "Figma",
-        "Stripe",
-        "HubSpot",
-        "YouTube"
-      ]
     }
   ]
 }

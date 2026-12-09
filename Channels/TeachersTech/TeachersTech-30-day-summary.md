@@ -1,15 +1,15 @@
 # @TeachersTech (Teacher's Tech) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-08 to 2026-12-08 (30 days)
-- **Videos Analyzed:** 9 *(skipped 0 Shorts <= 90s)*
-- **Average Usefulness Score:** 9.11 / 10 | **Must-Watch (8–10):** 8
-- **Top Tags:** `#automation`, `#app-and-web-building`, `#sponsored-tool`, `#gemini`, `#claude`
+- **Window:** 2026-11-09 to 2026-12-09 (30 days)
+- **Videos Analyzed:** 8 *(skipped 0 Shorts <= 90s)*
+- **Average Usefulness Score:** 9.0 / 10 | **Must-Watch (8–10):** 7
+- **Top Tags:** `#automation`, `#sponsored-tool`, `#app-and-web-building`, `#claude`, `#gemini`
 
 ---
 
 ## [New AI Video Model Happy Wan (The Test Seedance 2.5 Can't Run)](https://www.youtube.com/watch?v=GU2fVpoCTKQ)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-08 · **Duration:** 13m 13s · **Views:** 7,230 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-08 · **Duration:** 13m 13s · **Views:** 8,792 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#creative-media` `#model-benchmarks` `#sponsored-tool`
 
 **Practical Summary:** A side-by-side benchmark testing Higgsfield's new Happy Wan video generator against Seedance 2.5 across battle scenes, text legibility, lip sync, and single continuous shots up to 45 seconds long. It demonstrates how to test prompt iterations cheaply using low-resolution drafts before spending full credits on high-definition video.
@@ -24,7 +24,7 @@
 
 ## [Best AI Presentation Makers: Turning a PDF into Slides](https://www.youtube.com/watch?v=5ZnBLrxJ45k)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-01 · **Duration:** 8m 07s · **Views:** 12,688 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-01 · **Duration:** 8m 07s · **Views:** 13,567 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#automation` `#skills-and-prompts` `#sponsored-tool`
 
 **Practical Summary:** This guide demonstrates how to transform static PDF documents into interactive presentations and audio briefings using Adobe Acrobat's AI Assistant.
@@ -39,7 +39,7 @@
 
 ## [How to Use Google Antigravity Step by Step (It Builds More Than Apps)](https://www.youtube.com/watch?v=stp5ht7GHac)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-30 · **Duration:** 17m 09s · **Views:** 45,635 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-30 · **Duration:** 17m 09s · **Views:** 46,410 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#antigravity` `#app-and-web-building` `#automation`
 
 **Practical Summary:** Learn how to use Google Antigravity to build apps, browser games, and 3D-printable models entirely on your computer using plain-English instructions.
@@ -54,7 +54,7 @@
 
 ## [How to Build a Web App with Claude Code (It Puts It Online for You)](https://www.youtube.com/watch?v=HsbJ5vjVdf4)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-24 · **Duration:** 17m 51s · **Views:** 7,518 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 17m 51s · **Views:** 7,640 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#app-and-web-building` `#automation` `#sponsored-tool`
 
 **Practical Summary:** Learn how to use a virtual private server and Claude Code to build, secure, and publish a web application online from simple text prompts.
@@ -70,7 +70,7 @@
 
 ## [How to Use Claude Artifacts Step by Step (It's Not Just Chat Now)](https://www.youtube.com/watch?v=uYwE5e8LiN8)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-23 · **Duration:** 18m 38s · **Views:** 10,791 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 18m 38s · **Views:** 10,894 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#automation` `#app-and-web-building`
 
 **Practical Summary:** Learn how to use all six Claude artifact types—documents, slide decks, designs, spreadsheets, dashboards, and whiteboards—to build, edit, and export real working projects alongside your chat.
@@ -86,7 +86,7 @@
 
 ## [How to Make a Website with Gemini Notebook (It’s Instant!)](https://www.youtube.com/watch?v=fMJPfCa8Uns)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-19 · **Duration:** 9m 16s · **Views:** 36,597 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 9m 16s · **Views:** 36,712 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#automation` `#app-and-web-building` `#education`
 
 **Practical Summary:** Learn how to use Gemini Notebook's new feature to turn your documents, web links, or spreadsheets into interactive websites and dashboards using a single prompt.
@@ -101,7 +101,7 @@
 
 ## [Best free-trial PDF to Word Converters for Business (Adobe Acrobat tested)](https://www.youtube.com/watch?v=rRD8ygiTXQQ)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 8m 34s · **Views:** 282,333 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 8m 34s · **Views:** 282,349 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#automation` `#sponsored-tool`
 
 **Practical Summary:** This video tests Adobe Scan and Adobe Acrobat Pro for turning physical paper documents, contracts, and receipts into searchable PDFs and editable Microsoft Word files.
@@ -116,7 +116,7 @@
 
 ## [How to Build Your First AI Agent in Claude Code (It Runs Your Week)](https://www.youtube.com/watch?v=p_8qG98AtgY)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-11 · **Duration:** 19m 23s · **Views:** 146,933 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-11 · **Duration:** 19m 23s · **Views:** 148,253 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#ai-agents` `#automation` `#mcp-and-tools`
 
 **Practical Summary:** Build your own AI assistant to handle boring business chores like drafting emails and tracking inventory without writing a single line of code. This step-by-step guide shows you how to automate your weekly routine.
@@ -126,21 +126,5 @@
 - Use 'Plan mode' to describe your goal, then save that routine as a skill you can trigger with a simple command like '/brew-it' (5:08).
 
 **Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=p_8qG98AtgY&t=0s) · [0:27 What you need before you start](https://www.youtube.com/watch?v=p_8qG98AtgY&t=27s) · [0:47 What an AI agent actually is](https://www.youtube.com/watch?v=p_8qG98AtgY&t=47s) · [2:12 Claude or Claude Code: which one for AI agents?](https://www.youtube.com/watch?v=p_8qG98AtgY&t=132s) · [4:13 Step 1: Give your agent a home (folder)](https://www.youtube.com/watch?v=p_8qG98AtgY&t=253s) · [5:50 Step 2: Write the rulebook with CLAUDE.md](https://www.youtube.com/watch?v=p_8qG98AtgY&t=350s) · [7:25 Step 3: Connectors and the three piles](https://www.youtube.com/watch?v=p_8qG98AtgY&t=445s) · [8:28 Step 4: Plan mode and the four-part brief](https://www.youtube.com/watch?v=p_8qG98AtgY&t=508s) · [11:09 Step 5: Fix the first draft with feedback](https://www.youtube.com/watch?v=p_8qG98AtgY&t=669s) · [12:18 Step 6: Save the routine as a skill](https://www.youtube.com/watch?v=p_8qG98AtgY&t=738s)
-
----
-
-## [How to Use Google Gemini Step by Step (It Can Do Your Work Now)](https://www.youtube.com/watch?v=ntVTAaHL5KM)
-**Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-09 · **Duration:** 24m 45s · **Views:** 144,887 · **Basis:** Gemini Video + Chapters + Description  
-**Tags:** `#gemini` `#ai-agents` `#automation` `#app-and-web-building`
-
-**Practical Summary:** This video provides a complete step-by-step walkthrough of the latest Google Gemini features including Notebooks, Skills, Tasks, and Scheduled Actions using a continuous small-business coffee roaster example.
-
-**Key Takeaways:**
-- Learn how to use the new Gemini layout and switch between models like Flash, Pro, and Argon (0:22).
-- Discover how to create and edit images, generate short videos, and build formatted PDFs and slide decks directly inside chat (4:48).
-- Set up reusable custom instructions called 'Skills' and automate multi-step jobs across your Google apps using Task mode and Scheduled actions (12:26).
-
-**Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=0s) · [0:22 The new Gemini layout](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=22s) · [1:35 Choosing a Gemini model (Flash, Pro, Argon)](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=95s) · [4:10 Library and chat history](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=250s) · [4:48 Create and edit images](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=288s) · [6:29 Create videos with Gemini](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=389s) · [7:53 Create and edit files in the chat](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=473s) · [10:03 Gemini Notebook](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=603s) · [12:26 What are Gemini skills?](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=746s) · [13:09 Create your first skill](https://www.youtube.com/watch?v=ntVTAaHL5KM&t=789s)
 
 ---
