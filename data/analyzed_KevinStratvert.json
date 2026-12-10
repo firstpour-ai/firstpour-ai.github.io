@@ -2,6 +2,59 @@
   "channel_slug": "KevinStratvert",
   "videos": [
     {
+      "video_id": "orWqp7D_asg",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "app-and-web-building",
+        "ai-agents",
+        "automation",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 26,
+      "practical_summary": "Learn how to use the Claude desktop app to turn a resume and headshot into a fully designed personal website and publish it for free online without writing any code. You will also see how to use automated background helpers and scheduled tasks to write and update blog posts automatically.",
+      "practical_takeaways": [
+        "Set up a workspace folder in the Claude desktop app, select a plan mode, and prompt the assistant to build a multi-page website from your resume (0:26).",
+        "Use GitHub integration and automated background helpers to publish your website for free and schedule regular content updates (5:20)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Code",
+        "GitHub",
+        "GitHub Pages"
+      ]
+    },
+    {
+      "video_id": "RUnmuAvYsqM",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "creative-media"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 17,
+      "practical_summary": "Learn how to use Nano Banana 3 in Google Gemini to generate, edit, and isolate image elements for design projects. You will see how to recolor objects, change text directly, remove backgrounds for presentations, and set up reusable brand styles.",
+      "practical_takeaways": [
+        "Open Gemini to generate a poster image from a text prompt (0:33)",
+        "Select and recolor specific objects within the generated image (0:59)",
+        "Isolate a cookie image with a transparent background to use in PowerPoint (2:44)"
+      ],
+      "tools_mentioned": [
+        "Nano Banana 3",
+        "Google Gemini",
+        "PowerPoint"
+      ]
+    },
+    {
       "video_id": "5dYFPRxMF7c",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
@@ -298,34 +351,6 @@
       "tools_mentioned": [
         "Google AI Studio",
         "Gemini"
-      ]
-    },
-    {
-      "video_id": "NkkAwdm2k7s",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "claude-code",
-        "ai-agents",
-        "automation",
-        "app-and-web-building"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "demo_start_time": 282,
-      "practical_summary": "Learn how to run Claude's coding tools entirely on your own computer for free. This method lets you build and edit software without paying for monthly subscriptions or cloud fees.",
-      "practical_takeaways": [
-        "Install the necessary tools in your text window to start building software locally without paying for cloud-based AI costs (0:37).",
-        "Use a simple command to pick a free local model and watch it generate a fully functional web game in seconds (3:31)."
-      ],
-      "tools_mentioned": [
-        "Ollama",
-        "Claude Code",
-        "Gemma 4 12B",
-        "Qwen 3.5 4B"
       ]
     }
   ]

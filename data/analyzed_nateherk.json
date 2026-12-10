@@ -2,6 +2,32 @@
   "channel_slug": "nateherk",
   "videos": [
     {
+      "video_id": "QvQciQvf9Zo",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-code",
+        "skills-and-prompts",
+        "ai-agents"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 426,
+      "practical_summary": "This video breaks down official Anthropic guidelines on removing over-constraining instructions—like forced sub-agents and repetitive double-checking rituals—that make AI agents up to 89% more expensive. It demonstrates how to run automated audit tools inside Claude Code to streamline prompt setups and reduce token waste.",
+      "practical_takeaways": [
+        "Stop adding intermediate verification steps like 'double-check your work' at every phase; instead, define clear final completion criteria so the AI checks its work only at the end (2:05).",
+        "Run automated prompt audits like '/doctor:prompt-audit' inside Claude Code to automatically flag forced sub-agent rules, overly verbose instructions, and ineffective all-caps commands (7:06)."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Claude 3.5 Sonnet",
+        "Anthropic Claude"
+      ]
+    },
+    {
       "video_id": "7DuqiSJj5kA",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

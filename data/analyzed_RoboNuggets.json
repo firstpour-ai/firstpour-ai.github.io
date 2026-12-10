@@ -2,6 +2,31 @@
   "channel_slug": "RoboNuggets",
   "videos": [
     {
+      "video_id": "W3vSpFSgNcA",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-workspace",
+        "ai-news",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": null,
+      "practical_summary": "Anthropic has introduced Claude Explore and public profiles, letting organization teams share custom internal tools and user profiles directly within their workspaces.",
+      "practical_takeaways": [
+        "Toggle Show on Explore when sharing an Artifact to make custom dashboards or tools instantly accessible across your team plan (0:53).",
+        "Claim your unique handle under the new Claude Profile settings if you are using an Ultra account to reserve your brand name for public sharing (1:23)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "video_id": "XGyc4Q7wAVE",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

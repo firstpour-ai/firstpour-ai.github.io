@@ -2,6 +2,34 @@
   "channel_slug": "jamesnocode",
   "videos": [
     {
+      "video_id": "q6u-oFuCa7A",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "app-and-web-building",
+        "automation",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 111,
+      "practical_summary": "Learn how to build a fully functional client portal using Noloco and an AI coding assistant, allowing clients to track home renovation projects, approve quotes, and submit change requests.",
+      "practical_takeaways": [
+        "Connect an AI assistant to Noloco using an MCP connection to build tables and UI (6:26).",
+        "Set up user permissions so clients only see their own projects and private financial data is hidden from them (13:14)."
+      ],
+      "tools_mentioned": [
+        "Noloco",
+        "Claude Code",
+        "Google Sheets",
+        "Airtable",
+        "Stripe"
+      ]
+    },
+    {
       "video_id": "RGOKwSCPang",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
@@ -189,28 +217,6 @@
         "GLM",
         "Beam",
         "MiMo"
-      ]
-    },
-    {
-      "video_id": "Szq0P5vEoAs",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "ai-agents",
-        "app-and-web-building",
-        "skills-and-prompts"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "17-minute walkthrough of DeepSeek Harness (Claude Code alternative)—covering desktop/web setup, plan mode, subagents, custom plugin creation, automation tasks, cost, and privacy.",
-      "practical_takeaways": [
-        "Solid step-by-step orientation if evaluating DeepSeek Harness alongside Claude Code or OpenCode."
-      ],
-      "tools_mentioned": [
-        "DeepSeek Harness"
       ]
     }
   ]

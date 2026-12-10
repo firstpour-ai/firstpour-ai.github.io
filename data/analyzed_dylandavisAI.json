@@ -2,6 +2,33 @@
   "channel_slug": "dylandavisAI",
   "videos": [
     {
+      "video_id": "l-Tl8Ck3UdI",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "skills-and-prompts",
+        "automation",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "demo_start_time": 236,
+      "practical_summary": "Learn how adding a simple review-focused prompt modifier forces AI models to format outputs for fast human auditing by highlighting top key details, listing sources, and flagging low-confidence areas.",
+      "practical_takeaways": [
+        "Add a review clause to your prompts specifying who will check the output and directing the AI to summarize top priorities and source references for a two-minute audit (03:56).",
+        "Tailor proofing rules by format: require source line citations and math for reports, formula check-cells for spreadsheets, and priority slide callouts for presentations (05:43)."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Claude",
+        "Excel",
+        "Google Sheets"
+      ]
+    },
+    {
       "video_id": "TmrKns_wuJI",
       "source_basis": "Gemini Video + Description",
       "tags": [
@@ -410,31 +437,6 @@
       "tools_mentioned": [
         "ChatGPT",
         "Claude"
-      ]
-    },
-    {
-      "video_id": "GkbfDDGqa2s",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "skills-and-prompts",
-        "automation",
-        "ai-business"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "Dylan Davis details four common AI implementation failures observed across 50 coaching sessions and provides a structured framework for process auditing, testing, and organizational rollout.",
-      "practical_takeaways": [
-        "Audit workflows using an 'AI Interview' prompt to strip away redundant steps before applying automation (2:07).",
-        "Perform 'Blind Testing' by comparing manual human output against AI results to iteratively refine prompt accuracy (7:40).",
-        "Mitigate hallucinations by explicitly instructing the model to write 'NOT FOUND' and list missing data points instead of guessing (9:12)."
-      ],
-      "tools_mentioned": [
-        "Claude",
-        "ChatGPT"
       ]
     }
   ]

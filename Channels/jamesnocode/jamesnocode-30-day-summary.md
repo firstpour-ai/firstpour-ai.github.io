@@ -1,15 +1,30 @@
 # @jamesnocode (James NoCode) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-09 to 2026-12-09 (30 days)
+- **Window:** 2026-11-10 to 2026-12-10 (30 days)
 - **Videos Analyzed:** 8 *(skipped 0 Shorts <= 90s)*
-- **Average Usefulness Score:** 8.88 / 10 | **Must-Watch (8–10):** 7
-- **Top Tags:** `#app-and-web-building`, `#ai-agents`, `#mcp-and-tools`, `#chatgpt`, `#automation`
+- **Average Usefulness Score:** 9.0 / 10 | **Must-Watch (8–10):** 8
+- **Top Tags:** `#app-and-web-building`, `#automation`, `#ai-agents`, `#mcp-and-tools`, `#sponsored-tool`
+
+---
+
+## [Build a REAL Client Portal with Claude Code + Noloco (Full Tutorial for Beginners)](https://www.youtube.com/watch?v=q6u-oFuCa7A)
+**Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
+**Date:** 2026-12-09 · **Duration:** 22m 14s · **Views:** 372 · **Basis:** Gemini Video + Chapters + Description  
+**Tags:** `#claude` `#app-and-web-building` `#automation` `#sponsored-tool`
+
+**Practical Summary:** Learn how to build a fully functional client portal using Noloco and an AI coding assistant, allowing clients to track home renovation projects, approve quotes, and submit change requests.
+
+**Key Takeaways:**
+- Connect an AI assistant to Noloco using an MCP connection to build tables and UI (6:26).
+- Set up user permissions so clients only see their own projects and private financial data is hidden from them (13:14).
+
+**Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=q6u-oFuCa7A&t=0s) · [1:51 Part 1: The Noloco website](https://www.youtube.com/watch?v=q6u-oFuCa7A&t=111s) · [3:24 Your data: Airtable, Google Sheets, SQL](https://www.youtube.com/watch?v=q6u-oFuCa7A&t=204s) · [4:19 Roles, permissions and branding](https://www.youtube.com/watch?v=q6u-oFuCa7A&t=259s) · [5:46 Pricing: Free vs Build](https://www.youtube.com/watch?v=q6u-oFuCa7A&t=346s) · [6:26 Part 2: Connect Claude Code to Noloco (MCP)](https://www.youtube.com/watch?v=q6u-oFuCa7A&t=386s) · [7:38 Sign in, no API key](https://www.youtube.com/watch?v=q6u-oFuCa7A&t=458s) · [9:04 Part 3: Tables and the job list](https://www.youtube.com/watch?v=q6u-oFuCa7A&t=544s) · [11:13 Five test clients](https://www.youtube.com/watch?v=q6u-oFuCa7A&t=673s) · [12:06 The client pages](https://www.youtube.com/watch?v=q6u-oFuCa7A&t=726s)
 
 ---
 
 ## [Learn 90% of OpenCode's New Features in 20 Minutes (Late 2026 Update)](https://www.youtube.com/watch?v=RGOKwSCPang)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-08 · **Duration:** 21m 21s · **Views:** 687 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-08 · **Duration:** 21m 21s · **Views:** 883 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#chatgpt` `#ai-agents` `#app-and-web-building` `#automation`
 
 **Practical Summary:** Learn how to use OpenCode's latest desktop features—including autonomous goal execution, parallel sub-agents, in-browser visual comments, and scheduled automations—to build a working web app from scratch.
@@ -25,7 +40,7 @@
 
 ## [Build and Deploy a Real Estate App with OpenCode + Appwrite (Full Beginner to Advanced Tutorial)](https://www.youtube.com/watch?v=ZvmDxJQebFo)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-02 · **Duration:** 42m 44s · **Views:** 1,133 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-02 · **Duration:** 42m 44s · **Views:** 1,160 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#app-and-web-building` `#automation` `#mcp-and-tools` `#sponsored-tool`
 
 **Practical Summary:** Learn how to build and launch a fully functional real estate web app using an AI coding assistant and a cloud backend platform that handles authentication, databases, and image storage.
@@ -41,7 +56,7 @@
 
 ## [Build a Real CRM App with OpenCode + Flowglad (Full Beginner to Advanced Tutorial)](https://www.youtube.com/watch?v=-xC_qHF8CCo)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-30 · **Duration:** 35m 30s · **Views:** 1,128 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-30 · **Duration:** 35m 30s · **Views:** 1,134 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#chatgpt` `#app-and-web-building` `#ai-agents` `#mcp-and-tools` `#sponsored-tool`
 
 **Practical Summary:** Learn how to build a custom customer management application by pairing OpenCode—an open-source AI coding assistant—with Flowglad to connect backend databases, email triggers, and Google Sheets without manual coding.
@@ -56,7 +71,7 @@
 
 ## [Learn 90% of the NEW Google Antigravity in 20 Minutes (2026 Update)](https://www.youtube.com/watch?v=KUtFranDRaw)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-26 · **Duration:** 21m 24s · **Views:** 9,572 · **Basis:** Chapters + Description  
+**Date:** 2026-11-26 · **Duration:** 21m 24s · **Views:** 9,695 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#app-and-web-building` `#automation`
 
 **Practical Summary:** 21-minute comprehensive tour and live build ('Fridge Chef') in the redesigned Google Antigravity: Software Engineering vs. Knowledge Work layouts, Gemini 4 Carbon/Hydrogen/Neon, Orchestrator, Swarm, Marketplace plugins, /schedule automations, Voice Mode, Remote Control, and built-in browser testing with real cost breakdown.
@@ -71,7 +86,7 @@
 
 ## [Learn 90% Of Supabase In Under 25 Minutes (2026 Tutorial)](https://www.youtube.com/watch?v=Pp6aTBoD0DM)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-20 · **Duration:** 22m 46s · **Views:** 1,875 · **Basis:** Chapters + Description  
+**Date:** 2026-11-20 · **Duration:** 22m 46s · **Views:** 1,908 · **Basis:** Chapters + Description  
 **Tags:** `#app-and-web-building` `#mcp-and-tools` `#ai-agents`
 
 **Practical Summary:** 23-minute end-to-end Supabase tutorial connecting a real coding agent to build 'Gift Stash'—covering Postgres tables, SQL Editor, Auth/Logins, Row Level Security, Storage, Realtime updates, and Edge Functions.
@@ -85,7 +100,7 @@
 
 ## [Learn 90% of Google AI Studio’s Advanced Features in Under 25 Minutes (2026)](https://www.youtube.com/watch?v=fVBpYMZzN-0)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-17 · **Duration:** 23m 59s · **Views:** 1,581 · **Basis:** Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 23m 59s · **Views:** 1,596 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#antigravity` `#app-and-web-building` `#mcp-and-tools`
 
 **Practical Summary:** This deep dive shows you how to use Google's AI playground to test ideas, connect to Google Maps, and sync your work directly to your coding tools. It covers everything from setting rules to tracking your actual costs.
@@ -100,7 +115,7 @@
 
 ## [The Best Free AI Models in OpenCode: I Tested The Top Ones (2026)](https://www.youtube.com/watch?v=WY5-O853Xsg)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-13 · **Duration:** 17m 33s · **Views:** 8,553 · **Basis:** Chapters + Description  
+**Date:** 2026-11-13 · **Duration:** 17m 33s · **Views:** 8,734 · **Basis:** Chapters + Description  
 **Tags:** `#model-benchmarks` `#app-and-web-building`
 
 **Practical Summary:** 17.5-minute 3-round head-to-head test (build, rule change, bug fix) comparing free coding models inside OpenCode—DeepSeek, GLM, Beam, and MiMo—with a clear podium ranking.
@@ -109,19 +124,5 @@
 - Use the Round 2/3 scores (7:33–14:31) to pick the best free/low-cost fallback model for editing existing codebases.
 
 **Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=WY5-O853Xsg&t=0s) · [1:09 The models, the app and the scoring](https://www.youtube.com/watch?v=WY5-O853Xsg&t=69s) · [4:12 Round 1: Build it (DeepSeek, GLM, Beam, MiMo)](https://www.youtube.com/watch?v=WY5-O853Xsg&t=252s) · [7:33 Round 2: Change a rule (DeepSeek, GLM, Beam, MiMo)](https://www.youtube.com/watch?v=WY5-O853Xsg&t=453s) · [11:00 Round 3: Find and fix a problem (DeepSeek, GLM, Beam, MiMo)](https://www.youtube.com/watch?v=WY5-O853Xsg&t=660s) · [14:31 The podium](https://www.youtube.com/watch?v=WY5-O853Xsg&t=871s) · [16:05 Which one to pick](https://www.youtube.com/watch?v=WY5-O853Xsg&t=965s) · [16:50 Final thoughts](https://www.youtube.com/watch?v=WY5-O853Xsg&t=1010s)
-
----
-
-## [Learn 90% of DeepSeek Harness in Under 20 Minutes (Claude Code Alternative)](https://www.youtube.com/watch?v=Szq0P5vEoAs)
-**Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 16m 53s · **Views:** 6,330 · **Basis:** Chapters + Description  
-**Tags:** `#claude` `#ai-agents` `#app-and-web-building` `#skills-and-prompts`
-
-**Practical Summary:** 17-minute walkthrough of DeepSeek Harness (Claude Code alternative)—covering desktop/web setup, plan mode, subagents, custom plugin creation, automation tasks, cost, and privacy.
-
-**Key Takeaways:**
-- Solid step-by-step orientation if evaluating DeepSeek Harness alongside Claude Code or OpenCode.
-
-**Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=0s) · [1:31 Part 1: Set it up](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=91s) · [1:41 What Harness is](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=101s) · [2:48 The desktop app or the web](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=168s) · [3:26 Add a model](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=206s) · [4:34 Pick a workspace and start a session](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=274s) · [5:26 Part 2: The first build](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=326s) · [5:39 Access mode](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=339s) · [6:15 Modes and plan mode](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=375s) · [7:03 Build Pace Groups](https://www.youtube.com/watch?v=Szq0P5vEoAs&t=423s)
 
 ---

@@ -104,35 +104,6 @@
         "Gmail",
         "Outlook"
       ]
-    },
-    {
-      "video_id": "ilGGTkm2Yy8",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "ai-agents",
-        "automation",
-        "sponsored-tool",
-        "ai-business"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "demo_start_time": 113,
-      "practical_summary": "Learn how to use Viktor, an AI assistant that lives in Slack or Microsoft Teams, to automate business tasks like tracking client follow-ups and drafting personalized emails.",
-      "practical_takeaways": [
-        "Connect your team's chat app to Google Sheets and Gmail to let the AI identify overdue tasks and draft responses automatically (2:47).",
-        "Review and approve the AI's work directly within the chat interface before it sends emails or updates your records (5:31)."
-      ],
-      "tools_mentioned": [
-        "Viktor",
-        "Slack",
-        "Microsoft Teams",
-        "Google Sheets",
-        "Gmail"
-      ]
     }
   ]
 }

@@ -505,34 +505,6 @@
       "tools_mentioned": [
         "Gemini 4 Carbon"
       ]
-    },
-    {
-      "video_id": "5oHVBWzSBT8",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "ai-news",
-        "model-benchmarks",
-        "sponsored-tool"
-      ],
-      "rubric": {
-        "actionability": 1,
-        "signal": 2,
-        "demo_proof": 1,
-        "shelf_life": 1
-      },
-      "practical_summary": "An overview of Anthropic's Claude Fable 5.2 and Mythos 5.2 release, examining updated benchmark metrics across coding, knowledge work, and physical robotics control compared to legacy models.",
-      "practical_takeaways": [
-        "Review performance benchmarks for Fable 5.2 showing cost reductions and notable gains in knowledge work and robotic control tasks (2:36).",
-        "Learn how PepoChat integrates custom website documents into an automated AI support agent with human handoff options (4:32)."
-      ],
-      "tools_mentioned": [
-        "Claude Fable 5.2",
-        "Claude Mythos 5.2",
-        "Claude Opus 5.5",
-        "GPT-6 Astra",
-        "Gemini 4 Carbon",
-        "PepoChat"
-      ]
     }
   ]
 }

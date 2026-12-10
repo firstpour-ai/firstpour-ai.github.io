@@ -2,6 +2,32 @@
   "channel_slug": "wearenocode",
   "videos": [
     {
+      "video_id": "r21GecydlXQ",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "claude-code",
+        "skills-and-prompts",
+        "ai-agents",
+        "mcp-and-tools"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "demo_start_time": 462,
+      "practical_summary": "This video breaks down key insights from Anthropic's agent research to optimize your prompts, showing how to cut extra API costs and get better results by giving Claude clear completion goals rather than micro-managing its steps.",
+      "practical_takeaways": [
+        "Stop adding verification phrases like 'double-check your work' and ALL-CAPS booster words; instead, specify exact completion criteria (1:55) and adjust effort levels (5:35).",
+        "Use the command '/doctor prompt-audit' within Claude Code to automatically audit your saved prompt files and clear out outdated prompting anti-patterns (7:46)."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Anthropic Claude"
+      ]
+    },
+    {
       "video_id": "m12Nmojkd5g",
       "source_basis": "Gemini Video + Description",
       "tags": [
@@ -306,34 +332,6 @@
         "Claude Code",
         "Anthropic",
         "Opus 5.5"
-      ]
-    },
-    {
-      "video_id": "gkuiSAR_DDw",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "claude-code",
-        "ai-agents",
-        "automation",
-        "app-and-web-building"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "This video evaluates Anthropic's Claude Fable 5.2 and Mythos 5.2 models, highlighting their 30% speed increase and ability to complete 41% of end-to-end freelance tasks. It features a side-by-side landing page build comparison and outlines three business strategies for monetizing high-competency AI agents.",
-      "practical_takeaways": [
-        "Leverage Fable 5.2 for complex engineering and multi-step agentic workflows where Opus 5.5 might hit safety blocks or complexity limits.",
-        "Transition from selling hours to selling AI-generated results or system implementations to maintain margins as AI automates entry-level roles."
-      ],
-      "tools_mentioned": [
-        "Claude Fable 5.2",
-        "Claude Mythos 5.2",
-        "Claude Opus 5.5",
-        "Claude Code",
-        "Remote Labor Index"
       ]
     }
   ]

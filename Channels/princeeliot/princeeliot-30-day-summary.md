@@ -1,15 +1,28 @@
 # @princeeliot (Eliot Prince) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-09 to 2026-12-09 (30 days)
+- **Window:** 2026-11-10 to 2026-12-10 (30 days)
 - **Videos Analyzed:** 8 *(skipped 0 Shorts <= 90s)*
-- **Average Usefulness Score:** 8.12 / 10 | **Must-Watch (8–10):** 5
-- **Top Tags:** `#claude`, `#ai-business`, `#claude-workspace`, `#skills-and-prompts`, `#automation`
+- **Average Usefulness Score:** 7.88 / 10 | **Must-Watch (8–10):** 5
+- **Top Tags:** `#claude`, `#ai-business`, `#skills-and-prompts`, `#claude-workspace`, `#automation`
+
+---
+
+## [I'm begging you to manage your time like this](https://www.youtube.com/watch?v=QrqA7y6wpIo)
+**Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
+**Date:** 2026-12-10 · **Duration:** 17m 38s · **Views:** 59 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#skills-and-prompts` `#claude-workspace` `#automation` `#ai-business`
+
+**Practical Summary:** Learn how to use Claude and a simple schedule audit prompt to categorize your daily tasks into high-value growth, AI delegation, and hiring, shifting your best hours to business expansion.
+
+**Key Takeaways:**
+- Connect your Google Calendar or upload a schedule screenshot to Claude to quantify what percentage of your time goes into running vs. growing your business (03:09).
+- Use a multi-step prompt to sort your recurring work into three categories: Keep (zone of genius), Hand to AI (repetitive deliverables), and Hire for (human-owned tasks) (13:30).
 
 ---
 
 ## [How to Use Claude FULL COURSE (Beginner to Pro)](https://www.youtube.com/watch?v=A6kVNeyjlaY)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-07 · **Duration:** 7h 10m · **Views:** 8,750 · **Basis:** Chapters + Description  
+**Date:** 2026-12-07 · **Duration:** 7h 10m · **Views:** 15,879 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#skills-and-prompts` `#automation` `#ai-business`
 
 **Practical Summary:** This comprehensive 7-hour course covers everything needed to master Claude, from initial app setup and custom projects to connecting tools and building automated daily work routines.
@@ -24,7 +37,7 @@
 
 ## [She Replaced Her 16-Year Job With AI in 6 Months](https://www.youtube.com/watch?v=811Ffh9Fxxk)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 0/2 · Shelf Life 2/2  
-**Date:** 2026-11-29 · **Duration:** 26m 27s · **Views:** 2,521 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-29 · **Duration:** 26m 27s · **Views:** 2,554 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#automation` `#ai-business`
 
 **Practical Summary:** A veteran PR professional explains how she automated her most tedious tasks to launch a new career in AI consulting. You'll learn a simple strategy for identifying which parts of your job to hand over to an AI assistant first.
@@ -39,7 +52,7 @@
 
 ## [Unfortunately, ChatGPT Is About to Change Forever...](https://www.youtube.com/watch?v=pIxS1JSlJLE)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-26 · **Duration:** 15m 59s · **Views:** 6,686 · **Basis:** Chapters + Description  
+**Date:** 2026-11-26 · **Duration:** 15m 59s · **Views:** 6,731 · **Basis:** Chapters + Description  
 **Tags:** `#chatgpt` `#ai-business` `#mcp-and-tools`
 
 **Practical Summary:** Urgent migration playbook ahead of OpenAI's December 11 Custom GPT retirement: live test of what breaks when using OpenAI's auto-migrate button, how to preserve client share links via Chat Thing, and how Eliot replaced his own public GPT.
@@ -52,7 +65,7 @@
 
 ## [Give Me 18 Minutes and I'll Make You Better at Claude Than 99.9% of People](https://www.youtube.com/watch?v=3ly3ThfumQY)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-24 · **Duration:** 18m 31s · **Views:** 10,306 · **Basis:** Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 18m 31s · **Views:** 10,339 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#skills-and-prompts` `#claude-workspace`
 
 **Practical Summary:** 18-minute clean-slate Claude setup guide: configures plan, privacy, and memory settings first, frames the 4 Claude models as 4 distinct team roles, and runs a 15-minute live 'Claude Onboarding Interview' (free Notion prompt included) so Claude learns your business by asking questions.
@@ -65,7 +78,7 @@
 
 ## [26 Ways to Use Claude So Well It's Almost Unfair](https://www.youtube.com/watch?v=jdvr1k3st78)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-21 · **Duration:** 24m 26s · **Views:** 37,499 · **Basis:** Chapters + Description  
+**Date:** 2026-11-21 · **Duration:** 24m 26s · **Views:** 38,331 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#skills-and-prompts` `#ai-business` `#claude-workspace`
 
 **Practical Summary:** 24-minute showcase of 26 real everyday and small-business jobs handed to Claude (with a free 26-prompt pack)—from auditing forgotten subscriptions and selling drawer items from photos to podcast booking outreach and convening an AI board of advisors.
@@ -78,7 +91,7 @@
 
 ## [I Made Claude & Grok Bot Do the Same 5 Jobs (RAW RESULTS)](https://www.youtube.com/watch?v=myIUwdP_tKY)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 19m 37s · **Views:** 2,212 · **Basis:** Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 19m 37s · **Views:** 2,221 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#grok` `#model-benchmarks` `#ai-agents` `#ai-business`
 
 **Practical Summary:** Unedited side-by-side test giving Claude and Grok Bot the exact same 5 business tasks—turning transcripts into LinkedIn posts, designing a YouTube thumbnail, hunting Black Friday SaaS deals, building a promo offer, and mining audience leads—with a clear verdict on which tool wins each job.
@@ -90,7 +103,7 @@
 
 ## [I Stopped Using PowerPoint, Word & Excel. Claude Does It All Now](https://www.youtube.com/watch?v=LiGVnlShHBc)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-11 · **Duration:** 27m 12s · **Views:** 8,122 · **Basis:** Chapters + Description  
+**Date:** 2026-11-11 · **Duration:** 27m 12s · **Views:** 8,137 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#ai-business` `#app-and-web-building`
 
 **Practical Summary:** 27-minute end-to-end client pitch build entirely inside Claude's new native suite—live search dashboard in Claude Data, brand design system, keyword research in Claude Sheets, pitch deck in Claude Slides, written proposal in Claude Docs, and strategy diagram on a Claude Whiteboard.
@@ -100,20 +113,5 @@
 - Use the free prompt vault to replicate the 6-artifact client pitch flow.
 
 **Key Chapters:** [0:00 I stopped using PowerPoint, Word and Excel](https://www.youtube.com/watch?v=LiGVnlShHBc&t=0s) · [1:40 Build a live dashboard with Claude Data](https://www.youtube.com/watch?v=LiGVnlShHBc&t=100s) · [11:22 Teach Claude your brand with a design system](https://www.youtube.com/watch?v=LiGVnlShHBc&t=682s) · [14:49 Keyword research in Claude Sheets](https://www.youtube.com/watch?v=LiGVnlShHBc&t=889s) · [18:07 Build the pitch deck in Claude Slides](https://www.youtube.com/watch?v=LiGVnlShHBc&t=1087s) · [21:31 Write the proposal in Claude Docs](https://www.youtube.com/watch?v=LiGVnlShHBc&t=1291s) · [24:22 Explain the strategy on a Claude whiteboard](https://www.youtube.com/watch?v=LiGVnlShHBc&t=1462s) · [26:11 Build your AI systems with me](https://www.youtube.com/watch?v=LiGVnlShHBc&t=1571s)
-
----
-
-## [The Most Valuable Claude Training You'll Ever Watch](https://www.youtube.com/watch?v=i84snbcqe5s)
-**Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-09 · **Duration:** 50m 35s · **Views:** 10,752 · **Basis:** Chapters + Description  
-**Tags:** `#claude` `#claude-workspace` `#automation` `#ai-business` `#skills-and-prompts`
-
-**Practical Summary:** 50-minute deep masterclass on escaping 'sacred long chats' by understanding context/tokens, building a Company HQ Claude Project with structured Company DNA files, writing COO-level instructions, and delegating recurring work to scheduled tasks (13 jobs completed before morning).
-
-**Key Takeaways:**
-- Replace sprawling single chats with a Company HQ Claude Project backed by clean Company DNA markdown files.
-- Pair COO instructions with Claude scheduled tasks to automate morning prep work.
-
-**Key Chapters:** [0:00 One Claude setup that takes work off your plate](https://www.youtube.com/watch?v=i84snbcqe5s&t=0s) · [0:46 13 jobs done before I sat down](https://www.youtube.com/watch?v=i84snbcqe5s&t=46s) · [1:43 The sacred chat problem](https://www.youtube.com/watch?v=i84snbcqe5s&t=103s) · [4:49 Context and tokens, simply explained](https://www.youtube.com/watch?v=i84snbcqe5s&t=289s) · [9:26 The fix: Claude projects](https://www.youtube.com/watch?v=i84snbcqe5s&t=566s) · [11:42 Set up your company HQ project](https://www.youtube.com/watch?v=i84snbcqe5s&t=702s) · [17:30 Build your company DNA files](https://www.youtube.com/watch?v=i84snbcqe5s&t=1050s) · [33:28 Make Claude your COO](https://www.youtube.com/watch?v=i84snbcqe5s&t=2008s) · [37:13 Hand your work to scheduled tasks](https://www.youtube.com/watch?v=i84snbcqe5s&t=2233s) · [49:16 The AI Business Blueprint](https://www.youtube.com/watch?v=i84snbcqe5s&t=2956s)
 
 ---

@@ -2,6 +2,37 @@
   "channel_slug": "BenAI92",
   "videos": [
     {
+      "video_id": "s5QNBNHzFEw",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-workspace",
+        "ai-agents",
+        "automation",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 57,
+      "practical_summary": "The video walks through six recent updates to the Claude desktop application, including turning interactive workspace components into standalone desktop apps, managing instructions and memory in the side panel, running multiple chats through a manager agent, packaging guides inside connectors, applying custom themes, and having Claude join virtual meetings to take notes.",
+      "practical_takeaways": [
+        "Turn any workspace artifact into a standalone computer app with its own icon and window by clicking Share and selecting Install as app (0:57).",
+        "View and edit your underlying instruction files and memory notes directly from the side panel in the code tab without digging through computer folders (5:11)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Higgsfield",
+        "Shopify",
+        "HubSpot",
+        "Atlassian",
+        "Calendly",
+        "Google Meet"
+      ]
+    },
+    {
       "video_id": "tHhlKXpJEHE",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
@@ -287,33 +318,6 @@
         "Claude Opus 5.5",
         "Claude Code",
         "Claude Desk"
-      ]
-    },
-    {
-      "video_id": "4d6OK7IGdBU",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "claude-code",
-        "automation",
-        "mcp-and-tools"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "Learn how to use six custom Claude mods (such as Input Router, Effort Optimizer, and Handoff) to drastically reduce your token usage by 42% to 75% without compromising output quality.",
-      "practical_takeaways": [
-        "(1:46) Mod #1: Input Router ensures Claude only reads relevant parts of large files or connector results via cheaper models like Haiku.",
-        "(8:54) Mod #4: Cache Clock provides a countdown timer for chat cache warmth to prevent expensive cold restarts."
-      ],
-      "tools_mentioned": [
-        "Claude",
-        "Claude Code",
-        "Claude Opus 5.5",
-        "Claude Haiku",
-        "Claude Sonnet"
       ]
     }
   ]
