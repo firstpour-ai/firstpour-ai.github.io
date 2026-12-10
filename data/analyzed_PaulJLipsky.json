@@ -483,28 +483,6 @@
         "Claude Fable 5.2",
         "Claude Opus 5.5"
       ]
-    },
-    {
-      "video_id": "YTA_DsiYwAc",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "google-gemini",
-        "model-benchmarks",
-        "app-and-web-building"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "18-minute two-week hands-on evaluation of Gemini 4 Carbon vs. Argon across playable games, code-generated images, business apps, bug fixing, writing, and video editing, plus access and pricing.",
-      "practical_takeaways": [
-        "Check 8:20 (Business Apps) and 10:39 (Fixing Bugs) to see how Carbon performs on real engineering tasks."
-      ],
-      "tools_mentioned": [
-        "Gemini 4 Carbon"
-      ]
     }
   ]
 }

@@ -9,7 +9,7 @@
 
 ## [Build a REAL Client Portal with Claude Code + Noloco (Full Tutorial for Beginners)](https://www.youtube.com/watch?v=q6u-oFuCa7A)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-09 · **Duration:** 22m 14s · **Views:** 372 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-09 · **Duration:** 22m 14s · **Views:** 408 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#app-and-web-building` `#automation` `#sponsored-tool`
 
 **Practical Summary:** Learn how to build a fully functional client portal using Noloco and an AI coding assistant, allowing clients to track home renovation projects, approve quotes, and submit change requests.
@@ -24,7 +24,7 @@
 
 ## [Learn 90% of OpenCode's New Features in 20 Minutes (Late 2026 Update)](https://www.youtube.com/watch?v=RGOKwSCPang)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-08 · **Duration:** 21m 21s · **Views:** 883 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-08 · **Duration:** 21m 21s · **Views:** 973 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#chatgpt` `#ai-agents` `#app-and-web-building` `#automation`
 
 **Practical Summary:** Learn how to use OpenCode's latest desktop features—including autonomous goal execution, parallel sub-agents, in-browser visual comments, and scheduled automations—to build a working web app from scratch.
@@ -40,7 +40,7 @@
 
 ## [Build and Deploy a Real Estate App with OpenCode + Appwrite (Full Beginner to Advanced Tutorial)](https://www.youtube.com/watch?v=ZvmDxJQebFo)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-02 · **Duration:** 42m 44s · **Views:** 1,160 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-02 · **Duration:** 42m 44s · **Views:** 1,170 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#app-and-web-building` `#automation` `#mcp-and-tools` `#sponsored-tool`
 
 **Practical Summary:** Learn how to build and launch a fully functional real estate web app using an AI coding assistant and a cloud backend platform that handles authentication, databases, and image storage.
@@ -56,7 +56,7 @@
 
 ## [Build a Real CRM App with OpenCode + Flowglad (Full Beginner to Advanced Tutorial)](https://www.youtube.com/watch?v=-xC_qHF8CCo)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-30 · **Duration:** 35m 30s · **Views:** 1,134 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-30 · **Duration:** 35m 30s · **Views:** 1,141 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#chatgpt` `#app-and-web-building` `#ai-agents` `#mcp-and-tools` `#sponsored-tool`
 
 **Practical Summary:** Learn how to build a custom customer management application by pairing OpenCode—an open-source AI coding assistant—with Flowglad to connect backend databases, email triggers, and Google Sheets without manual coding.
@@ -71,7 +71,7 @@
 
 ## [Learn 90% of the NEW Google Antigravity in 20 Minutes (2026 Update)](https://www.youtube.com/watch?v=KUtFranDRaw)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-26 · **Duration:** 21m 24s · **Views:** 9,695 · **Basis:** Chapters + Description  
+**Date:** 2026-11-26 · **Duration:** 21m 24s · **Views:** 9,764 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#app-and-web-building` `#automation`
 
 **Practical Summary:** 21-minute comprehensive tour and live build ('Fridge Chef') in the redesigned Google Antigravity: Software Engineering vs. Knowledge Work layouts, Gemini 4 Carbon/Hydrogen/Neon, Orchestrator, Swarm, Marketplace plugins, /schedule automations, Voice Mode, Remote Control, and built-in browser testing with real cost breakdown.
@@ -86,7 +86,7 @@
 
 ## [Learn 90% Of Supabase In Under 25 Minutes (2026 Tutorial)](https://www.youtube.com/watch?v=Pp6aTBoD0DM)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-20 · **Duration:** 22m 46s · **Views:** 1,908 · **Basis:** Chapters + Description  
+**Date:** 2026-11-20 · **Duration:** 22m 46s · **Views:** 1,923 · **Basis:** Chapters + Description  
 **Tags:** `#app-and-web-building` `#mcp-and-tools` `#ai-agents`
 
 **Practical Summary:** 23-minute end-to-end Supabase tutorial connecting a real coding agent to build 'Gift Stash'—covering Postgres tables, SQL Editor, Auth/Logins, Row Level Security, Storage, Realtime updates, and Edge Functions.
@@ -100,7 +100,7 @@
 
 ## [Learn 90% of Google AI Studio’s Advanced Features in Under 25 Minutes (2026)](https://www.youtube.com/watch?v=fVBpYMZzN-0)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-17 · **Duration:** 23m 59s · **Views:** 1,596 · **Basis:** Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 23m 59s · **Views:** 1,601 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#antigravity` `#app-and-web-building` `#mcp-and-tools`
 
 **Practical Summary:** This deep dive shows you how to use Google's AI playground to test ideas, connect to Google Maps, and sync your work directly to your coding tools. It covers everything from setting rules to tracking your actual costs.
@@ -115,7 +115,7 @@
 
 ## [The Best Free AI Models in OpenCode: I Tested The Top Ones (2026)](https://www.youtube.com/watch?v=WY5-O853Xsg)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-13 · **Duration:** 17m 33s · **Views:** 8,734 · **Basis:** Chapters + Description  
+**Date:** 2026-11-13 · **Duration:** 17m 33s · **Views:** 8,782 · **Basis:** Chapters + Description  
 **Tags:** `#model-benchmarks` `#app-and-web-building`
 
 **Practical Summary:** 17.5-minute 3-round head-to-head test (build, rule change, bug fix) comparing free coding models inside OpenCode—DeepSeek, GLM, Beam, and MiMo—with a clear podium ranking.

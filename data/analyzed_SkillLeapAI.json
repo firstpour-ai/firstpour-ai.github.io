@@ -188,31 +188,6 @@
         "Unreal Engine",
         "Cloudflare"
       ]
-    },
-    {
-      "video_id": "9FtoFKfzkv0",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "skills-and-prompts",
-        "creative-media",
-        "sponsored-tool"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "demo_start_time": 51,
-      "practical_summary": "Learn how to use ChatGPT Images 2.6 to generate animated GIFs, maintain character consistency across chats with saved image references, and edit product scenes without altering branding text.",
-      "practical_takeaways": [
-        "Use the @ tag feature in ChatGPT to save custom image references (like mascots or product shots) once and reuse them in new scenes or animated GIFs (3:32).",
-        "Turn static product images into looping video ads or change background environments while locking the original product label and text intact (5:01)."
-      ],
-      "tools_mentioned": [
-        "ChatGPT",
-        "ChatGPT Images 2.6"
-      ]
     }
   ]
 }

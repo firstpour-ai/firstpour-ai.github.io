@@ -9,7 +9,7 @@
 
 ## [The NEW Google Gemini is Insane (Master it in 15 Minutes)](https://www.youtube.com/watch?v=4U6uNznuO98)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-07 · **Duration:** 15m 17s · **Views:** 612,467 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-07 · **Duration:** 15m 17s · **Views:** 626,127 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#antigravity` `#skills-and-prompts` `#ai-agents` `#mcp-and-tools`
 
 **Practical Summary:** This guide explains how to get the most out of Google Gemini using Google Antigravity. Learn key settings, project folder strategies, and built-in commands like /grill-me and /btw to streamline everyday workflows.
@@ -25,7 +25,7 @@
 
 ## [It’s Boring, But These 8 AI Plugins Save You 10 Hours a Week](https://www.youtube.com/watch?v=e0EGefCi7GE)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-24 · **Duration:** 15m 06s · **Views:** 142,248 · **Basis:** Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 15m 06s · **Views:** 142,874 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#skills-and-prompts` `#mcp-and-tools` `#automation`
 
 **Practical Summary:** 15-minute zero-hype walkthrough of 8 everyday plugins and custom skills across ChatGPT, Claude, and Gemini—First-Party Data Plugin, Level Set Skill, Wispr Flow, Meeting Review Skill, FireCrawl, Excalidraw (editable diagrams), Brief Skill, and Supadata—with 3 free downloadable skills and honest caveats.

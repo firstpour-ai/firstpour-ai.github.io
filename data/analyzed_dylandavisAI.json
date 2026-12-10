@@ -2,6 +2,34 @@
   "channel_slug": "dylandavisAI",
   "videos": [
     {
+      "video_id": "R4csYE7LVZM",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "ai-business",
+        "ai-agents",
+        "skills-and-prompts",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "demo_start_time": 44,
+      "practical_summary": "Explores how modern businesses are becoming AI-native by removing traditional operational layers. Offers a practical framework and reusable prompts to help teams delegate raw data analysis, query routing, and decision-making to AI agents.",
+      "practical_takeaways": [
+        "Bypass biased human summaries by prompting AI directly with raw files and email logs to pinpoint monthly variance causes (4:35).",
+        "Build a dedicated decisions log from meeting notes so an AI assistant can automatically answer repetitive team questions (7:05).",
+        "Structure an autonomous AI worker as a computer folder containing explicit instructions, action logs, decision memory, and tool permissions (11:18)."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "video_id": "l-Tl8Ck3UdI",
       "source_basis": "Gemini Video + Description",
       "tags": [

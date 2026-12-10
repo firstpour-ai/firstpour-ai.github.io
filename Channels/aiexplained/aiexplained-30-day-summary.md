@@ -9,7 +9,7 @@
 
 ## [The NSA Steps In, as US Govt Grasps Seriousness of AI](https://www.youtube.com/watch?v=S402tNrNeg4)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-12-07 · **Duration:** 23m 04s · **Views:** 125,997 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-07 · **Duration:** 23m 04s · **Views:** 127,594 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#ai-news` `#model-benchmarks`
 
 **Practical Summary:** An in-depth analysis of recent U.S. government interventions in advanced AI research alongside safety proposals from major AI labs like OpenAI and Anthropic.
@@ -24,7 +24,7 @@
 
 ## [Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story](https://www.youtube.com/watch?v=KGA7B_c_S4s)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 30m 42s · **Views:** 159,350 · **Basis:** Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 30m 42s · **Views:** 159,564 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#model-benchmarks` `#ai-news`
 
 **Practical Summary:** 31-minute data-backed analysis of GPT-6.2 Astra, Gemini 4 Carbon/Neon, Anthropic's IPO context, how much AI is actually accelerating AI R&D, and why newer frontier models are becoming harder to monitor.
@@ -38,7 +38,7 @@
 
 ## [Fable 5.2: The Self-Improvement Loop Keeps Loopin’ … (plus Gemini Carbon)](https://www.youtube.com/watch?v=583ThJIqQ7k)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 31m 41s · **Views:** 257,200 · **Basis:** Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 31m 41s · **Views:** 257,253 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#gemini` `#model-benchmarks` `#claude-workspace`
 
 **Practical Summary:** 32-minute deep dive reading the 264-page Fable 5.2 system card and 30-page METR RSI report alongside hundreds of custom tests on Fable 5.2 and Gemini 4 Carbon—covering SimpleBench saturation, common-sense blind spots, and eval awareness.
