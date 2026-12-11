@@ -188,33 +188,6 @@
         "Adobe Acrobat Studio",
         "Microsoft Word"
       ]
-    },
-    {
-      "video_id": "p_8qG98AtgY",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "claude-workspace",
-        "ai-agents",
-        "automation",
-        "mcp-and-tools"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "demo_start_time": 217,
-      "practical_summary": "Build your own AI assistant to handle boring business chores like drafting emails and tracking inventory without writing a single line of code. This step-by-step guide shows you how to automate your weekly routine.",
-      "practical_takeaways": [
-        "Create a folder on your computer and a saved instruction note called CLAUDE.md to tell your AI assistant exactly what its rules and limits are (4:13).",
-        "Use 'Plan mode' to describe your goal, then save that routine as a skill you can trigger with a simple command like '/brew-it' (5:08)."
-      ],
-      "tools_mentioned": [
-        "Claude Code",
-        "Claude Desktop App",
-        "Gmail"
-      ]
     }
   ]
 }

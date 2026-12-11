@@ -287,27 +287,6 @@
       "tools_mentioned": [
         "Claude Fable 5.2"
       ]
-    },
-    {
-      "video_id": "5mA9Hab09Do",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "app-and-web-building",
-        "creative-media"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "Fast 9-minute tour of 13 interactive builds in Claude Fable 5.2—including a wind-up racing game, code-driven clay stop-motion, Kintsugi physics bowl, and tactile UI dials.",
-      "practical_takeaways": [
-        "Great visual inspiration for interactive UI and physics micro-apps; pair with wpFw66kKixU for cost context."
-      ],
-      "tools_mentioned": [
-        "Claude Fable 5.2"
-      ]
     }
   ]
 }

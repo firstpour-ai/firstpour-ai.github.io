@@ -292,33 +292,6 @@
         "HubSpot",
         "Stripe"
       ]
-    },
-    {
-      "video_id": "C45VVcCV9OY",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "claude-workspace",
-        "skills-and-prompts",
-        "automation",
-        "sponsored-tool"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "The creator breaks down Anthropic's new Claude Fable 5.2 model by comparing it directly to Opus 5.5 across three real-world tasks and providing eight specific prompting rules, including setup audits and effort controls.",
-      "practical_takeaways": [
-        "Do not switch models mid-chat when using Fable 5.2 to prevent losing cached context and deep reasoning traces (4:43).",
-        "Use a structured four-part prompt framework (Job, Why, Guardrails, Done means) and the `/doctor` command to audit your outdated Claude rules for Fable 5.2 (7:11, 11:19)."
-      ],
-      "tools_mentioned": [
-        "Claude Fable 5.2",
-        "Claude Opus 5.5",
-        "Claude Code",
-        "Claude Desk"
-      ]
     }
   ]
 }

@@ -2,6 +2,29 @@
   "channel_slug": "KevinStratvert",
   "videos": [
     {
+      "video_id": "s38URfOKxuI",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "skills-and-prompts",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 21,
+      "practical_summary": "Learn how to use ChatGPT Projects to organize related chats, background documents, and custom instructions inside a dedicated workspace. This clear tutorial walks through building a project from scratch, managing shared memory, and collaborating with others.",
+      "practical_takeaways": [
+        "Bundle reference documents and custom instructions into one project folder so every new chat automatically follows your style and data (1:10).",
+        "Switch memory to 'Project-only' in settings to isolate sensitive launch information from your general ChatGPT history (3:10)."
+      ],
+      "tools_mentioned": [
+        "ChatGPT"
+      ]
+    },
+    {
       "video_id": "orWqp7D_asg",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
@@ -326,31 +349,6 @@
         "ChatGPT",
         "M4 Chip",
         "M5 Chip"
-      ]
-    },
-    {
-      "video_id": "shpOEg__ICo",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "creative-media",
-        "skills-and-prompts",
-        "automation"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "demo_start_time": 32,
-      "practical_summary": "Learn how to use Google AI Studio's free text-to-speech tool to generate realistic voices, customize tone with natural language prompts, and create multi-speaker dialogues.",
-      "practical_takeaways": [
-        "Direct the AI's tone by typing natural language instructions like 'speak warmly' or 'deliver this like an upbeat commercial' to instantly change the voice's personality (1:22).",
-        "Add human-like realism to conversations by inserting specific expressions such as chuckles, sighs, or breaths directly into the script (3:18)."
-      ],
-      "tools_mentioned": [
-        "Google AI Studio",
-        "Gemini"
       ]
     }
   ]

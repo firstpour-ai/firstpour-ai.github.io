@@ -1,15 +1,28 @@
 # @wearenocode (Christian Peverelli) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-10 to 2026-12-10 (30 days)
-- **Videos Analyzed:** 12 *(skipped 0 Shorts <= 90s)*
-- **Average Usefulness Score:** 8.5 / 10 | **Must-Watch (8–10):** 11
+- **Window:** 2026-11-11 to 2026-12-11 (30 days)
+- **Videos Analyzed:** 13 *(skipped 0 Shorts <= 90s)*
+- **Average Usefulness Score:** 8.46 / 10 | **Must-Watch (8–10):** 12
 - **Top Tags:** `#claude`, `#claude-code`, `#automation`, `#ai-agents`, `#mcp-and-tools`
+
+---
+
+## [5 Proven Ways to Make Money with the NEW Nano Banana 3](https://www.youtube.com/watch?v=1DOw6f-a5Oo)
+**Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
+**Date:** 2026-12-11 · **Duration:** 9m 18s · **Views:** 2,796 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#ai-business` `#creative-media` `#app-and-web-building` `#claude-code`
+
+**Practical Summary:** Learn five concrete ways to monetize advanced AI image generation capabilities, from creating consistent e-commerce product photos and multi-layer web designs to virtual home staging and micro-apps.
+
+**Key Takeaways:**
+- Pitch tailored product photography and multi-format ad variations by capturing listing leads directly on Amazon and Meta Ad Library (0:58).
+- Combine transparent image layers with coding tools like Claude Code to create interactive 2.5D web pages and micro-apps for local clients (6:28).
 
 ---
 
 ## [Give Me 10 Minutes and I'll Make Your Claude Prompts 100X Better](https://www.youtube.com/watch?v=r21GecydlXQ)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-12-10 · **Duration:** 8m 30s · **Views:** 13,414 · **Basis:** Gemini Video + Description  
+**Date:** 2026-12-10 · **Duration:** 8m 30s · **Views:** 16,605 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#skills-and-prompts` `#ai-agents` `#mcp-and-tools`
 
 **Practical Summary:** This video breaks down key insights from Anthropic's agent research to optimize your prompts, showing how to cut extra API costs and get better results by giving Claude clear completion goals rather than micro-managing its steps.
@@ -22,7 +35,7 @@
 
 ## [Watch this Video and I’ll Make You UNSTOPPABLE with Claude Code](https://www.youtube.com/watch?v=m12Nmojkd5g)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-12-06 · **Duration:** 11m 41s · **Views:** 40,917 · **Basis:** Gemini Video + Description  
+**Date:** 2026-12-06 · **Duration:** 11m 41s · **Views:** 41,659 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#skills-and-prompts` `#automation` `#sponsored-tool`
 
 **Practical Summary:** Learn a five-level framework for using Claude Code, moving from standard chat prompts to automated background workflows powered by custom skills and project memory.
@@ -35,7 +48,7 @@
 
 ## [Never Hit Your Claude Code Limit Again (Do This)](https://www.youtube.com/watch?v=lEAE91WsXZg)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-03 · **Duration:** 7m 23s · **Views:** 22,487 · **Basis:** Gemini Video + Description  
+**Date:** 2026-12-03 · **Duration:** 7m 23s · **Views:** 22,637 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#mcp-and-tools` `#skills-and-prompts` `#ai-agents`
 
 **Practical Summary:** This guide breaks down seven practical techniques to stop wasting token limits in Claude Code, showing how context buildup, prompt cache expiration, and unneeded background tool connectors drain your allowance. It demonstrates practical commands and custom helper mods to audit usage, auto-summarize long sessions, and tune thinking effort levels.
@@ -48,7 +61,7 @@
 
 ## [Anthropic Just Killed AI Agents - EVERYTHING You Need to Know](https://www.youtube.com/watch?v=fBSI3HLoxWc)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-28 · **Duration:** 7m 39s · **Views:** 645,161 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-28 · **Duration:** 7m 39s · **Views:** 649,223 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#grok` `#claude-code` `#ai-agents` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Learn Anthropic's 'Agent Skills' framework, which shifts from building specialized agents to creating modular instruction folders (skills) that a single general-purpose agent can execute across different tools.
@@ -61,7 +74,7 @@
 
 ## [Make ChatGPT & Claude Promote YOU for FREE (AEO + SEO)](https://www.youtube.com/watch?v=gwDGb9z_nHA)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-27 · **Duration:** 12m 38s · **Views:** 5,966 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-27 · **Duration:** 12m 38s · **Views:** 6,006 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#claude-code` `#automation` `#mcp-and-tools` `#sponsored-tool`
 
 **Practical Summary:** Learn how to make your business show up more often when people ask ChatGPT or Claude for recommendations. This 5-step plan uses professional tools to ensure AI models understand and recommend your services correctly.
@@ -74,7 +87,7 @@
 
 ## [Anthropic Just Killed 1,000 Startups - EVERYTHING You Need to Know](https://www.youtube.com/watch?v=0A3OMo4radM)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-26 · **Duration:** 6m 06s · **Views:** 694,803 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-26 · **Duration:** 6m 06s · **Views:** 695,519 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#automation` `#app-and-web-building` `#ai-business`
 
 **Practical Summary:** Learn how to turn Claude Artifacts into standalone desktop apps for Mac and Windows using a single prompt. The video explores the shift from generic SaaS to custom-tailored micro-apps for specific business workflows.
@@ -87,7 +100,7 @@
 
 ## [Claude Code Just Dropped Code Mode (HOLY SH*T)](https://www.youtube.com/watch?v=_nmeHCVkgzM)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-25 · **Duration:** 6m 29s · **Views:** 82,017 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-25 · **Duration:** 6m 29s · **Views:** 82,100 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#mcp-and-tools` `#automation` `#skills-and-prompts`
 
 **Practical Summary:** Unlock a powerful feature that lets Claude write its own mini-programs to handle complex tasks more accurately. This method helps the AI process large amounts of information while keeping your costs down.
@@ -100,7 +113,7 @@
 
 ## [Claude Ship JUST Dropped - Is this the END for Programmers?](https://www.youtube.com/watch?v=ahd8i70p5Hw)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-24 · **Duration:** 7m 28s · **Views:** 401,318 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-24 · **Duration:** 7m 28s · **Views:** 401,517 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#ai-agents` `#automation` `#app-and-web-building`
 
 **Practical Summary:** Anthropic's new 'Claude Ship' tool uses specialized AI assistants to automatically check and approve updates to your software projects. It helps teams move faster by handling the routine review work that usually requires a human.
@@ -113,7 +126,7 @@
 
 ## [I Tried 100+ Claude Editing Tools - These Will 10x Your Videos](https://www.youtube.com/watch?v=JgKbqkn-vc0)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-21 · **Duration:** 9m 22s · **Views:** 25,894 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-21 · **Duration:** 9m 22s · **Views:** 25,952 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#automation` `#creative-media` `#mcp-and-tools`
 
 **Practical Summary:** Explore over 10 free tools that let Claude handle professional video editing tasks like 3D animation and background removal. You can now use AI to perform high-quality video production without needing to master complex editing software.
@@ -126,7 +139,7 @@
 
 ## [ChatGPT Astra 6.2 JUST Dropped - I Compared it With Fable 5.2](https://www.youtube.com/watch?v=vOSONsETBzQ)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-18 · **Duration:** 10m 02s · **Views:** 18,998 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-18 · **Duration:** 10m 02s · **Views:** 19,024 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#model-benchmarks` `#app-and-web-building` `#claude-code` `#automation`
 
 **Practical Summary:** Christian Peverelli benchmarks OpenAI's GPT-6.2 Astra against Claude Fable 5.2 by building a website, a 3D interactive watch, and a 3D RPG. The results show that while Astra is significantly faster and cheaper, Fable 5.2 remains superior for high-end design and complex logic.
@@ -139,7 +152,7 @@
 
 ## [I Asked my AI Employee to Make Me $1000 in 7 Days (Viktor)](https://www.youtube.com/watch?v=PoE2FEwjjbY)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 11m 24s · **Views:** 8,698 · **Basis:** Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 11m 24s · **Views:** 8,734 · **Basis:** Chapters + Description  
 **Tags:** `#ai-agents` `#ai-business` `#mcp-and-tools` `#sponsored-tool`
 
 **Practical Summary:** Follow a 7-day experiment where an AI 'employee' inside Slack was tasked with researching competitors and launching a marketing campaign. This real-world test shows exactly how much time and money the AI saved compared to doing it manually.
@@ -154,7 +167,7 @@
 
 ## [I Asked Fable 5.2 to Build the Same App at Every Effort Level](https://www.youtube.com/watch?v=IjHdgHDYCvI)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-12 · **Duration:** 15m 58s · **Views:** 228,439 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-12 · **Duration:** 15m 58s · **Views:** 229,395 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#ai-agents` `#model-benchmarks` `#app-and-web-building`
 
 **Practical Summary:** A side-by-side benchmark of Claude Fable 5.2's six effort levels (Low to Ultracode) by building the same 3D open-world game, comparing build time, token usage, and output quality.

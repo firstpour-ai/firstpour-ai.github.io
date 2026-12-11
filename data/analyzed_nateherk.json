@@ -2,6 +2,35 @@
   "channel_slug": "nateherk",
   "videos": [
     {
+      "video_id": "tDE2FVehUw4",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "skills-and-prompts",
+        "claude-workspace"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 129,
+      "practical_summary": "Nate Herk walks through Claude Duet, Anthropic's proactive AI assistant that runs tasks in the cloud 24/7. He demonstrates how to organize project channels, use a virtual cloud browser to automate online purchases, and structure agent instructions using a practical four-part framework.",
+      "practical_takeaways": [
+        "Organize your assistant using the '4Cs' framework (13:48): Context (what it knows about you via an onboarding interview), Connections (connected apps), Capabilities (turn successful outputs into reusable skills), and Cadence (scheduled recurring check-ins).",
+        "Safeguard autonomous tasks like online purchasing (10:01) by enforcing spending limits in payment tools rather than relying purely on text prompts."
+      ],
+      "tools_mentioned": [
+        "Claude Duet",
+        "Claude Code",
+        "Google Calendar",
+        "Slack",
+        "Link by Stripe"
+      ]
+    },
+    {
       "video_id": "QvQciQvf9Zo",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
@@ -775,27 +804,6 @@
       "tools_mentioned": [
         "Claude",
         "Scrollcraft Skill"
-      ]
-    },
-    {
-      "video_id": "dlkZr61G6vA",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "ai-business",
-        "ai-agents"
-      ],
-      "rubric": {
-        "actionability": 1,
-        "signal": 2,
-        "demo_proof": 1,
-        "shelf_life": 1
-      },
-      "practical_summary": "12-minute synthesis of 200+ Alex Hormozi clips on practical business AI: why he capped AI budgets, his $350,000 over-automation mistake, AI vs. human sales, and what AI still can't replicate (trust and distribution).",
-      "practical_takeaways": [
-        "Aim AI at clear business bottlenecks rather than automating complex core workflows prematurely."
-      ],
-      "tools_mentioned": [
-        "AI Workflows"
       ]
     }
   ]

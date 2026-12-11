@@ -2,6 +2,37 @@
   "channel_slug": "wearenocode",
   "videos": [
     {
+      "video_id": "1DOw6f-a5Oo",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "ai-business",
+        "creative-media",
+        "app-and-web-building",
+        "claude-code"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 31,
+      "practical_summary": "Learn five concrete ways to monetize advanced AI image generation capabilities, from creating consistent e-commerce product photos and multi-layer web designs to virtual home staging and micro-apps.",
+      "practical_takeaways": [
+        "Pitch tailored product photography and multi-format ad variations by capturing listing leads directly on Amazon and Meta Ad Library (0:58).",
+        "Combine transparent image layers with coding tools like Claude Code to create interactive 2.5D web pages and micro-apps for local clients (6:28)."
+      ],
+      "tools_mentioned": [
+        "Nano Banana 3",
+        "Claude Code",
+        "Lovable",
+        "Shopify",
+        "Meta Ad Library",
+        "Zillow",
+        "TrustMRR"
+      ]
+    },
+    {
       "video_id": "r21GecydlXQ",
       "source_basis": "Gemini Video + Description",
       "tags": [
