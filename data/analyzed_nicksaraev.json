@@ -2,6 +2,64 @@
   "channel_slug": "nicksaraev",
   "videos": [
     {
+      "video_id": "DmQOx8Hm9FA",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "app-and-web-building",
+        "model-benchmarks",
+        "ai-news",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 363,
+      "practical_summary": "This video explores the capabilities of OpenAI's GPT-6.3 Astra, demonstrating how to build websites, interactive games, and 3D simulations using simple prompts. It highlights the model's new 'Persistent Mode' for high-quality results and its ability to process audio and video directly for more creative outputs.",
+      "practical_takeaways": [
+        "Build a complete, styled landing page by providing a reference URL and asking the AI to recreate it using plain web code (6:03).",
+        "Use 'Persistent Mode' in the Codex API to let the AI spend up to 24 hours refining complex tasks like 3D rendering or difficult math problems (5:03)."
+      ],
+      "tools_mentioned": [
+        "GPT-6.3 Astra",
+        "OpenAI Codex",
+        "ChatGPT",
+        "Claude 5.5 Opus",
+        "Gemini 4 Neon"
+      ]
+    },
+    {
+      "video_id": "8ng0vpfJ1YU",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "creative-media",
+        "skills-and-prompts",
+        "antigravity",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 357,
+      "practical_summary": "This video explores the multimodal capabilities of Nano Banana 3, demonstrating how to generate audio from visual spectrograms, perform consistent image edits, and convert 2D images into interactive 3D environments.",
+      "practical_takeaways": [
+        "Extract and reconstruct game assets or 3D scenes from a single image using depth mapping and reflectivity analysis (4:11).",
+        "Rapidly restyle existing brand assets or thumbnails while maintaining layout and typography through reference-based generation (7:31)."
+      ],
+      "tools_mentioned": [
+        "Nano Banana 3",
+        "Sunburst 2.6",
+        "Flux 3",
+        "SynthID",
+        "NoSynthID"
+      ]
+    },
+    {
       "video_id": "-CpzxgwgSQg",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
@@ -264,28 +322,6 @@
         "NVIDIA",
         "Anthropic",
         "OpenAI"
-      ]
-    },
-    {
-      "video_id": "wpFw66kKixU",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "app-and-web-building",
-        "creative-media",
-        "model-benchmarks"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "See what $1,000 worth of AI power can create, featuring 15 impressive 3D games and lighting demos. The video shares the exact instruction patterns and costs for building these interactive experiences.",
-      "practical_takeaways": [
-        "Use the specific instruction patterns shown in the video if you want to build high-quality interactive 3D experiences on the web (1:57)."
-      ],
-      "tools_mentioned": [
-        "Claude Fable 5.2"
       ]
     }
   ]

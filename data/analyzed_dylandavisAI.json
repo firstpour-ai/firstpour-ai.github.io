@@ -443,29 +443,6 @@
         "Claude Sonnet 5.5",
         "Claude Haiku 5.5"
       ]
-    },
-    {
-      "video_id": "EzDuzrnyuWc",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "skills-and-prompts",
-        "ai-business"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 2,
-        "demo_proof": 1,
-        "shelf_life": 2
-      },
-      "practical_summary": "Dylan Davis demonstrates the 'Interview Rule' prompt architecture, having the AI question you dynamically one question at a time to extract tacit knowledge and expert judgment instead of writing lengthy prompts upfront.",
-      "practical_takeaways": [
-        "Kick off complex tasks with Goal, Context (attached files), Intent, and the Interview prompt: 'Before you do anything, interview me. Ask me one question at a time... and cap it at around [N] questions.' (3:28)",
-        "Size your interview based on task depth: use 1-3 questions for safety guardrails, 5-8 for repeatable operational processes, and 10-20 to encode nuanced executive judgment into a reusable skill (4:12)."
-      ],
-      "tools_mentioned": [
-        "ChatGPT",
-        "Claude"
-      ]
     }
   ]
 }

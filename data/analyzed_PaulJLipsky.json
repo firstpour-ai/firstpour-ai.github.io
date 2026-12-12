@@ -2,6 +2,38 @@
   "channel_slug": "PaulJLipsky",
   "videos": [
     {
+      "video_id": "PxsFI_KjvTk",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-news",
+        "model-benchmarks",
+        "education",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 719,
+      "practical_summary": "This video recaps a massive week in AI, highlighting the release of OpenAI's GPT-6.3 Astra and Google's Nano Banana 3 image model. You'll see side-by-side comparisons of image generation quality and learn how to access new community-sharing features in Claude.",
+      "practical_takeaways": [
+        "Browse and 'make your own' community-created interactive apps and dashboards using the new Claude Explore feature (18:37).",
+        "Convert research notes into visual comic strips within Gemini Notebook using the new Nano Banana 3-powered comic generator (26:47)."
+      ],
+      "tools_mentioned": [
+        "GPT-6.3 Astra",
+        "Nano Banana 3",
+        "Claude Explore",
+        "Gemini Minis",
+        "Grok Bot",
+        "Muse Ember 1.1",
+        "Antigravity",
+        "Switch AI"
+      ]
+    },
+    {
       "video_id": "DJL4sFZQNUg",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
@@ -459,29 +491,6 @@
         "GPT-4.1 Terra",
         "Google AI Studio",
         "Google Antigravity"
-      ]
-    },
-    {
-      "video_id": "o8hqvv3Cbls",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "app-and-web-building",
-        "model-benchmarks",
-        "creative-media"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "24-minute showcase of 18 creative Fable 5.2 builds (games, 3D animations, video edits, hardware/music prototypes, plus Paul's own animated short and Zelda-style game) with honest notes on costs and why Paul still uses Opus 5.5 daily.",
-      "practical_takeaways": [
-        "Great inspiration gallery for Fable 5.2's visual/game ceiling, with practical cost reality checks at 18:16."
-      ],
-      "tools_mentioned": [
-        "Claude Fable 5.2",
-        "Claude Opus 5.5"
       ]
     }
   ]

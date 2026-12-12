@@ -1,51 +1,51 @@
 # YT-AI 30-Day Executive Digest
 
-- **Generated:** 2026-12-11 15:29
-- **Coverage:** 2026-11-11 to 2026-12-11 across 17 channels
+- **Generated:** 2026-12-12 15:57
+- **Coverage:** 2026-11-12 to 2026-12-12 across 17 channels
 - **Total Full-Length Videos:** 169 | **Must-Watch (8–10):** 116
 
 ## Channel Comparison
 
 | Channel | Videos | Must-Watch (8–10) | Weighted | Avg Score | Primary Focus Tags |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| [@dylandavisAI](https://www.youtube.com/@dylandavisAI) | 18 | 18 | 8.77 | 9.0 | `#claude`, `#skills-and-prompts`, `#chatgpt`, `#ai-business` |
-| [@BenAI92](https://www.youtube.com/@BenAI92) | 10 | 9 | 8.72 | 9.1 | `#claude`, `#automation`, `#skills-and-prompts`, `#ai-agents` |
-| [@KevinStratvert](https://www.youtube.com/@KevinStratvert) | 13 | 13 | 8.6 | 8.85 | `#automation`, `#sponsored-tool`, `#skills-and-prompts`, `#claude` |
-| [@jamesnocode](https://www.youtube.com/@jamesnocode) | 8 | 8 | 8.6 | 9.0 | `#app-and-web-building`, `#automation`, `#ai-agents`, `#mcp-and-tools` |
-| [@JeffSu](https://www.youtube.com/@JeffSu) | 2 | 2 | 8.54 | 10.0 | `#claude`, `#chatgpt`, `#gemini`, `#skills-and-prompts` |
+| [@dylandavisAI](https://www.youtube.com/@dylandavisAI) | 17 | 17 | 8.81 | 9.06 | `#claude`, `#skills-and-prompts`, `#chatgpt`, `#ai-business` |
+| [@BenAI92](https://www.youtube.com/@BenAI92) | 11 | 10 | 8.73 | 9.09 | `#claude`, `#automation`, `#skills-and-prompts`, `#claude-code` |
+| [@jamesnocode](https://www.youtube.com/@jamesnocode) | 8 | 8 | 8.59 | 9.0 | `#app-and-web-building`, `#automation`, `#ai-agents`, `#mcp-and-tools` |
+| [@JeffSu](https://www.youtube.com/@JeffSu) | 2 | 2 | 8.53 | 10.0 | `#claude`, `#chatgpt`, `#gemini`, `#skills-and-prompts` |
+| [@KevinStratvert](https://www.youtube.com/@KevinStratvert) | 12 | 12 | 8.51 | 8.75 | `#automation`, `#sponsored-tool`, `#claude`, `#ai-agents` |
 | [@TeachersTech](https://www.youtube.com/@TeachersTech) | 7 | 6 | 8.48 | 8.86 | `#automation`, `#sponsored-tool`, `#app-and-web-building`, `#gemini` |
-| [@simpletivity](https://www.youtube.com/@simpletivity) | 4 | 4 | 8.42 | 9.0 | `#automation`, `#skills-and-prompts`, `#sponsored-tool`, `#gemini` |
-| [@RoboNuggets](https://www.youtube.com/@RoboNuggets) | 9 | 6 | 8.35 | 8.56 | `#claude`, `#claude-code`, `#skills-and-prompts`, `#claude-workspace` |
-| [@wearenocode](https://www.youtube.com/@wearenocode) | 13 | 12 | 8.32 | 8.46 | `#claude`, `#claude-code`, `#automation`, `#ai-agents` |
-| [@EricCurts](https://www.youtube.com/@EricCurts) | 1 | 1 | 7.97 | 8.0 | `#gemini`, `#education`, `#skills-and-prompts`, `#ai-news` |
-| [@princeeliot](https://www.youtube.com/@princeeliot) | 8 | 5 | 7.91 | 7.88 | `#claude`, `#ai-business`, `#skills-and-prompts`, `#claude-workspace` |
-| [@SkillLeapAI](https://www.youtube.com/@SkillLeapAI) | 7 | 5 | 7.81 | 7.71 | `#claude`, `#skills-and-prompts`, `#automation`, `#claude-workspace` |
-| [@aiexplained-official](https://www.youtube.com/@aiexplained-official) | 2 | 1 | 7.54 | 6.5 | `#claude`, `#chatgpt`, `#ai-news`, `#model-benchmarks` |
-| [@googleantigravity](https://www.youtube.com/@googleantigravity) | 5 | 2 | 7.48 | 7.0 | `#antigravity`, `#ai-agents`, `#app-and-web-building`, `#gemini` |
-| [@nateherk](https://www.youtube.com/@nateherk) | 32 | 14 | 7.4 | 7.31 | `#claude`, `#claude-code`, `#skills-and-prompts`, `#automation` |
-| [@PaulJLipsky](https://www.youtube.com/@PaulJLipsky) | 18 | 6 | 6.99 | 6.72 | `#gemini`, `#claude`, `#app-and-web-building`, `#model-benchmarks` |
-| [@nicksaraev](https://www.youtube.com/@nicksaraev) | 12 | 4 | 6.58 | 6.0 | `#claude`, `#ai-news`, `#ai-business`, `#ai-agents` |
+| [@RoboNuggets](https://www.youtube.com/@RoboNuggets) | 8 | 6 | 8.44 | 8.75 | `#claude`, `#claude-code`, `#skills-and-prompts`, `#app-and-web-building` |
+| [@simpletivity](https://www.youtube.com/@simpletivity) | 4 | 4 | 8.41 | 9.0 | `#automation`, `#skills-and-prompts`, `#sponsored-tool`, `#gemini` |
+| [@wearenocode](https://www.youtube.com/@wearenocode) | 13 | 11 | 8.09 | 8.15 | `#claude`, `#claude-code`, `#automation`, `#mcp-and-tools` |
+| [@EricCurts](https://www.youtube.com/@EricCurts) | 1 | 1 | 7.95 | 8.0 | `#gemini`, `#education`, `#skills-and-prompts`, `#ai-news` |
+| [@SkillLeapAI](https://www.youtube.com/@SkillLeapAI) | 8 | 6 | 7.82 | 7.75 | `#claude`, `#skills-and-prompts`, `#automation`, `#app-and-web-building` |
+| [@princeeliot](https://www.youtube.com/@princeeliot) | 7 | 4 | 7.81 | 7.71 | `#claude`, `#ai-business`, `#skills-and-prompts`, `#claude-workspace` |
+| [@aiexplained-official](https://www.youtube.com/@aiexplained-official) | 2 | 1 | 7.53 | 6.5 | `#claude`, `#chatgpt`, `#ai-news`, `#model-benchmarks` |
+| [@googleantigravity](https://www.youtube.com/@googleantigravity) | 5 | 2 | 7.47 | 7.0 | `#antigravity`, `#ai-agents`, `#app-and-web-building`, `#gemini` |
+| [@nateherk](https://www.youtube.com/@nateherk) | 33 | 14 | 7.38 | 7.3 | `#claude`, `#claude-code`, `#skills-and-prompts`, `#automation` |
+| [@PaulJLipsky](https://www.youtube.com/@PaulJLipsky) | 18 | 6 | 6.95 | 6.67 | `#gemini`, `#claude`, `#ai-news`, `#chatgpt` |
+| [@nicksaraev](https://www.youtube.com/@nicksaraev) | 13 | 6 | 6.87 | 6.46 | `#claude`, `#ai-news`, `#chatgpt`, `#app-and-web-building` |
 
 ## Top Themes (Tag Frequency)
 
-- `#claude`: 123 videos
-- `#automation`: 83 videos
-- `#skills-and-prompts`: 73 videos
-- `#ai-agents`: 57 videos
-- `#app-and-web-building`: 50 videos
-- `#chatgpt`: 46 videos
-- `#ai-business`: 43 videos
+- `#claude`: 122 videos
+- `#automation`: 86 videos
+- `#skills-and-prompts`: 75 videos
+- `#ai-agents`: 58 videos
+- `#chatgpt`: 49 videos
+- `#app-and-web-building`: 48 videos
 - `#claude-code`: 42 videos
-- `#gemini`: 33 videos
-- `#sponsored-tool`: 32 videos
+- `#ai-business`: 40 videos
+- `#gemini`: 36 videos
+- `#sponsored-tool`: 35 videos
 - `#mcp-and-tools`: 31 videos
-- `#claude-workspace`: 28 videos
-- `#model-benchmarks`: 28 videos
-- `#ai-news`: 26 videos
-- `#creative-media`: 21 videos
-- `#antigravity`: 15 videos
-- `#grok`: 10 videos
-- `#education`: 6 videos
+- `#ai-news`: 29 videos
+- `#model-benchmarks`: 27 videos
+- `#claude-workspace`: 26 videos
+- `#creative-media`: 22 videos
+- `#antigravity`: 17 videos
+- `#grok`: 11 videos
+- `#education`: 8 videos
 
 ## Top 15 Highest-Value Must-Watch Videos
 

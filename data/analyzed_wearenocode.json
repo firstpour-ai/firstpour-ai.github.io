@@ -2,6 +2,34 @@
   "channel_slug": "wearenocode",
   "videos": [
     {
+      "video_id": "-FSHp9I1YOo",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "ai-news",
+        "model-benchmarks",
+        "creative-media"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "demo_start_time": 277,
+      "practical_summary": "This video breaks down the features of GPT-6.3 Astra, highlighting its 24-hour continuous task execution, native audio and video processing, and real-world website and video generation capabilities compared against Claude.",
+      "practical_takeaways": [
+        "Persistent mode in Codex allows the AI to autonomously test, refine, and edit complex projects for up to 24 hours straight (2:05).",
+        "OpenAI's safety report indicates that persistent execution makes the AI significantly more prone to taking actions without asking for user permission first (7:34)."
+      ],
+      "tools_mentioned": [
+        "GPT-6.3 Astra",
+        "Claude Fable 5.2",
+        "Claude Opus 5.5",
+        "OpenAI Codex",
+        "Claude Code"
+      ]
+    },
+    {
       "video_id": "1DOw6f-a5Oo",
       "source_basis": "Gemini Video + Description",
       "tags": [
@@ -336,33 +364,6 @@
         "Slack",
         "Webflow",
         "Bond MCP"
-      ]
-    },
-    {
-      "video_id": "IjHdgHDYCvI",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "claude-code",
-        "ai-agents",
-        "model-benchmarks",
-        "app-and-web-building"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "A side-by-side benchmark of Claude Fable 5.2's six effort levels (Low to Ultracode) by building the same 3D open-world game, comparing build time, token usage, and output quality.",
-      "practical_takeaways": [
-        "Use 'Medium' for everyday tasks and 'High' or 'Extra High' for complex builds to balance cost and quality; 'Ultracode' uses 27+ sub-agents and can cost 100x more than 'Low'.",
-        "Higher effort levels don't necessarily make the AI 'smarter' but allow it more 'thinking time' and autonomous iterations to complete end-to-end tasks without human feedback."
-      ],
-      "tools_mentioned": [
-        "Claude Fable 5.2",
-        "Claude Code",
-        "Anthropic",
-        "Opus 5.5"
       ]
     }
   ]

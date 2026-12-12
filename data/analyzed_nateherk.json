@@ -2,6 +2,36 @@
   "channel_slug": "nateherk",
   "videos": [
     {
+      "video_id": "c8Y0PckYY-s",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "creative-media",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 144,
+      "practical_summary": "Nate Herk reviews OpenAI's GPT-6.3 Astra, demonstrating its ability to audit business data, create 3D assets, and build websites with high efficiency and lower costs.",
+      "practical_takeaways": [
+        "Enable 'Persistent Mode' to give the AI more time to think through complex requests, which helps it catch subtle errors in business logic or code (2:22).",
+        "Use the AI as a creative director by connecting it to tools like Higgsfield for video generation or Blender for 3D modeling to produce professional-grade marketing assets (4:22)."
+      ],
+      "tools_mentioned": [
+        "GPT-6.3 Astra",
+        "Codex",
+        "Higgsfield",
+        "Blender",
+        "Scrollcraft",
+        "Glaido"
+      ]
+    },
+    {
       "video_id": "tDE2FVehUw4",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

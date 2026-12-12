@@ -2,6 +2,32 @@
   "channel_slug": "BenAI92",
   "videos": [
     {
+      "video_id": "7xobCdCPdlU",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-code",
+        "ai-agents",
+        "automation",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 478,
+      "practical_summary": "This guide explains how to turn Claude into a 'Chief of Staff' using its new Projects feature, allowing it to manage complex workflows and run tasks automatically in the background even when your computer is closed.",
+      "practical_takeaways": [
+        "Use the 'Manager Agent' to oversee multiple related tasks at once—like planning a marketing campaign—while keeping all the information synced in one place (9:02).",
+        "Create 'Scheduled Tasks' that work while you sleep, such as gathering daily industry news or summarizing your inbox, and present them in a custom dashboard (14:24)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "video_id": "s5QNBNHzFEw",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

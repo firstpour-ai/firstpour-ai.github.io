@@ -211,29 +211,6 @@
         "Cloudflare",
         "Browser Use"
       ]
-    },
-    {
-      "video_id": "QCSavlDtZOE",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "model-benchmarks",
-        "claude-workspace"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "No-hype evaluation of Claude Fable 5.2 compared against Opus 5.5 across 7 real business/creative use cases, showing where the heavier Fable 5.2 model justifies its higher cost and where Opus 5.5 remains the smarter daily default.",
-      "practical_takeaways": [
-        "Reserve Fable 5.2 for the hardest reasoning/creative tasks where Opus 5.5 falls short.",
-        "Keep Opus 5.5 for routine knowledge work to protect usage limits and speed."
-      ],
-      "tools_mentioned": [
-        "Claude Fable 5.2",
-        "Claude Opus 5.5"
-      ]
     }
   ]
 }

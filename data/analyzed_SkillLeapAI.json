@@ -2,6 +2,38 @@
   "channel_slug": "SkillLeapAI",
   "videos": [
     {
+      "video_id": "Ov1u-C2TuF4",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "skills-and-prompts",
+        "automation",
+        "app-and-web-building",
+        "education"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 72,
+      "practical_summary": "This video demonstrates how to use Google's Gemini 4 Neon model for advanced workflows, including turning hand-drawn sketches into functional apps and analyzing thousands of pages of documents at once.",
+      "practical_takeaways": [
+        "Manually select the 'Neon' model and set the 'Thinking Level' to High to ensure the AI uses its most advanced reasoning for complex tasks (2:38).",
+        "Use the 'Task' tab to create recurring automated workflows, such as having the AI search YouTube and update a Google Sheet every Monday morning (12:48)."
+      ],
+      "tools_mentioned": [
+        "Gemini 4 Neon",
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Carbon",
+        "Google Workspace",
+        "Google Sheets",
+        "Google Slides",
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
       "video_id": "DoSaw2QZS-I",
       "source_basis": "Gemini Video + Description",
       "tags": [

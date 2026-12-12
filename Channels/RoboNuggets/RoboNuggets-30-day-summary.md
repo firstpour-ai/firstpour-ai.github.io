@@ -1,15 +1,15 @@
 # @RoboNuggets (Jay E | RoboNuggets) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-11 to 2026-12-11 (30 days)
-- **Videos Analyzed:** 9 *(skipped 14 Shorts <= 90s)*
-- **Average Usefulness Score:** 8.56 / 10 | **Must-Watch (8–10):** 6
-- **Top Tags:** `#claude`, `#claude-code`, `#skills-and-prompts`, `#claude-workspace`, `#app-and-web-building`
+- **Window:** 2026-11-12 to 2026-12-12 (30 days)
+- **Videos Analyzed:** 8 *(skipped 17 Shorts <= 90s)*
+- **Average Usefulness Score:** 8.75 / 10 | **Must-Watch (8–10):** 6
+- **Top Tags:** `#claude`, `#claude-code`, `#skills-and-prompts`, `#app-and-web-building`, `#automation`
 
 ---
 
 ## [Anthropic Just Launched Claude EXPLORE (All You Need to Know in 3 Mins)](https://www.youtube.com/watch?v=W3vSpFSgNcA)
 **Score:** 6/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-09 · **Duration:** 3m 48s · **Views:** 103,642 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-09 · **Duration:** 3m 48s · **Views:** 117,259 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#ai-news` `#ai-business`
 
 **Practical Summary:** Anthropic has introduced Claude Explore and public profiles, letting organization teams share custom internal tools and user profiles directly within their workspaces.
@@ -24,7 +24,7 @@
 
 ## [People are Doing Crazy Things with Claude (12 Examples)](https://www.youtube.com/watch?v=XGyc4Q7wAVE)
 **Score:** 9/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-08 · **Duration:** 10m 07s · **Views:** 252,137 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-08 · **Duration:** 10m 07s · **Views:** 275,368 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#app-and-web-building` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** This video showcases 12 creative real-world applications built using Claude, ranging from custom smart TV operating systems and 3D home mockups to Wi-Fi troubleshooting and personal data privacy analysis.
@@ -39,7 +39,7 @@
 
 ## [The NEW Claude Apps is Unreal for Custom Software (Master it in 13 mins)](https://www.youtube.com/watch?v=at053oNEsgc)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-04 · **Duration:** 13m 04s · **Views:** 110,812 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-04 · **Duration:** 13m 04s · **Views:** 112,494 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#antigravity` `#app-and-web-building` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Learn how to turn Claude chat artifacts into standalone desktop programs and transition them into fully independent web or desktop software to avoid platform lock-in.
@@ -54,7 +54,7 @@
 
 ## [Build your FIRST AI Agent with Claude (in 5 mins)](https://www.youtube.com/watch?v=7cX9Jqgi7_I)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-26 · **Duration:** 5m 47s · **Views:** 282,562 · **Basis:** Transcript + Chapters + Description  
+**Date:** 2026-11-26 · **Duration:** 5m 47s · **Views:** 299,077 · **Basis:** Transcript + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#ai-agents` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Turn Claude into your personal assistant that manages your to-do list and runs tasks automatically. You'll learn how to set up a home for your AI on your computer and even control it from your phone.
@@ -69,7 +69,7 @@
 
 ## [Anthropic Just Revealed the NEW Rules of Claude Code (Master it in 11mins)](https://www.youtube.com/watch?v=nT_oMAIZ3P4)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 3/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-24 · **Duration:** 11m 50s · **Views:** 129,660 · **Basis:** Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 11m 50s · **Views:** 129,921 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#skills-and-prompts`
 
 **Practical Summary:** Distills Anthropic's updated Claude Code best practices (from Lydia Hallie's engineering talk) into five operational habits: steering the model, knowing when to auto-approve vs. deny risky actions, verifying outputs systematically, and structuring fresh sessions.
@@ -84,7 +84,7 @@
 
 ## [Anthropic's Engineers Stopped Building AI Agents (Here's What They Build Instead)](https://www.youtube.com/watch?v=IMSYKloMFrE)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-23 · **Duration:** 16m 34s · **Views:** 1,510,922 · **Basis:** Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 16m 34s · **Views:** 1,529,140 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#skills-and-prompts` `#ai-agents`
 
 **Practical Summary:** Discover why experts are moving away from complex, one-off AI setups in favor of simple, reusable 'skills.' This video explains how to turn your repetitive daily tasks into a library of automated actions.
@@ -99,7 +99,7 @@
 
 ## [Anthropic Just Dropped 7 MASSIVE Claude Features (Master them in 15 mins)](https://www.youtube.com/watch?v=OMfU5iq8Eik)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-22 · **Duration:** 15m 24s · **Views:** 943,243 · **Basis:** Chapters + Description  
+**Date:** 2026-11-22 · **Duration:** 15m 24s · **Views:** 944,821 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#mcp-and-tools` `#app-and-web-building`
 
 **Practical Summary:** Hands-on walkthrough of 7 new Claude workspace capabilities—Meets, Whiteboards, Sheets, Data, Interactive Connectors, Themes, and Advisor—showing practical prompts to run spreadsheets, visual strategy boards, and connected workflows directly inside Claude.
@@ -114,7 +114,7 @@
 
 ## [Anthropic Just Shipped Claude's BIGGEST Harness Change Yet (Code Mode)](https://www.youtube.com/watch?v=Qf0EzOEall8)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-20 · **Duration:** 11m 19s · **Views:** 124,396 · **Basis:** Chapters + Description  
+**Date:** 2026-11-20 · **Duration:** 11m 19s · **Views:** 124,478 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#mcp-and-tools` `#model-benchmarks`
 
 **Practical Summary:** Learn about a new feature that lets Claude work faster and more efficiently by grouping several tasks together. This 'Code Mode' helps the AI handle complex tool connections while saving you money on usage costs.
@@ -124,20 +124,5 @@
 - Check the performance results in the video to see if this faster mode is right for your specific tasks.
 
 **Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=Qf0EzOEall8&t=0s) · [1:18 Where Code Mode came from](https://www.youtube.com/watch?v=Qf0EzOEall8&t=78s) · [1:54 What Code Mode is, explained simply](https://www.youtube.com/watch?v=Qf0EzOEall8&t=114s) · [3:55 Cloudflare's version of Code Mode](https://www.youtube.com/watch?v=Qf0EzOEall8&t=235s) · [5:48 How Claude Code's version is different](https://www.youtube.com/watch?v=Qf0EzOEall8&t=348s) · [6:17 How to turn on Code Mode](https://www.youtube.com/watch?v=Qf0EzOEall8&t=377s) · [7:24 My own test: Code Mode on vs off](https://www.youtube.com/watch?v=Qf0EzOEall8&t=444s) · [7:58 What Anthropic, Datadog and Browser Use found](https://www.youtube.com/watch?v=Qf0EzOEall8&t=478s) · [9:02 Should you use it?](https://www.youtube.com/watch?v=Qf0EzOEall8&t=542s) · [9:45 Where Claude Code is heading](https://www.youtube.com/watch?v=Qf0EzOEall8&t=585s)
-
----
-
-## [The NEW Claude Fable 5.2 - No Hype Tests and 7 Great Use Cases](https://www.youtube.com/watch?v=QCSavlDtZOE)
-**Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-12 · **Duration:** 17m 12s · **Views:** 50,311 · **Basis:** Chapters + Description  
-**Tags:** `#claude` `#model-benchmarks` `#claude-workspace`
-
-**Practical Summary:** No-hype evaluation of Claude Fable 5.2 compared against Opus 5.5 across 7 real business/creative use cases, showing where the heavier Fable 5.2 model justifies its higher cost and where Opus 5.5 remains the smarter daily default.
-
-**Key Takeaways:**
-- Reserve Fable 5.2 for the hardest reasoning/creative tasks where Opus 5.5 falls short.
-- Keep Opus 5.5 for routine knowledge work to protect usage limits and speed.
-
-**Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=QCSavlDtZOE&t=0s) · [1:07 Context](https://www.youtube.com/watch?v=QCSavlDtZOE&t=67s) · [2:42 Free Guide](https://www.youtube.com/watch?v=QCSavlDtZOE&t=162s) · [2:52 Use Case 1](https://www.youtube.com/watch?v=QCSavlDtZOE&t=172s) · [6:57 Use Case 2](https://www.youtube.com/watch?v=QCSavlDtZOE&t=417s) · [8:35 Use Case 3](https://www.youtube.com/watch?v=QCSavlDtZOE&t=515s) · [10:38 Use Case 4](https://www.youtube.com/watch?v=QCSavlDtZOE&t=638s) · [11:45 Use Case 5](https://www.youtube.com/watch?v=QCSavlDtZOE&t=705s) · [13:17 Use Case 6](https://www.youtube.com/watch?v=QCSavlDtZOE&t=797s) · [15:06 Use Case 7](https://www.youtube.com/watch?v=QCSavlDtZOE&t=906s)
 
 ---

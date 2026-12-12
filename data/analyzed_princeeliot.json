@@ -172,33 +172,6 @@
         "Claude",
         "Grok Bot"
       ]
-    },
-    {
-      "video_id": "LiGVnlShHBc",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "claude-workspace",
-        "ai-business",
-        "app-and-web-building"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "27-minute end-to-end client pitch build entirely inside Claude's new native suite—live search dashboard in Claude Data, brand design system, keyword research in Claude Sheets, pitch deck in Claude Slides, written proposal in Claude Docs, and strategy diagram on a Claude Whiteboard.",
-      "practical_takeaways": [
-        "Eliminate app-switching for client pitches by chaining Data, Design Systems, Sheets, Slides, Docs, and Whiteboards inside one Claude workspace.",
-        "Use the free prompt vault to replicate the 6-artifact client pitch flow."
-      ],
-      "tools_mentioned": [
-        "Claude Data",
-        "Claude Sheets",
-        "Claude Slides",
-        "Claude Docs",
-        "Claude Whiteboards"
-      ]
     }
   ]
 }
