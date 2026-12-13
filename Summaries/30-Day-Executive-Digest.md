@@ -1,6 +1,6 @@
 # YT-AI 30-Day Executive Digest
 
-- **Generated:** 2026-12-13 15:59
+- **Generated:** 2026-12-13 22:56
 - **Coverage:** 2026-11-13 to 2026-12-13 across 17 channels
 - **Total Full-Length Videos:** 163 | **Must-Watch (8–10):** 114
 
@@ -109,17 +109,17 @@ Learn how to create custom 'Skills' in Google Gemini to automate repetitive task
 
 This video explains the urgent industry-wide shift to 'post-quantum' encryption triggered by AI advancements and provides a clear checklist for protecting your personal and business data.
 
-### 13. [How to Use Google Antigravity Step by Step (It Builds More Than Apps)](https://www.youtube.com/watch?v=stp5ht7GHac) — **10/10**
+### 13. [15 Mind Blowing Ways to Use Claude in 2027](https://www.youtube.com/watch?v=8ccw0DznyRQ) — **10/10**
+**@nateherk** · 2026-12-13 · 14m 54s · `#claude`, `#claude-code`, `#automation`, `#skills-and-prompts`, `#sponsored-tool` *(Basis: Gemini Video + Chapters + Description)*
+
+This guide walks through 15 practical ways to use Claude AI to solve real-world problems, including technical troubleshooting, financial negotiations, and custom app building.
+
+### 14. [How to Use Google Antigravity Step by Step (It Builds More Than Apps)](https://www.youtube.com/watch?v=stp5ht7GHac) — **10/10**
 **@TeachersTech** · 2026-11-30 · 17m 09s · `#gemini`, `#antigravity`, `#app-and-web-building`, `#automation` *(Basis: Gemini Video + Chapters + Description)*
 
 Learn how to use Google Antigravity to build apps, browser games, and 3D-printable models entirely on your computer using plain-English instructions.
 
-### 14. [Google Antigravity Livestream: Building automations](https://www.youtube.com/watch?v=Rv5Cf260MzY) — **10/10**
+### 15. [Google Antigravity Livestream: Building automations](https://www.youtube.com/watch?v=Rv5Cf260MzY) — **10/10**
 **@googleantigravity** · 2026-12-03 · 1h 03m · `#gemini`, `#antigravity`, `#ai-agents`, `#automation`, `#app-and-web-building` *(Basis: Gemini Video + Description)*
 
 The Google Antigravity developer team walks through recent platform updates, demonstrating how to configure model orchestration, set up multi-agent workflows using the Swarm feature, and customize UI themes and appearance settings.
-
-### 15. [How to Put Claude Code on a VPS in 10 Minutes](https://www.youtube.com/watch?v=DMdqpLr2DlQ) — **10/10**
-**@nateherk** · 2026-11-19 · 10m 37s · `#claude`, `#claude-code`, `#automation`, `#mcp-and-tools` *(Basis: Chapters + Description)*
-
-10.5-minute exact step-by-step deployment guide to run Claude Code 24/7 on a Hostinger VPS and control your whole AI OS remotely via a locked-down Telegram bot (installing bun/tmux, reboot persistence, and 400k auto-compact).

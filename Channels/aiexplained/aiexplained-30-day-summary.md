@@ -9,7 +9,7 @@
 
 ## [The NSA Steps In, as US Govt Grasps Seriousness of AI](https://www.youtube.com/watch?v=S402tNrNeg4)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-12-07 · **Duration:** 23m 04s · **Views:** 136,315 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-07 · **Duration:** 23m 04s · **Views:** 137,109 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#ai-news` `#model-benchmarks`
 
 **Practical Summary:** An in-depth analysis of recent U.S. government interventions in advanced AI research alongside safety proposals from major AI labs like OpenAI and Anthropic.
@@ -24,7 +24,7 @@
 
 ## [Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story](https://www.youtube.com/watch?v=KGA7B_c_S4s)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 30m 42s · **Views:** 160,302 · **Basis:** Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 30m 42s · **Views:** 160,436 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#model-benchmarks` `#ai-news`
 
 **Practical Summary:** 31-minute data-backed analysis of GPT-6.2 Astra, Gemini 4 Carbon/Neon, Anthropic's IPO context, how much AI is actually accelerating AI R&D, and why newer frontier models are becoming harder to monitor.
