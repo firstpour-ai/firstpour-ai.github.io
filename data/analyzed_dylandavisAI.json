@@ -2,6 +2,32 @@
   "channel_slug": "dylandavisAI",
   "videos": [
     {
+      "video_id": "av0UnrN2cGA",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "claude-workspace",
+        "ai-agents",
+        "skills-and-prompts",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 240,
+      "practical_summary": "This video explains Claude's new 'Projects' feature, which transforms static folders into active 'coordinators' that manage multiple sub-tasks to keep the AI from getting confused during long projects.",
+      "practical_takeaways": [
+        "Learn how to migrate old Claude projects to the new coordinator system to maintain AI performance and prevent 'forgetting' in long threads (4:08).",
+        "Use the 'Where, How, When' framework to decide if you need a Project (where work lives), a Skill (how to do it), or a Scheduled Task (when to run it) (13:46)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "video_id": "R4csYE7LVZM",
       "source_basis": "Gemini Video + Description",
       "tags": [
@@ -416,32 +442,6 @@
       "tools_mentioned": [
         "ChatGPT",
         "Claude"
-      ]
-    },
-    {
-      "video_id": "0SsMF-kepFM",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "skills-and-prompts",
-        "model-benchmarks",
-        "ai-business"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "Learn a cost-effective workflow for Claude by starting with Opus 5.5 at medium effort for 90% of tasks, only escalating to Fable 5.2 for high-stakes verification or after repeated failures.",
-      "practical_takeaways": [
-        "Start all knowledge work with Opus 5.5 at Medium effort; only increase to High if the output falls short before switching models (4:21).",
-        "Use Fable 5.2 primarily as a 'checker' for high-stakes legal or financial tasks by feeding it Opus's output in a fresh chat to avoid context bias (7:30)."
-      ],
-      "tools_mentioned": [
-        "Claude Fable 5.2",
-        "Claude Opus 5.5",
-        "Claude Sonnet 5.5",
-        "Claude Haiku 5.5"
       ]
     }
   ]

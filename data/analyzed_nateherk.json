@@ -2,6 +2,37 @@
   "channel_slug": "nateherk",
   "videos": [
     {
+      "video_id": "8ccw0DznyRQ",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-code",
+        "automation",
+        "skills-and-prompts",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 28,
+      "practical_summary": "This guide walks through 15 practical ways to use Claude AI to solve real-world problems, including technical troubleshooting, financial negotiations, and custom app building.",
+      "practical_takeaways": [
+        "Boost your internet speed by asking Claude to run a diagnostic on your router settings and Wi-Fi channels (0:56).",
+        "Save money on car repairs by using Claude to read data from a cheap plug-in car scanner to identify specific mechanical issues (7:29)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Code",
+        "Clay",
+        "Ghidra",
+        "TestDisk",
+        "PhotoRec",
+        "Expo"
+      ]
+    },
+    {
       "video_id": "c8Y0PckYY-s",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

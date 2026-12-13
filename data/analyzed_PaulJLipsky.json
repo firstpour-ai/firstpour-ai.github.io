@@ -435,63 +435,6 @@
         "Claude",
         "ChatGPT"
       ]
-    },
-    {
-      "video_id": "nTXUndFOTCw",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "ai-news",
-        "model-benchmarks",
-        "claude-workspace",
-        "google-gemini"
-      ],
-      "rubric": {
-        "actionability": 1,
-        "signal": 2,
-        "demo_proof": 1,
-        "shelf_life": 1
-      },
-      "practical_summary": "Stay updated with the latest AI news, including tips on choosing the right AI model for your needs and a look at the new Claude Office Suite. This weekly roundup covers everything from business tools to AI on your Apple Watch.",
-      "practical_takeaways": [
-        "Skip to 6:48 for advice on picking the best AI model and 10:54 for tips on using the Claude Office Suite."
-      ],
-      "tools_mentioned": [
-        "Claude Fable 5.2",
-        "Gemini 4 Carbon",
-        "Gemini 4 Hydrogen",
-        "Kortex MCP",
-        "Grok Bot"
-      ]
-    },
-    {
-      "video_id": "bm8x0hopWTU",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "model-benchmarks",
-        "ai-news",
-        "creative-media",
-        "app-and-web-building"
-      ],
-      "rubric": {
-        "actionability": 1,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "An overview of Google's Gemini 4 Hydrogen model release, breaking down its positioning as a fast daily driver alongside pricing, benchmarks, and creative testing examples.",
-      "practical_takeaways": [
-        "Gemini 4 Hydrogen serves as a cost-effective daily driver model at $1.50/M input and $7.50/M output tokens, ideal for fast iteration and everyday admin tasks (2:45).",
-        "Demonstrated capabilities include generating lightweight 3D web browser games in 15 minutes and drafting styled animations for fast concept prototyping (3:30)."
-      ],
-      "tools_mentioned": [
-        "Gemini 4 Hydrogen",
-        "Gemini 4 Carbon",
-        "Gemini 3.8 Flash",
-        "Claude 3.5 Sonnet",
-        "GPT-4.1 Terra",
-        "Google AI Studio",
-        "Google Antigravity"
-      ]
     }
   ]
 }

@@ -2,6 +2,32 @@
   "channel_slug": "nicksaraev",
   "videos": [
     {
+      "video_id": "C0xtVzL2gpw",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "creative-media",
+        "ai-news",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": null,
+      "practical_summary": "This video showcases a high-fidelity 3D environment called 'Afterlight' built using GPT-6.3 Astra, demonstrating how AI can now generate complex code for AAA-quality graphics that run directly in a web browser.",
+      "practical_takeaways": [
+        "AI can now handle advanced technical tasks like creating realistic water reflections and complex lighting effects for web-based games (3:52).",
+        "The demo highlights how specific visual tricks, such as a 'body cam' perspective and dynamic sunlight, are used to make AI-generated worlds feel more immersive (1:55)."
+      ],
+      "tools_mentioned": [
+        "GPT-6.3 Astra",
+        "three.js",
+        "ChatGPT.site"
+      ]
+    },
+    {
       "video_id": "DmQOx8Hm9FA",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
@@ -299,29 +325,6 @@
       ],
       "tools_mentioned": [
         "AI Agents"
-      ]
-    },
-    {
-      "video_id": "PvhjesKPASs",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "ai-news",
-        "ai-business"
-      ],
-      "rubric": {
-        "actionability": 1,
-        "signal": 2,
-        "demo_proof": 0,
-        "shelf_life": 0
-      },
-      "practical_summary": "7-minute market reaction to NVIDIA leadership news and predictions on custom silicon vs. frontier labs.",
-      "practical_takeaways": [
-        "Macro industry commentary; skip if looking for hands-on workflows."
-      ],
-      "tools_mentioned": [
-        "NVIDIA",
-        "Anthropic",
-        "OpenAI"
       ]
     }
   ]

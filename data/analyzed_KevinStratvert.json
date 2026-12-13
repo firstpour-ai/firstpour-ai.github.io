@@ -300,33 +300,6 @@
         "Blender",
         "Model Context Protocol (MCP)"
       ]
-    },
-    {
-      "video_id": "WAdkVxs-O4Y",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "ai-news",
-        "ai-business",
-        "education"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "demo_start_time": 54,
-      "practical_summary": "This video explains how the massive demand for AI data centers is driving up the cost of computer parts like memory and storage, making laptops more expensive or less powerful for the same price.",
-      "practical_takeaways": [
-        "AI companies are outbidding laptop makers for memory chips, causing a supply squeeze that raises prices for everyday consumers (1:43).",
-        "When buying a new machine, check if the memory can be upgraded later, as many modern laptops have parts permanently attached to the board (6:28)."
-      ],
-      "tools_mentioned": [
-        "Apple MacBook Air",
-        "ChatGPT",
-        "M4 Chip",
-        "M5 Chip"
-      ]
     }
   ]
 }

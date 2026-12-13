@@ -287,37 +287,6 @@
         "Claude 5.2 Fable",
         "Anthropic"
       ]
-    },
-    {
-      "video_id": "vyhzL1tW7rE",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "automation",
-        "mcp-and-tools",
-        "app-and-web-building",
-        "sponsored-tool"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "An overview of Anthropic's new features including Claude Sheets, Claude Whiteboards, Claude Data dashboards, artifact folders, and interactive connectors.",
-      "practical_takeaways": [
-        "(1:04) Learn how to create and manage spreadsheets directly inside Claude using Claude Sheets.",
-        "(4:09) Use Claude Whiteboards for visual brainstorming and organizing ideas on an infinite canvas."
-      ],
-      "tools_mentioned": [
-        "Claude",
-        "Claude Sheets",
-        "Claude Whiteboards",
-        "Claude Data",
-        "Notion",
-        "Adobe",
-        "HubSpot",
-        "Stripe"
-      ]
     }
   ]
 }

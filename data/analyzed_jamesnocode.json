@@ -193,31 +193,6 @@
         "Firebase",
         "GitHub"
       ]
-    },
-    {
-      "video_id": "WY5-O853Xsg",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "model-benchmarks",
-        "app-and-web-building"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "17.5-minute 3-round head-to-head test (build, rule change, bug fix) comparing free coding models inside OpenCode—DeepSeek, GLM, Beam, and MiMo—with a clear podium ranking.",
-      "practical_takeaways": [
-        "Use the Round 2/3 scores (7:33–14:31) to pick the best free/low-cost fallback model for editing existing codebases."
-      ],
-      "tools_mentioned": [
-        "OpenCode",
-        "DeepSeek",
-        "GLM",
-        "Beam",
-        "MiMo"
-      ]
     }
   ]
 }

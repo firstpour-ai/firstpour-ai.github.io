@@ -192,34 +192,6 @@
         "Claude Data",
         "Claude Slides"
       ]
-    },
-    {
-      "video_id": "B3KSjklvg-I",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "app-and-web-building",
-        "claude-code",
-        "skills-and-prompts",
-        "creative-media"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "demo_start_time": 37,
-      "practical_summary": "Explore 10 practical projects built using Claude Fable 5.2, ranging from interactive 3D web applications and desktop apps to 3D-printable files. Learn how to structure detailed prompts for complex web artifacts and leverage Claude Code for automated deployment.",
-      "practical_takeaways": [
-        "Build interactive 3D websites and desktop applications by framing detailed structural and visual prompts in Claude Code (1:41).",
-        "Generate 3D-printable STL files and interactive 3D learning courses directly inside Claude artifacts using targeted prompts (8:10)."
-      ],
-      "tools_mentioned": [
-        "Claude Fable 5.2",
-        "Claude Code",
-        "Unreal Engine",
-        "Cloudflare"
-      ]
     }
   ]
 }

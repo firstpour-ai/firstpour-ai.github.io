@@ -105,32 +105,6 @@
         "Google Antigravity",
         "Gemini"
       ]
-    },
-    {
-      "video_id": "3tacaSEZM9M",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "ai-agents",
-        "app-and-web-building",
-        "antigravity"
-      ],
-      "rubric": {
-        "actionability": 1,
-        "signal": 2,
-        "demo_proof": 1,
-        "shelf_life": 1
-      },
-      "demo_start_time": 45,
-      "practical_summary": "This video demonstrates how the Antigravity platform uses two specialized AI agents—one for triaging bug reports and another for implementing code fixes—to automate software maintenance. It highlights how different AI models can be assigned specific roles to handle high-volume issue tracking and complex code refactoring.",
-      "practical_takeaways": [
-        "Use a dedicated 'triaging agent' (powered by the Hydrogen model) to automatically analyze, categorize, and ask clarifying questions about incoming software issues.",
-        "Use a 'coding agent' (powered by the Carbon or Hydrogen models) to autonomously execute code changes, run tests, and build features based on triaged feedback."
-      ],
-      "tools_mentioned": [
-        "Google Antigravity",
-        "Gemini 4 Hydrogen",
-        "Gemini 4 Carbon"
-      ]
     }
   ]
 }
