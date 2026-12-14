@@ -2,6 +2,38 @@
   "channel_slug": "jamesnocode",
   "videos": [
     {
+      "video_id": "oqb13pW_3pc",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "app-and-web-building",
+        "automation",
+        "mcp-and-tools"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": null,
+      "practical_summary": "Learn how to build a fully functional ride-sharing web app from scratch using OpenCode and Supabase, utilizing advanced features like geospatial database queries, real-time vehicle tracking, and automated cron jobs.",
+      "practical_takeaways": [
+        "Connect your AI coding assistant directly to Supabase using a Model Context Protocol (MCP) server for secure database management (15:03)",
+        "Implement geospatial mapping features using PostGIS and Leaflet to find nearest drivers and calculate fares (17:59)",
+        "Set up role-based security policies and real-time event broadcasting so riders see vehicles move live on the map (16:78)"
+      ],
+      "tools_mentioned": [
+        "Supabase",
+        "OpenCode",
+        "ChatGPT",
+        "Claude",
+        "Vercel",
+        "PostgreSQL",
+        "PostGIS",
+        "Leaflet"
+      ]
+    },
+    {
       "video_id": "q6u-oFuCa7A",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

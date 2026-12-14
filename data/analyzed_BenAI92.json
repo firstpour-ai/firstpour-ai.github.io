@@ -258,35 +258,6 @@
         "Google Calendar",
         "Baalda"
       ]
-    },
-    {
-      "video_id": "_ioUbQftxBc",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "claude-code",
-        "skills-and-prompts",
-        "automation",
-        "mcp-and-tools"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "This guide helps you pick the right Claude model and 'effort level' to get the best results while keeping costs low. It also explains why switching models in the middle of a chat can cause the AI to lose its train of thought.",
-      "practical_takeaways": [
-        "Choose a model based on what it needs to know and use the 'effort dial' to make it think harder rather than just switching to a more expensive model (00:56).",
-        "Avoid changing models during a long chat to keep the AI from forgetting its progress; instead, start a fresh chat with a summary of the work (13:39)."
-      ],
-      "tools_mentioned": [
-        "Claude Code",
-        "Claude 5.5 Opus",
-        "Claude 5.5 Sonnet",
-        "Claude 5.5 Haiku",
-        "Claude 5.2 Fable",
-        "Anthropic"
-      ]
     }
   ]
 }

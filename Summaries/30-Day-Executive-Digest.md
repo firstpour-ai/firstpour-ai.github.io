@@ -1,43 +1,43 @@
 # YT-AI 30-Day Executive Digest
 
-- **Generated:** 2026-12-13 22:56
-- **Coverage:** 2026-11-13 to 2026-12-13 across 17 channels
-- **Total Full-Length Videos:** 163 | **Must-Watch (8–10):** 114
+- **Generated:** 2026-12-14 15:50
+- **Coverage:** 2026-11-14 to 2026-12-14 across 17 channels
+- **Total Full-Length Videos:** 165 | **Must-Watch (8–10):** 115
 
 ## Channel Comparison
 
 | Channel | Videos | Must-Watch (8–10) | Weighted | Avg Score | Primary Focus Tags |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| [@BenAI92](https://www.youtube.com/@BenAI92) | 10 | 10 | 8.87 | 9.3 | `#claude`, `#automation`, `#skills-and-prompts`, `#claude-code` |
-| [@dylandavisAI](https://www.youtube.com/@dylandavisAI) | 17 | 17 | 8.77 | 9.0 | `#claude`, `#skills-and-prompts`, `#chatgpt`, `#automation` |
-| [@jamesnocode](https://www.youtube.com/@jamesnocode) | 7 | 7 | 8.67 | 9.14 | `#app-and-web-building`, `#automation`, `#ai-agents`, `#mcp-and-tools` |
+| [@BenAI92](https://www.youtube.com/@BenAI92) | 9 | 9 | 8.86 | 9.33 | `#claude`, `#automation`, `#skills-and-prompts`, `#ai-agents` |
+| [@dylandavisAI](https://www.youtube.com/@dylandavisAI) | 17 | 17 | 8.78 | 9.0 | `#claude`, `#skills-and-prompts`, `#chatgpt`, `#automation` |
+| [@jamesnocode](https://www.youtube.com/@jamesnocode) | 8 | 8 | 8.77 | 9.25 | `#app-and-web-building`, `#automation`, `#mcp-and-tools`, `#chatgpt` |
+| [@simpletivity](https://www.youtube.com/@simpletivity) | 5 | 5 | 8.61 | 9.2 | `#automation`, `#gemini`, `#skills-and-prompts`, `#sponsored-tool` |
 | [@JeffSu](https://www.youtube.com/@JeffSu) | 2 | 2 | 8.58 | 10.0 | `#claude`, `#chatgpt`, `#gemini`, `#skills-and-prompts` |
-| [@KevinStratvert](https://www.youtube.com/@KevinStratvert) | 11 | 11 | 8.5 | 8.73 | `#automation`, `#sponsored-tool`, `#claude`, `#ai-agents` |
-| [@TeachersTech](https://www.youtube.com/@TeachersTech) | 7 | 6 | 8.5 | 8.86 | `#automation`, `#sponsored-tool`, `#app-and-web-building`, `#gemini` |
-| [@RoboNuggets](https://www.youtube.com/@RoboNuggets) | 8 | 6 | 8.46 | 8.75 | `#claude`, `#claude-code`, `#skills-and-prompts`, `#app-and-web-building` |
-| [@simpletivity](https://www.youtube.com/@simpletivity) | 4 | 4 | 8.45 | 9.0 | `#automation`, `#skills-and-prompts`, `#sponsored-tool`, `#gemini` |
-| [@wearenocode](https://www.youtube.com/@wearenocode) | 13 | 11 | 8.11 | 8.15 | `#claude`, `#claude-code`, `#automation`, `#mcp-and-tools` |
+| [@KevinStratvert](https://www.youtube.com/@KevinStratvert) | 11 | 11 | 8.51 | 8.73 | `#automation`, `#sponsored-tool`, `#claude`, `#ai-agents` |
+| [@TeachersTech](https://www.youtube.com/@TeachersTech) | 7 | 6 | 8.51 | 8.86 | `#automation`, `#sponsored-tool`, `#app-and-web-building`, `#gemini` |
+| [@RoboNuggets](https://www.youtube.com/@RoboNuggets) | 8 | 6 | 8.47 | 8.75 | `#claude`, `#claude-code`, `#skills-and-prompts`, `#app-and-web-building` |
 | [@EricCurts](https://www.youtube.com/@EricCurts) | 1 | 1 | 8.01 | 8.0 | `#gemini`, `#education`, `#skills-and-prompts`, `#ai-news` |
-| [@princeeliot](https://www.youtube.com/@princeeliot) | 7 | 4 | 7.83 | 7.71 | `#claude`, `#ai-business`, `#skills-and-prompts`, `#claude-workspace` |
+| [@wearenocode](https://www.youtube.com/@wearenocode) | 14 | 11 | 8.0 | 8.0 | `#claude`, `#claude-code`, `#automation`, `#ai-agents` |
+| [@princeeliot](https://www.youtube.com/@princeeliot) | 7 | 4 | 7.84 | 7.71 | `#claude`, `#ai-business`, `#skills-and-prompts`, `#claude-workspace` |
 | [@googleantigravity](https://www.youtube.com/@googleantigravity) | 4 | 2 | 7.78 | 7.5 | `#antigravity`, `#ai-agents`, `#app-and-web-building`, `#gemini` |
 | [@SkillLeapAI](https://www.youtube.com/@SkillLeapAI) | 7 | 5 | 7.75 | 7.57 | `#claude`, `#automation`, `#skills-and-prompts`, `#claude-workspace` |
 | [@aiexplained-official](https://www.youtube.com/@aiexplained-official) | 2 | 1 | 7.58 | 6.5 | `#claude`, `#chatgpt`, `#ai-news`, `#model-benchmarks` |
 | [@nateherk](https://www.youtube.com/@nateherk) | 34 | 15 | 7.46 | 7.38 | `#claude`, `#claude-code`, `#skills-and-prompts`, `#automation` |
-| [@PaulJLipsky](https://www.youtube.com/@PaulJLipsky) | 16 | 6 | 7.09 | 6.81 | `#gemini`, `#claude`, `#sponsored-tool`, `#chatgpt` |
+| [@PaulJLipsky](https://www.youtube.com/@PaulJLipsky) | 16 | 6 | 7.1 | 6.81 | `#gemini`, `#claude`, `#sponsored-tool`, `#chatgpt` |
 | [@nicksaraev](https://www.youtube.com/@nicksaraev) | 13 | 6 | 7.06 | 6.69 | `#ai-news`, `#claude`, `#app-and-web-building`, `#chatgpt` |
 
 ## Top Themes (Tag Frequency)
 
-- `#claude`: 118 videos
-- `#automation`: 87 videos
-- `#skills-and-prompts`: 75 videos
-- `#ai-agents`: 58 videos
-- `#chatgpt`: 47 videos
-- `#app-and-web-building`: 44 videos
+- `#claude`: 119 videos
+- `#automation`: 89 videos
+- `#skills-and-prompts`: 74 videos
+- `#ai-agents`: 59 videos
+- `#chatgpt`: 48 videos
+- `#app-and-web-building`: 46 videos
 - `#claude-code`: 42 videos
 - `#ai-business`: 37 videos
 - `#sponsored-tool`: 35 videos
-- `#gemini`: 33 videos
+- `#gemini`: 34 videos
 - `#mcp-and-tools`: 30 videos
 - `#claude-workspace`: 26 videos
 - `#ai-news`: 26 videos
@@ -84,35 +84,35 @@ Learn how to link Claude to the 3D design software Blender using a direct tool c
 
 15-minute zero-hype walkthrough of 8 everyday plugins and custom skills across ChatGPT, Claude, and Gemini—First-Party Data Plugin, Level Set Skill, Wispr Flow, Meeting Review Skill, FireCrawl, Excalidraw (editable diagrams), Brief Skill, and Supadata—with 3 free downloadable skills and honest caveats.
 
-### 8. [Unfortunately, Never Hitting Your Claude Limit is Too Easy](https://www.youtube.com/watch?v=H2nWsau3ItE) — **10/10**
+### 8. [15 Mind Blowing Ways to Use Claude in 2027](https://www.youtube.com/watch?v=8ccw0DznyRQ) — **10/10**
+**@nateherk** · 2026-12-13 · 14m 54s · `#claude`, `#claude-code`, `#automation`, `#skills-and-prompts`, `#sponsored-tool` *(Basis: Gemini Video + Chapters + Description)*
+
+This guide walks through 15 practical ways to use Claude AI to solve real-world problems, including technical troubleshooting, financial negotiations, and custom app building.
+
+### 9. [Unfortunately, Never Hitting Your Claude Limit is Too Easy](https://www.youtube.com/watch?v=H2nWsau3ItE) — **10/10**
 **@nateherk** · 2026-12-02 · 11m 46s · `#claude`, `#automation`, `#app-and-web-building` *(Basis: Gemini Video + Chapters + Description)*
 
 Learn five concrete tips to stop hitting your Claude usage limit, including tracking your tokens with commands like /usage, using smaller models for routine tasks, and keeping chats compact.
 
-### 9. [The NEW Claude Apps is Unreal for Custom Software (Master it in 13 mins)](https://www.youtube.com/watch?v=at053oNEsgc) — **10/10**
+### 10. [The NEW Claude Apps is Unreal for Custom Software (Master it in 13 mins)](https://www.youtube.com/watch?v=at053oNEsgc) — **10/10**
 **@RoboNuggets** · 2026-12-04 · 13m 04s · `#claude`, `#antigravity`, `#app-and-web-building`, `#skills-and-prompts`, `#automation` *(Basis: Gemini Video + Chapters + Description)*
 
 Learn how to turn Claude chat artifacts into standalone desktop programs and transition them into fully independent web or desktop software to avoid platform lock-in.
 
-### 10. [Anthropic Just Revealed How To 10x Your Claude Memory](https://www.youtube.com/watch?v=uYdbxzxRWl8) — **10/10**
+### 11. [Anthropic Just Revealed How To 10x Your Claude Memory](https://www.youtube.com/watch?v=uYdbxzxRWl8) — **10/10**
 **@BenAI92** · 2026-11-17 · 16m 16s · `#claude`, `#claude-code`, `#ai-agents`, `#skills-and-prompts`, `#automation` *(Basis: Gemini Video + Chapters + Description)*
 
 This video explains how Claude organizes its memory and introduces a custom bot setup that automatically cleans and summarizes your past chat history. It is a great way to keep your AI assistant focused and organized over time.
 
-### 11. [How to use Gemini Skills - Google AI Tutorial](https://www.youtube.com/watch?v=z5cSKYwaD4I) — **10/10**
+### 12. [How to use Gemini Skills - Google AI Tutorial](https://www.youtube.com/watch?v=z5cSKYwaD4I) — **10/10**
 **@simpletivity** · 2026-11-24 · 9m 25s · `#gemini`, `#skills-and-prompts`, `#automation` *(Basis: Gemini Video + Chapters + Description)*
 
 Learn how to create custom 'Skills' in Google Gemini to automate repetitive tasks like summarizing meeting notes or generating specific reports with consistent formatting.
 
-### 12. [AI Just Changed the Rules of the Internet.](https://www.youtube.com/watch?v=csuqL67z0iE) — **10/10**
+### 13. [AI Just Changed the Rules of the Internet.](https://www.youtube.com/watch?v=csuqL67z0iE) — **10/10**
 **@nateherk** · 2026-12-03 · 7m 47s · `#claude`, `#chatgpt`, `#ai-news`, `#skills-and-prompts`, `#education` *(Basis: Gemini Video + Chapters + Description)*
 
 This video explains the urgent industry-wide shift to 'post-quantum' encryption triggered by AI advancements and provides a clear checklist for protecting your personal and business data.
-
-### 13. [15 Mind Blowing Ways to Use Claude in 2027](https://www.youtube.com/watch?v=8ccw0DznyRQ) — **10/10**
-**@nateherk** · 2026-12-13 · 14m 54s · `#claude`, `#claude-code`, `#automation`, `#skills-and-prompts`, `#sponsored-tool` *(Basis: Gemini Video + Chapters + Description)*
-
-This guide walks through 15 practical ways to use Claude AI to solve real-world problems, including technical troubleshooting, financial negotiations, and custom app building.
 
 ### 14. [How to Use Google Antigravity Step by Step (It Builds More Than Apps)](https://www.youtube.com/watch?v=stp5ht7GHac) — **10/10**
 **@TeachersTech** · 2026-11-30 · 17m 09s · `#gemini`, `#antigravity`, `#app-and-web-building`, `#automation` *(Basis: Gemini Video + Chapters + Description)*

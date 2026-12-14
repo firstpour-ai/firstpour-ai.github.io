@@ -2,6 +2,36 @@
   "channel_slug": "wearenocode",
   "videos": [
     {
+      "video_id": "-tu8LOhwJQI",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "claude-code",
+        "ai-agents",
+        "app-and-web-building",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": null,
+      "practical_summary": "This video showcases 12 creative and advanced projects built using Claude Code, demonstrating how AI can interact with hardware, write custom software, and automate everyday tasks.",
+      "practical_takeaways": [
+        "Discover how developers are using Claude Code to build custom launchers for smart TVs (0:14) and turn AirPods into motion-tracking mice (1:01).",
+        "Learn about unconventional builds like reading car computer diagnostics on a 1994 Jeep (7:29) and reverse-engineering device firmware overnight (6:50)."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Lovable",
+        "Supabase",
+        "Hostinger",
+        "Viktor",
+        "Higgsfield"
+      ]
+    },
+    {
       "video_id": "-FSHp9I1YOo",
       "source_basis": "Gemini Video + Description",
       "tags": [

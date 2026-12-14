@@ -1,15 +1,28 @@
 # @simpletivity (Simpletivity with Scott Friesen) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-13 to 2026-12-13 (30 days)
-- **Videos Analyzed:** 4 *(skipped 4 Shorts <= 90s)*
-- **Average Usefulness Score:** 9.0 / 10 | **Must-Watch (8–10):** 4
-- **Top Tags:** `#automation`, `#skills-and-prompts`, `#sponsored-tool`, `#gemini`, `#ai-agents`
+- **Window:** 2026-11-14 to 2026-12-14 (30 days)
+- **Videos Analyzed:** 5 *(skipped 4 Shorts <= 90s)*
+- **Average Usefulness Score:** 9.2 / 10 | **Must-Watch (8–10):** 5
+- **Top Tags:** `#automation`, `#gemini`, `#skills-and-prompts`, `#sponsored-tool`, `#ai-agents`
+
+---
+
+## [Gemini Tasks Quick Tutorial (Google AI)](https://www.youtube.com/watch?v=dEd28H9vDHg)
+**Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
+**Date:** 2026-12-14 · **Duration:** 1m 43s · **Views:** 359 · **Basis:** Gemini Video + Description  
+**Tags:** `#gemini` `#automation`
+
+**Practical Summary:** This video demonstrates how to use Google Gemini's Tasks feature to schedule recurring workflows and automate tasks like drafting email replies or compiling weekly reports. You learn how to connect Google Workspace apps and set up automated routines step by step.
+
+**Key Takeaways:**
+- Enable Google Workspace connectors in Gemini's customize menu to give the assistant access to your apps (0:28).
+- Switch from chat mode to the Tasks tab to create and schedule recurring automated instructions (1:16).
 
 ---
 
 ## [I Let AI Plan My Week From My 400-Task Backlog](https://www.youtube.com/watch?v=inS3Cp6jHQM)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-08 · **Duration:** 8m 58s · **Views:** 2,902 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-08 · **Duration:** 8m 58s · **Views:** 2,981 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#automation` `#skills-and-prompts` `#sponsored-tool`
 
 **Practical Summary:** This video demonstrates a step-by-step workflow for using an AI plan builder to organize a massive backlog of tasks into a manageable weekly schedule. You'll see how to set high-level goals, define your work pace, and let AI suggest specific calendar blocks to ensure you actually get things done.
@@ -24,7 +37,7 @@
 
 ## [How to use Gemini Tasks - Tutorial for Beginners](https://www.youtube.com/watch?v=Q4jdvtrZzpI)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-01 · **Duration:** 8m 39s · **Views:** 74,339 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-01 · **Duration:** 8m 39s · **Views:** 75,872 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#ai-agents` `#automation` `#skills-and-prompts`
 
 **Practical Summary:** Learn how to use Gemini Tasks to automate multi-step chores like auditing your email for subscriptions and organizing the data into a spreadsheet. You'll see how to connect your assistant to other apps and schedule these tasks to run automatically in the background.
@@ -40,7 +53,7 @@
 
 ## [How to use Gemini Skills - Google AI Tutorial](https://www.youtube.com/watch?v=z5cSKYwaD4I)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-24 · **Duration:** 9m 25s · **Views:** 82,775 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 9m 25s · **Views:** 83,860 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Learn how to create custom 'Skills' in Google Gemini to automate repetitive tasks like summarizing meeting notes or generating specific reports with consistent formatting.
@@ -55,7 +68,7 @@
 
 ## [How to Never Forget a Follow-Up Email (3 Easy Steps)](https://www.youtube.com/watch?v=2ZsgJzOKR9w)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 9m 44s · **Views:** 2,782 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 9m 44s · **Views:** 2,787 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#ai-business` `#automation` `#sponsored-tool`
 
 **Practical Summary:** This guide demonstrates how to use AI-powered email features to prioritize client inquiries and automate follow-up reminders so you never lose a potential lead.

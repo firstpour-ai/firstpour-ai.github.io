@@ -1,6 +1,6 @@
 # @EricCurts (Eric Curts) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-13 to 2026-12-13 (30 days)
+- **Window:** 2026-11-14 to 2026-12-14 (30 days)
 - **Videos Analyzed:** 1 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 8.0 / 10 | **Must-Watch (8–10):** 1
 - **Top Tags:** `#gemini`, `#education`, `#skills-and-prompts`, `#ai-news`
@@ -9,7 +9,7 @@
 
 ## [GEG Ohio - November 2026](https://www.youtube.com/watch?v=0ZvYc-ztsnQ)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-18 · **Duration:** 1h 52m · **Views:** 871 · **Basis:** Chapters + Description  
+**Date:** 2026-11-18 · **Duration:** 1h 52m · **Views:** 873 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#education` `#skills-and-prompts` `#ai-news`
 
 **Practical Summary:** Nearly 2-hour November 2026 Ohio Google Educator Group (GEG) session with full timestamped agenda and linked Google Doc—covering Gemini Skills, Student Hub, SynthID, publishing Gemini apps to Google Sites, editing files in Gemini, Gemini 4 Hydrogen, NotebookLM/Gemini Notebook updates, and Google Classroom/Workspace AI updates.

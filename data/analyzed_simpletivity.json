@@ -2,6 +2,28 @@
   "channel_slug": "simpletivity",
   "videos": [
     {
+      "video_id": "dEd28H9vDHg",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": null,
+      "practical_summary": "This video demonstrates how to use Google Gemini's Tasks feature to schedule recurring workflows and automate tasks like drafting email replies or compiling weekly reports. You learn how to connect Google Workspace apps and set up automated routines step by step.",
+      "practical_takeaways": [
+        "Enable Google Workspace connectors in Gemini's customize menu to give the assistant access to your apps (0:28).",
+        "Switch from chat mode to the Tasks tab to create and schedule recurring automated instructions (1:16)."
+      ],
+      "tools_mentioned": [
+        "Gemini"
+      ]
+    },
+    {
       "video_id": "inS3Cp6jHQM",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [
