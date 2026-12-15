@@ -1,15 +1,15 @@
 # @nicksaraev (Nick Saraev) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-14 to 2026-12-14 (30 days)
-- **Videos Analyzed:** 13 *(skipped 0 Shorts <= 90s)*
-- **Average Usefulness Score:** 6.69 / 10 | **Must-Watch (8–10):** 6
+- **Window:** 2026-11-15 to 2026-12-15 (30 days)
+- **Videos Analyzed:** 12 *(skipped 0 Shorts <= 90s)*
+- **Average Usefulness Score:** 6.67 / 10 | **Must-Watch (8–10):** 6
 - **Top Tags:** `#ai-news`, `#claude`, `#app-and-web-building`, `#chatgpt`, `#ai-agents`
 
 ---
 
 ## [you need to check this out (3d world building with astra)](https://www.youtube.com/watch?v=C0xtVzL2gpw)
 **Score:** 6/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-12 · **Duration:** 5m 21s · **Views:** 70,182 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-12 · **Duration:** 5m 21s · **Views:** 73,853 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#chatgpt` `#creative-media` `#ai-news` `#app-and-web-building`
 
 **Practical Summary:** This video showcases a high-fidelity 3D environment called 'Afterlight' built using GPT-6.3 Astra, demonstrating how AI can now generate complex code for AAA-quality graphics that run directly in a web browser.
@@ -24,7 +24,7 @@
 
 ## [GPT‑6.3 Astra Might be The Most Powerful Model Ever Released](https://www.youtube.com/watch?v=DmQOx8Hm9FA)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-11 · **Duration:** 13m 48s · **Views:** 215,958 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-11 · **Duration:** 13m 48s · **Views:** 223,854 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#app-and-web-building` `#model-benchmarks` `#ai-news` `#skills-and-prompts`
 
 **Practical Summary:** This video explores the capabilities of OpenAI's GPT-6.3 Astra, demonstrating how to build websites, interactive games, and 3D simulations using simple prompts. It highlights the model's new 'Persistent Mode' for high-quality results and its ability to process audio and video directly for more creative outputs.
@@ -39,7 +39,7 @@
 
 ## [9 Cool Nano Banana 3 Demos You MUST Try (no pressure tho)](https://www.youtube.com/watch?v=8ng0vpfJ1YU)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-11 · **Duration:** 8m 54s · **Views:** 38,431 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-11 · **Duration:** 8m 54s · **Views:** 39,834 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#antigravity` `#creative-media` `#skills-and-prompts` `#sponsored-tool`
 
 **Practical Summary:** This video explores the multimodal capabilities of Nano Banana 3, demonstrating how to generate audio from visual spectrograms, perform consistent image edits, and convert 2D images into interactive 3D environments.
@@ -54,7 +54,7 @@
 
 ## [The World's Shortest Course on Surviving the AI Economy](https://www.youtube.com/watch?v=-CpzxgwgSQg)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 0/2 · Shelf Life 2/2  
-**Date:** 2026-12-09 · **Duration:** 4m 52s · **Views:** 96,585 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-09 · **Duration:** 4m 52s · **Views:** 101,768 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#ai-business` `#model-benchmarks`
 
 **Practical Summary:** An analysis of how artificial intelligence impacts job security and business value by examining concepts like verifiability, scarcity, and ownership. The video outlines five strategic principles to help workers and creators maintain value as automated agents become more capable.
@@ -69,7 +69,7 @@
 
 ## [AI Video Editing 1 Hour Course (+ how to make money with it)](https://www.youtube.com/watch?v=5C_l4yBFeq8)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-05 · **Duration:** 56m 50s · **Views:** 183,342 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-05 · **Duration:** 56m 50s · **Views:** 190,101 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#creative-media` `#automation` `#ai-agents`
 
 **Practical Summary:** Learn how to build an end-to-end automated video editing pipeline using AI coding assistants. Instead of manually editing timelines, you can command an AI agent to clean up speech, generate custom animated motion graphics using simple web code, and stitch the final video together.
@@ -84,7 +84,7 @@
 
 ## [17 Cool Github Repos You MUST Use in 2027 (no pressure tho)](https://www.youtube.com/watch?v=YGg5bBlA5bE)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-29 · **Duration:** 9m 27s · **Views:** 126,346 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-29 · **Duration:** 9m 27s · **Views:** 127,191 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#automation` `#mcp-and-tools` `#app-and-web-building` `#ai-agents`
 
 **Practical Summary:** The video walks through 17 practical open-source GitHub projects and AI tools that let you build things like mixed-reality games, custom AI assistants on hardware, local AI video generation, and 3D environment reconstruction from single images.
@@ -99,7 +99,7 @@
 
 ## [This NEW Claude Update Literally Changed Everything](https://www.youtube.com/watch?v=F7QcpCl0Lg4)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-25 · **Duration:** 6m 28s · **Views:** 260,257 · **Basis:** Chapters + Description  
+**Date:** 2026-11-25 · **Duration:** 6m 28s · **Views:** 260,980 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#app-and-web-building` `#automation`
 
 **Practical Summary:** Walks through Claude Artifacts becoming installable desktop apps, demonstrating Linnet image editor, Sift folder automation, a 3D office planner, permission levels, and what native AI desktop apps mean for lightweight SaaS.
@@ -114,7 +114,7 @@
 
 ## [The CIA Hack Was a Test Run.. You're Next.](https://www.youtube.com/watch?v=pdRDp3iULGk)
 **Score:** 4/10 (Skip / Light) — Actionability 1/3 · Signal 2/3 · Demo 0/2 · Shelf Life 1/2  
-**Date:** 2026-11-24 · **Duration:** 7m 30s · **Views:** 91,062 · **Basis:** Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 7m 30s · **Views:** 91,157 · **Basis:** Chapters + Description  
 **Tags:** `#ai-news` `#ai-agents`
 
 **Practical Summary:** Analysis of recent high-profile AI-assisted security breaches and what shrinking open-internet trust means for agent permissions and personal/business opsec.
@@ -128,7 +128,7 @@
 
 ## [Claude is eating the world](https://www.youtube.com/watch?v=4TnNitqm8uM)
 **Score:** 6/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 0/2 · Shelf Life 2/2  
-**Date:** 2026-11-20 · **Duration:** 9m 55s · **Views:** 161,697 · **Basis:** Chapters + Description  
+**Date:** 2026-11-20 · **Duration:** 9m 55s · **Views:** 161,804 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#ai-business` `#ai-news`
 
 **Practical Summary:** Strategic breakdown of Anthropic's IPO filing and why frontier labs absorb thin wrapper ideas—sharing 4 defensive playbooks: skip generic wrappers, build where labs won't go, protect SOPs, and hot-swap models.
@@ -142,7 +142,7 @@
 
 ## [GPT-6.2 Astra Just Dropped, And It's Not Great](https://www.youtube.com/watch?v=JePtqPwfD6M)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 12m 37s · **Views:** 149,007 · **Basis:** Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 12m 37s · **Views:** 149,125 · **Basis:** Chapters + Description  
 **Tags:** `#chatgpt` `#model-benchmarks` `#app-and-web-building`
 
 **Practical Summary:** Hands-on 5-build stress test of OpenAI's GPT-6.2 Astra (landing pages, 3D water scene, arena shooter, robot escape level) comparing cost-per-task and visual/code reliability against competitors.
@@ -156,7 +156,7 @@
 
 ## [Something strange is happening to the internet](https://www.youtube.com/watch?v=kM7lnhS_uE8)
 **Score:** 3/10 (Skip / Light) — Actionability 1/3 · Signal 1/3 · Demo 0/2 · Shelf Life 1/2  
-**Date:** 2026-11-16 · **Duration:** 6m 03s · **Views:** 307,547 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-16 · **Duration:** 6m 03s · **Views:** 307,750 · **Basis:** Gemini Video + Description  
 **Tags:** `#ai-news` `#ai-agents`
 
 **Practical Summary:** This video provides commentary on recent major infrastructure and banking outages, examining how open-weight AI models and autonomous agents might be accelerating cybersecurity threats.
@@ -169,7 +169,7 @@
 
 ## [It's Happening. Robots Just Took Another Blue Collar Job](https://www.youtube.com/watch?v=EMysvWtyK0o)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-16 · **Duration:** 8m 34s · **Views:** 35,830 · **Basis:** Chapters + Description  
+**Date:** 2026-11-16 · **Duration:** 8m 34s · **Views:** 35,859 · **Basis:** Chapters + Description  
 **Tags:** `#ai-news`
 
 **Practical Summary:** Essay on physical robotics and automation adoption (bathroom-cleaning robots, autonomous rideshare, creative industries) and what human skills remain defensible.
@@ -178,19 +178,5 @@
 - Focus career and business bets on creative direction and human taste rather than routine execution.
 
 **Key Chapters:** [0:00 A Robot That Cleans Bathrooms](https://www.youtube.com/watch?v=EMysvWtyK0o&t=0s) · [0:53 Cleaning Robots Aren't New](https://www.youtube.com/watch?v=EMysvWtyK0o&t=53s) · [1:28 A World Built for Humans](https://www.youtube.com/watch?v=EMysvWtyK0o&t=88s) · [1:46 An Older Cleaning Robot](https://www.youtube.com/watch?v=EMysvWtyK0o&t=106s) · [2:10 Humans Left With the Grim Tasks](https://www.youtube.com/watch?v=EMysvWtyK0o&t=130s) · [2:36 Riding Waymos in Los Angeles](https://www.youtube.com/watch?v=EMysvWtyK0o&t=156s) · [3:06 Is Driving an Uber Your Identity?](https://www.youtube.com/watch?v=EMysvWtyK0o&t=186s) · [3:23 Unemployment and Social Collapse](https://www.youtube.com/watch?v=EMysvWtyK0o&t=203s) · [3:55 The Case for 100% Unemployment](https://www.youtube.com/watch?v=EMysvWtyK0o&t=235s) · [4:14 What UBI Experiments Show](https://www.youtube.com/watch?v=EMysvWtyK0o&t=254s)
-
----
-
-## [The Highest-Paying Careers for The Next 2+ Years](https://www.youtube.com/watch?v=Pyl5yyT7h-g)
-**Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-14 · **Duration:** 38m 24s · **Views:** 524,634 · **Basis:** Chapters + Description  
-**Tags:** `#ai-business` `#skills-and-prompts`
-
-**Practical Summary:** 38-minute breakdown of 6 high-leverage AI-era career paths (starting with Forward Deployed Engineer) built around four economic shifts as agents run longer autonomously.
-
-**Key Takeaways:**
-- Position yourself at human-AI bottlenecks (customer discovery, deployment, and system ownership) rather than pure syntax.
-
-**Key Chapters:** [0:00 Why Most Salaries Will Fall](https://www.youtube.com/watch?v=Pyl5yyT7h-g&t=0s) · [1:04 Premise 1: AI Works Longer on Its Own](https://www.youtube.com/watch?v=Pyl5yyT7h-g&t=64s) · [1:51 Premise 2: Pay Moves to the Bottleneck](https://www.youtube.com/watch?v=Pyl5yyT7h-g&t=111s) · [3:03 Premise 3: The Centaur](https://www.youtube.com/watch?v=Pyl5yyT7h-g&t=183s) · [4:24 Premise 4: Owners Win When Labor Is Cheap](https://www.youtube.com/watch?v=Pyl5yyT7h-g&t=264s) · [5:39 Career 1: Forward Deployed Engineer](https://www.youtube.com/watch?v=Pyl5yyT7h-g&t=339s) · [11:55 Career 2](https://www.youtube.com/watch?v=Pyl5yyT7h-g&t=715s) · [16:35 Career 3](https://www.youtube.com/watch?v=Pyl5yyT7h-g&t=995s) · [21:04 Career 4](https://www.youtube.com/watch?v=Pyl5yyT7h-g&t=1264s) · [27:01 Career 5](https://www.youtube.com/watch?v=Pyl5yyT7h-g&t=1621s)
 
 ---

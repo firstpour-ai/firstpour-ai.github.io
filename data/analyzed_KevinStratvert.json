@@ -2,6 +2,30 @@
   "channel_slug": "KevinStratvert",
   "videos": [
     {
+      "video_id": "3XYXhCtIHtU",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "education",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 32,
+      "practical_summary": "This video demonstrates how to use Claude AI to generate custom Minecraft Bedrock structures from text prompts or photos. Viewers learn how to import these AI-generated files into their game using behavior packs and the in-game Structure Block tool.",
+      "practical_takeaways": [
+        "Use Claude to generate a '.mcpack' file by specifying 'Minecraft Bedrock' and requesting a 'behavior pack' in your prompt (0:38).",
+        "Import the file into your world by enabling 'Cheats' and selecting the pack under 'Behavior Packs' in the world settings (2:15), then use the '/give @s structure_block' command to place and load the building (2:47)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Minecraft Bedrock"
+      ]
+    },
+    {
       "video_id": "orWqp7D_asg",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

@@ -2,6 +2,60 @@
   "channel_slug": "PaulJLipsky",
   "videos": [
     {
+      "video_id": "ne98MuoA4T4",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-agents",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 42,
+      "practical_summary": "Paul J Lipsky reviews Google's new free Gemini Agent, demonstrating its continuous chat thread, proactive task notifications, and voice capabilities, while comparing it to other AI assistant tools.",
+      "practical_takeaways": [
+        "Gemini Agent operates as a single continuous conversation thread that handles ongoing tasks, reminders, and calendar coordination without needing separate chat windows (0:25).",
+        "The agent can proactively scan your email and notify you of upcoming deadlines, schedule conflicts, or important updates without being explicitly prompted (2:17)."
+      ],
+      "tools_mentioned": [
+        "Gemini Agent",
+        "Abacus AI Supercomputer",
+        "Meta Muse",
+        "Claude Duet",
+        "GrocBot",
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "video_id": "0dXK3pnz_Yc",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "automation",
+        "app-and-web-building",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 135,
+      "practical_summary": "This video walks through an end-to-end knowledge work test of OpenAI's GPT-6.3 Astra, showcasing how it handles data analysis, brainstorming product concepts, building a website, and editing a video reel within usage limits.",
+      "practical_takeaways": [
+        "Tested brainstorming and data analysis for a new product concept using past customer feedback and sales data (1:36)",
+        "Built and previewed a launch website complete with custom product mockups, interactive sliders, and responsive mobile layouts (7:46)"
+      ],
+      "tools_mentioned": [
+        "GPT-6.3 Astra",
+        "ChatGPT Pro"
+      ]
+    },
+    {
       "video_id": "PxsFI_KjvTk",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

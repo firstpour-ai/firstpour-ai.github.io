@@ -230,34 +230,6 @@
         "Claude Code",
         "Anthropic Managed Agents"
       ]
-    },
-    {
-      "video_id": "-Bdw1BpM0AU",
-      "source_basis": "Gemini Video + Chapters + Description",
-      "tags": [
-        "claude-workspace",
-        "ai-agents",
-        "automation",
-        "skills-and-prompts"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "Discover how to use Claude to manage your meetings, from taking live notes to automatically finishing tasks after the call ends. It shows you how to turn spoken decisions into actual work without lifting a finger.",
-      "practical_takeaways": [
-        "Add a note to your saved instruction note telling Claude to read today's meeting notes before starting any new work so it stays up to date (7:52).",
-        "Use the command tool to schedule an hourly task that turns meeting action items into ready-to-review drafts (10:02)."
-      ],
-      "tools_mentioned": [
-        "Claude Meetings",
-        "Anthropic Claude",
-        "Google Meet",
-        "Google Calendar",
-        "Baalda"
-      ]
     }
   ]
 }

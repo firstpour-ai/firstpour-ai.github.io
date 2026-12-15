@@ -305,27 +305,6 @@
         "Robotics",
         "Waymo"
       ]
-    },
-    {
-      "video_id": "Pyl5yyT7h-g",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "ai-business",
-        "skills-and-prompts"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 1,
-        "shelf_life": 2
-      },
-      "practical_summary": "38-minute breakdown of 6 high-leverage AI-era career paths (starting with Forward Deployed Engineer) built around four economic shifts as agents run longer autonomously.",
-      "practical_takeaways": [
-        "Position yourself at human-AI bottlenecks (customer discovery, deployment, and system ownership) rather than pure syntax."
-      ],
-      "tools_mentioned": [
-        "AI Agents"
-      ]
     }
   ]
 }

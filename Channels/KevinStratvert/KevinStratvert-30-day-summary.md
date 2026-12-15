@@ -1,15 +1,30 @@
 # @KevinStratvert (Kevin Stratvert) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-14 to 2026-12-14 (30 days)
-- **Videos Analyzed:** 11 *(skipped 2 Shorts <= 90s)*
-- **Average Usefulness Score:** 8.73 / 10 | **Must-Watch (8–10):** 11
+- **Window:** 2026-11-15 to 2026-12-15 (30 days)
+- **Videos Analyzed:** 12 *(skipped 2 Shorts <= 90s)*
+- **Average Usefulness Score:** 8.83 / 10 | **Must-Watch (8–10):** 12
 - **Top Tags:** `#automation`, `#sponsored-tool`, `#claude`, `#ai-agents`, `#skills-and-prompts`
+
+---
+
+## [How to Build Anything in Minecraft with Claude AI](https://www.youtube.com/watch?v=3XYXhCtIHtU)
+**Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
+**Date:** 2026-12-15 · **Duration:** 6m 00s · **Views:** 4,503 · **Basis:** Gemini Video + Chapters + Description  
+**Tags:** `#claude` `#education` `#app-and-web-building`
+
+**Practical Summary:** This video demonstrates how to use Claude AI to generate custom Minecraft Bedrock structures from text prompts or photos. Viewers learn how to import these AI-generated files into their game using behavior packs and the in-game Structure Block tool.
+
+**Key Takeaways:**
+- Use Claude to generate a '.mcpack' file by specifying 'Minecraft Bedrock' and requesting a 'behavior pack' in your prompt (0:38).
+- Import the file into your world by enabling 'Cheats' and selecting the pack under 'Behavior Packs' in the world settings (2:15), then use the '/give @s structure_block' command to place and load the building (2:47).
+
+**Key Chapters:** [0:00 Introduction](https://www.youtube.com/watch?v=3XYXhCtIHtU&t=0s) · [0:17 Minecraft Bedrock and Claude setup](https://www.youtube.com/watch?v=3XYXhCtIHtU&t=17s) · [0:32 Build the White House with a text prompt](https://www.youtube.com/watch?v=3XYXhCtIHtU&t=32s) · [1:46 Import the behavior pack](https://www.youtube.com/watch?v=3XYXhCtIHtU&t=106s) · [2:02 Activate cheats and the behavior pack](https://www.youtube.com/watch?v=3XYXhCtIHtU&t=122s) · [2:43 Get a Structure Block](https://www.youtube.com/watch?v=3XYXhCtIHtU&t=163s) · [3:06 Load and position your build](https://www.youtube.com/watch?v=3XYXhCtIHtU&t=186s) · [3:42 Tour the White House](https://www.youtube.com/watch?v=3XYXhCtIHtU&t=222s) · [4:20 Turn a photo into a Minecraft build](https://www.youtube.com/watch?v=3XYXhCtIHtU&t=260s) · [5:14 Explore the recreated childhood home](https://www.youtube.com/watch?v=3XYXhCtIHtU&t=314s)
 
 ---
 
 ## [How to Use Claude Code (Step-by-Step Tutorial)](https://www.youtube.com/watch?v=orWqp7D_asg)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-10 · **Duration:** 10m 00s · **Views:** 41,907 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-10 · **Duration:** 10m 00s · **Views:** 46,756 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#app-and-web-building` `#ai-agents` `#automation` `#sponsored-tool`
 
 **Practical Summary:** Learn how to use the Claude desktop app to turn a resume and headshot into a fully designed personal website and publish it for free online without writing any code. You will also see how to use automated background helpers and scheduled tasks to write and update blog posts automatically.
@@ -24,7 +39,7 @@
 
 ## [How to Use Nano Banana 3](https://www.youtube.com/watch?v=RUnmuAvYsqM)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-10 · **Duration:** 5m 00s · **Views:** 78,869 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-10 · **Duration:** 5m 00s · **Views:** 84,533 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#creative-media`
 
 **Practical Summary:** Learn how to use Nano Banana 3 in Google Gemini to generate, edit, and isolate image elements for design projects. You will see how to recolor objects, change text directly, remove backgrounds for presentations, and set up reusable brand styles.
@@ -40,7 +55,7 @@
 
 ## [How to Accept Credit Card Payments for Your Business](https://www.youtube.com/watch?v=5dYFPRxMF7c)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-08 · **Duration:** 5m 49s · **Views:** 10,493 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-08 · **Duration:** 5m 49s · **Views:** 10,703 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#ai-business` `#automation` `#sponsored-tool`
 
 **Practical Summary:** This guide walks through setting up digital payment processing to accept credit cards, Apple Pay, and Venmo via invoices, web links, or directly on your iPhone.
@@ -55,7 +70,7 @@
 
 ## [Claude Skills Tutorial for Beginners](https://www.youtube.com/watch?v=mKqDoEfcEC4)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-07 · **Duration:** 6m 31s · **Views:** 97,919 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-07 · **Duration:** 6m 31s · **Views:** 104,133 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#skills-and-prompts` `#automation` `#sponsored-tool`
 
 **Practical Summary:** Learn how to build, test, and update custom Claude Skills to reuse specific instructions across repetitive tasks, then automate customer email responses using Gmail integration and Zapier.
@@ -70,7 +85,7 @@
 
 ## [How to Use Microsoft Copilot in Outlook – 2027 Tutorial for Beginners](https://www.youtube.com/watch?v=_TPnQwieQfE)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-04 · **Duration:** 6m 13s · **Views:** 35,808 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-04 · **Duration:** 6m 13s · **Views:** 37,000 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#automation` `#skills-and-prompts`
 
 **Practical Summary:** This video provides a comprehensive, step-by-step guide on using Microsoft Copilot in Outlook to manage your inbox, draft emails, and automate scheduling. Viewers learn how to use natural language prompts to prioritize messages, summarize project threads, and set up automated email rules.
@@ -86,7 +101,7 @@
 
 ## [How to Use Claude in Google Sheets](https://www.youtube.com/watch?v=nEt2GuinJjA)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-03 · **Duration:** 11m 57s · **Views:** 22,330 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-03 · **Duration:** 11m 57s · **Views:** 22,884 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#skills-and-prompts` `#automation` `#ai-agents` `#sponsored-tool`
 
 **Practical Summary:** This tutorial demonstrates how to use the official Claude add-on for Google Sheets to automate data cleaning, formula writing, and dashboard creation. You'll also learn how to set up automated workflows that analyze new data entries and draft responses using Zapier.
@@ -101,7 +116,7 @@
 
 ## [QuickBooks + Claude: AI Bookkeeping Tutorial (2026)](https://www.youtube.com/watch?v=hvjWxwj---E)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-12-02 · **Duration:** 9m 31s · **Views:** 16,605 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-02 · **Duration:** 9m 31s · **Views:** 17,088 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#automation` `#mcp-and-tools` `#sponsored-tool`
 
 **Practical Summary:** This tutorial demonstrates how to connect the Claude desktop assistant directly to QuickBooks Online using QuickBooks Labs to automate transaction categorization, receipt matching from Gmail, bank statement reconciliation, and monthly bookkeeping workflows.
@@ -116,7 +131,7 @@
 
 ## [How to Use Gemini for business](https://www.youtube.com/watch?v=yP1itqkFJEY)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-12-01 · **Duration:** 8m 52s · **Views:** 3,045,502 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-12-01 · **Duration:** 8m 52s · **Views:** 3,177,055 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#ai-business` `#automation` `#ai-agents` `#sponsored-tool`
 
 **Practical Summary:** This tutorial demonstrates how to use Gemini as a business assistant to automate market research, analyze internal spreadsheets, and generate complex deliverables like financial forecasts and slide decks. You will learn to connect your business apps, create reusable AI instructions called 'Skills,' and schedule recurring automated tasks.
@@ -132,7 +147,7 @@
 
 ## [How to Make a Roblox Game with AI (No Coding)](https://www.youtube.com/watch?v=tSnTC_gdaw0)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-23 · **Duration:** 11m 04s · **Views:** 123,293 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 11m 04s · **Views:** 127,528 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#chatgpt` `#ai-agents` `#skills-and-prompts` `#creative-media` `#sponsored-tool`
 
 **Practical Summary:** Learn how to build a complete Roblox obstacle course from scratch using AI prompts, including world design, animation, and automated playtesting.
@@ -147,7 +162,7 @@
 
 ## [How to Build an App with Microsoft Copilot (No Coding!)](https://www.youtube.com/watch?v=meVsuyn6XJg)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 6m 39s · **Views:** 109,496 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 6m 39s · **Views:** 110,319 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#app-and-web-building` `#skills-and-prompts` `#automation` `#sponsored-tool`
 
 **Practical Summary:** Learn how to transform a standard Excel spreadsheet into a functional, interactive business application with a dashboard and data-entry forms using simple English instructions.
@@ -162,7 +177,7 @@
 
 ## [How to Use Claude with Blender](https://www.youtube.com/watch?v=hnpNRoKdneo)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-18 · **Duration:** 5m 33s · **Views:** 186,683 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-18 · **Duration:** 5m 33s · **Views:** 190,419 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#claude` `#mcp-and-tools` `#ai-agents` `#creative-media` `#automation`
 
 **Practical Summary:** Learn how to link Claude to the 3D design software Blender using a direct tool connection. This allows you to build, change, and animate 3D scenes just by describing what you want in plain English.

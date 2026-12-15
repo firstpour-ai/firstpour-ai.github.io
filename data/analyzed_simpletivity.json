@@ -2,6 +2,32 @@
   "channel_slug": "simpletivity",
   "videos": [
     {
+      "video_id": "WY6oZBOjsg8",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "automation",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 42,
+      "practical_summary": "This video demonstrates how to use the SaneBox email add-on to automate email management tasks like drafting replies, summarizing long threads, and tracking follow-ups. It shows how these AI features integrate directly into existing email clients like Gmail, Outlook, and Apple Mail.",
+      "practical_takeaways": [
+        "Use AI to automatically generate draft replies based on your writing style and tone (0:42).",
+        "Use SaneBox to automatically identify and flag sent emails that require a follow-up or response (5:31)."
+      ],
+      "tools_mentioned": [
+        "SaneBox",
+        "Gmail",
+        "Outlook",
+        "Apple Mail"
+      ]
+    },
+    {
       "video_id": "dEd28H9vDHg",
       "source_basis": "Gemini Video + Description",
       "tags": [

@@ -2,6 +2,30 @@
   "channel_slug": "dylandavisAI",
   "videos": [
     {
+      "video_id": "u9HwFrjmWs8",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "automation",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 125,
+      "practical_summary": "This video breaks down four common habits that drain AI usage limits in tools like ChatGPT and Claude, explaining how context length, token costs, and setting adjustments drive up usage. Viewers learn actionable fixes such as organizing chats into local folders, starting on everyday models with medium effort, and managing prompts before switching model sizes.",
+      "practical_takeaways": [
+        "Keep conversations short by organizing context in local folders and starting new chats rather than maintaining long threads (5:43).",
+        "Start tasks on everyday models at medium effort and step up to larger models or higher effort only when necessary (9:55)."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
       "video_id": "av0UnrN2cGA",
       "source_basis": "Gemini Video + Description",
       "tags": [
@@ -416,32 +440,6 @@
         "Claude",
         "Fable 5",
         "Soul 5.6"
-      ]
-    },
-    {
-      "video_id": "W26-cX8b23o",
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "skills-and-prompts",
-        "ai-agents",
-        "automation",
-        "ai-business"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 1,
-        "shelf_life": 2
-      },
-      "practical_summary": "Learn the 'Build Open, Test Closed' framework to prevent AI from simply mimicking your existing work and instead push it to find more efficient, superior solutions.",
-      "practical_takeaways": [
-        "Use 'Open Book' training by showing the AI both inputs and your ideal outputs to establish a baseline for your specific process and expectations.",
-        "Perform 'Closed Book' testing with fresh inputs and no access to previous answers to verify the AI's independent reasoning and ensure it meets your quality bar.",
-        "Always include a prompt instruction for the AI to 'list any assumptions' it made to help you identify logic gaps or areas where the AI's process differs from your own."
-      ],
-      "tools_mentioned": [
-        "ChatGPT",
-        "Claude"
       ]
     }
   ]

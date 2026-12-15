@@ -2,6 +2,35 @@
   "channel_slug": "SkillLeapAI",
   "videos": [
     {
+      "video_id": "npt9s9BSEOI",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "ai-agents",
+        "app-and-web-building",
+        "model-benchmarks",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 607,
+      "practical_summary": "This video showcases the capabilities of the new GPT-6.3 Astra model, demonstrating its ability to handle complex tasks like 3D rendering, website design, and game creation. The creator provides a library of prompts and projects that viewers can use to test the model's performance on their own machines.",
+      "practical_takeaways": [
+        "GPT-6.3 Astra introduces 'Persistent mode,' allowing the AI to work on complex, multi-hour tasks without interruption (0:25).",
+        "The model demonstrates advanced video and audio understanding, enabling it to reconstruct 3D environments and create interactive web apps from simple prompts (0:59, 13:04)."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Codex",
+        "Claude",
+        "Blender",
+        "Unreal Engine"
+      ]
+    },
+    {
       "video_id": "Ov1u-C2TuF4",
       "source_basis": "Gemini Video + Description",
       "tags": [

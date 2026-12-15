@@ -2,6 +2,30 @@
   "channel_slug": "RoboNuggets",
   "videos": [
     {
+      "video_id": "wVt6a_r-t-k",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-code",
+        "automation",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 49,
+      "practical_summary": "Learn a three-step framework (Chat-to-Code, the ARMS framework for structure, and advanced prompting) to transform how you use Claude into a personalized agent operating system.",
+      "practical_takeaways": [
+        "Switch from basic chat to workspace-enabled code mode to let Claude directly access and modify files (0:53).",
+        "Use the ARMS framework (Apps, Routines, Memory, Skills) to build custom automated workflows and standard operating procedures (1:39)."
+      ],
+      "tools_mentioned": [
+        "Claude"
+      ]
+    },
+    {
       "video_id": "W3vSpFSgNcA",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

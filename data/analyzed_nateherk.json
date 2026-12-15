@@ -2,6 +2,32 @@
   "channel_slug": "nateherk",
   "videos": [
     {
+      "video_id": "A7vPE_5yWxE",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-business",
+        "skills-and-prompts",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "demo_start_time": null,
+      "practical_summary": "This video explains why starting an AI services agency—helping businesses automate repetitive, boring tasks—is a high-leverage opportunity for non-technical individuals. The creator outlines a strategy of focusing on solving specific business pain points rather than building complex software apps.",
+      "practical_takeaways": [
+        "Focus on 'boring' automations (like data entry or invoice processing) that businesses are willing to pay to solve (6:39).",
+        "Start by offering free pilot projects to your 'warm network' to build trust, case studies, and testimonials before charging (13:48)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Grok",
+        "Codex"
+      ]
+    },
+    {
       "video_id": "8ccw0DznyRQ",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

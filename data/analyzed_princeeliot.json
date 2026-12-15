@@ -2,6 +2,35 @@
   "channel_slug": "princeeliot",
   "videos": [
     {
+      "video_id": "82V2RXg7oUM",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "claude-workspace",
+        "automation",
+        "mcp-and-tools",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 52,
+      "practical_summary": "An overview of six new features in Claude, including project coordinators, calendar integrations, data tools, and app packaging, demonstrated with practical workflows.",
+      "practical_takeaways": [
+        "Use Project Coordinator (5:15) to split tasks into background threads within Claude Projects.",
+        "Turn built AI apps and calculators into standalone desktop apps with icons (24:35)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Google Meet",
+        "Google Calendar",
+        "Google Analytics",
+        "Composio"
+      ]
+    },
+    {
       "video_id": "QrqA7y6wpIo",
       "source_basis": "Gemini Video + Description",
       "tags": [
