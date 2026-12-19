@@ -1,6 +1,6 @@
 # @TeachersTech (Teacher's Tech) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-15 to 2026-12-15 (30 days)
+- **Window:** 2026-11-15 to 2026-12-19 (30 days)
 - **Videos Analyzed:** 7 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 8.86 / 10 | **Must-Watch (8–10):** 6
 - **Top Tags:** `#automation`, `#sponsored-tool`, `#app-and-web-building`, `#gemini`, `#claude`

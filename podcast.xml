@@ -19,6 +19,18 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <item>
+      <title>Building Better Worlds and Smarter Workflows</title>
+      <description>This episode explores how to use AI for everything from building Minecraft structures and ride-sharing apps to managing your daily tasks and avoiding usage limits.</description>
+      <itunes:summary>This episode explores how to use AI for everything from building Minecraft structures and ride-sharing apps to managing your daily tasks and avoiding usage limits.</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <link>https://firstpour-ai.github.io/</link>
+      <guid isPermaLink="false">first-pour-ai-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 13:36:32 +0000</pubDate>
+      <enclosure url="https://firstpour-ai.github.io/audio/2026-12-19.mp3" length="2459276" type="audio/mpeg" />
+      <itunes:duration>205</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Welcome to First Pour AI: Cutting Through the Hype</title>
       <description>In the premiere episode of First Pour AI, Maya and Sam welcome listeners over morning coffee to break down this week's most practical AI video guides without the hype.</description>
       <itunes:summary>In the premiere episode of First Pour AI, Maya and Sam welcome listeners over morning coffee to break down this week's most practical AI video guides without the hype.</itunes:summary>
