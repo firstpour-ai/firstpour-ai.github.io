@@ -1,6 +1,6 @@
 # @nicksaraev (Nick Saraev) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-15 to 2026-12-19 (30 days)
+- **Window:** 2026-11-15 to 2026-12-22 (30 days)
 - **Videos Analyzed:** 12 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 6.67 / 10 | **Must-Watch (8–10):** 6
 - **Top Tags:** `#ai-news`, `#claude`, `#app-and-web-building`, `#chatgpt`, `#ai-agents`

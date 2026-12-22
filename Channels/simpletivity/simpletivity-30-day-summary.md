@@ -1,6 +1,6 @@
 # @simpletivity (Simpletivity with Scott Friesen) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-15 to 2026-12-19 (30 days)
+- **Window:** 2026-11-15 to 2026-12-22 (30 days)
 - **Videos Analyzed:** 6 *(skipped 4 Shorts <= 90s)*
 - **Average Usefulness Score:** 9.0 / 10 | **Must-Watch (8–10):** 6
 - **Top Tags:** `#automation`, `#sponsored-tool`, `#gemini`, `#skills-and-prompts`, `#ai-agents`

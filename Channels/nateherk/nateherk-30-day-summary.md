@@ -1,6 +1,6 @@
 # @nateherk (Nate Herk | AI Automation) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-15 to 2026-12-19 (30 days)
+- **Window:** 2026-11-15 to 2026-12-22 (30 days)
 - **Videos Analyzed:** 35 *(skipped 32 Shorts <= 90s)*
 - **Average Usefulness Score:** 7.37 / 10 | **Must-Watch (8–10):** 15
 - **Top Tags:** `#claude`, `#claude-code`, `#skills-and-prompts`, `#automation`, `#ai-business`

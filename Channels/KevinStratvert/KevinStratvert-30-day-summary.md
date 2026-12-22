@@ -1,6 +1,6 @@
 # @KevinStratvert (Kevin Stratvert) — 30-Day AI Practical Summary
 
-- **Window:** 2026-11-15 to 2026-12-19 (30 days)
+- **Window:** 2026-11-15 to 2026-12-22 (30 days)
 - **Videos Analyzed:** 12 *(skipped 2 Shorts <= 90s)*
 - **Average Usefulness Score:** 8.83 / 10 | **Must-Watch (8–10):** 12
 - **Top Tags:** `#automation`, `#sponsored-tool`, `#claude`, `#ai-agents`, `#skills-and-prompts`
