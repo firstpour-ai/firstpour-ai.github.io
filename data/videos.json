@@ -16,7 +16,7 @@
       "Sam"
     ]
   },
-  "generated_at": "2026-12-26T13:37:27+00:00",
+  "generated_at": "2026-12-29T14:46:20+00:00",
   "cutoff_date": "2026-11-15",
   "days": 30,
   "total_videos": 171,
@@ -58,7 +58,7 @@
     "today": 0,
     "48h": 0,
     "7d": 0,
-    "14d": 15
+    "14d": 0
   },
   "goals_catalog": [
     {
@@ -279,58 +279,91 @@
   ],
   "discoveries": [
     {
-      "video_id": "qO7VsoHLbew",
-      "url": "https://www.youtube.com/watch?v=qO7VsoHLbew",
-      "channel_handle": "@moneydegree",
-      "channel_name": "Money Degree",
-      "subscriber_count": 81500,
-      "title": "I Made VIRAL Documentaries Using Only Claude (100% FREE)",
-      "upload_date": "2026-12-21",
-      "published_at": "2026-12-21T11:31:26Z",
-      "duration_seconds": 796,
-      "view_count": 10877,
-      "thumbnail": "https://i.ytimg.com/vi/qO7VsoHLbew/hqdefault.jpg",
+      "video_id": "bv4wcIWsBqc",
+      "url": "https://www.youtube.com/watch?v=bv4wcIWsBqc",
+      "channel_handle": "@imrhow",
+      "channel_name": "Mr How",
+      "subscriber_count": 365000,
+      "title": "Claude Video Editing Free Course | AI Video Editing Tutorial Step by Step",
+      "upload_date": "2026-12-26",
+      "published_at": "2026-12-26T14:15:03Z",
+      "duration_seconds": 794,
+      "view_count": 72339,
+      "thumbnail": "https://i.ytimg.com/vi/bv4wcIWsBqc/hqdefault.jpg",
       "chapters": [],
       "source_basis": "Gemini Video + Description",
       "tags": [
+        "claude-code",
+        "ai-agents",
         "automation",
-        "app-and-web-building"
+        "creative-media"
       ],
-      "demo_start_time": 133,
+      "demo_start_time": 101,
       "score": 10,
-      "practical_summary": "This video provides a step-by-step walkthrough of how to use a custom Claude assistant skill to research, script, source verified archive images, and render a complete long-form documentary in 4K entirely for free.",
+      "practical_summary": "Learn how to set up Claude as an automated video editor that handles cutting, captioning, and effects by connecting it to professional media tools on your computer.",
       "practical_takeaways": [
-        "Download the free 'viral-doc-studio' skill file from the creator's Telegram and upload it directly into Claude's plugins section (1:45).",
-        "Enable code execution and file creation in Claude settings so it can build local folders, image download pages, and the final video render file automatically (2:03).",
-        "Pair Claude's generated script with ElevenLabs text-to-speech (or your own voice recording), drop everything into a local project folder, and render a complete 4K documentary right in your browser (9:27)."
+        "Install the Claude desktop app and use specific prompts to set up an 'editing engine' that uses free tools to cut video and transcribe speech (3:17).",
+        "Teach the AI your preferred style by providing reference videos, then use text or voice commands to refine the final edit and render the video (4:24)."
       ]
     },
     {
-      "video_id": "PBzxVjl2T6U",
-      "url": "https://www.youtube.com/watch?v=PBzxVjl2T6U",
-      "channel_handle": "@jamesblueai",
-      "channel_name": "James Blue",
-      "subscriber_count": 45700,
-      "title": "These Google NotebookLM Hacks Will Make You SO Productive It Feels Illegal",
-      "upload_date": "2026-12-12",
-      "published_at": "2026-12-12T17:25:20Z",
-      "duration_seconds": 542,
-      "view_count": 22102,
-      "thumbnail": "https://i.ytimg.com/vi/PBzxVjl2T6U/hqdefault.jpg",
-      "chapters": [],
-      "source_basis": "Gemini Video + Description",
-      "tags": [
-        "skills-and-prompts",
-        "automation",
-        "creative-media",
-        "education"
+      "video_id": "Kue-qS3AfKU",
+      "url": "https://www.youtube.com/watch?v=Kue-qS3AfKU",
+      "channel_handle": "@mikeystudiox",
+      "channel_name": "Mikey Studio",
+      "subscriber_count": 13400,
+      "title": "How Complete Beginners Master 85% of Claude to Make Games in 12 minutes",
+      "upload_date": "2026-12-25",
+      "published_at": "2026-12-25T14:15:12Z",
+      "duration_seconds": 744,
+      "view_count": 37926,
+      "thumbnail": "https://i.ytimg.com/vi/Kue-qS3AfKU/hqdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro: How to Build 3D Browser Games with Claude AI in 15 Minutes"
+        },
+        {
+          "start_time": 68,
+          "title": "Creating the Foundation (3D Rocket Car Soccer & Three.js Blueprint)"
+        },
+        {
+          "start_time": 201,
+          "title": "Refining Car and Ball Physics & Responsive Driving Controls"
+        },
+        {
+          "start_time": 298,
+          "title": "Visual Overhaul (Futuristic Esports Stadium & Screenshot Prompting)"
+        },
+        {
+          "start_time": 390,
+          "title": "Adding an AI Opponent & 1v1 Match Rules (Scoreboard & Timer)"
+        },
+        {
+          "start_time": 491,
+          "title": "Adding Game Juice (Neon Particle FX, Camera Shake & Web Audio SFX)"
+        },
+        {
+          "start_time": 601,
+          "title": "Debugging & Polish (Goalpost Collision Fixes & Auto-Recovery)"
+        },
+        {
+          "start_time": 677,
+          "title": "Sharing Your Creation (Single HTML File Distribution & Conclusion)"
+        }
       ],
-      "demo_start_time": 82,
-      "score": 9,
-      "practical_summary": "Learn how to use Google's NotebookLM to automate data analysis, generate structured reports, and create professional slide decks from your documents.",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "app-and-web-building",
+        "skills-and-prompts",
+        "claude-code"
+      ],
+      "demo_start_time": 86,
+      "score": 10,
+      "practical_summary": "Learn how to build a 3D browser game using Claude AI by starting with a single-file web specification, attaching screenshots for visual redesigns, and iteratively tuning physics and game mechanics.",
       "practical_takeaways": [
-        "Convert Excel files to CSV format to let the AI analyze numbers, run statistics, and generate charts automatically (1:32).",
-        "Use the 'Deep Research' feature with a detailed brief to search the web and combine online findings with your own uploaded documents (7:44)."
+        "Instruct Claude to present a plain-English implementation plan before writing any code to ensure alignment on game mechanics (1:53).",
+        "Paste screenshots of your current browser game directly into Claude to request specific visual overhauls like glowing lights and stadium upgrades (5:15)."
       ]
     }
   ],
